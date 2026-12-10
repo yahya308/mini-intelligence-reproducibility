@@ -159,7 +159,7 @@ Legend: ✓ yes · ✗ no · ◐ partly · — not applicable. "Tested" means ex
 
 | Component | Owner | License | Treatment |
 |---|---|---|---|
-| Experiment code under `thesis/`, new code under `src/`, `scripts/`, `tools/`, `tests/` | the authors (written with AI assistance; no third-party code except below) | see `LICENSE` (decision recorded in §8) | published |
+| Experiment code under `thesis/`, new code under `src/`, `scripts/`, `tools/`, `tests/` | the authors (written with AI assistance; no third-party code except below) | Apache-2.0 (code) and CC BY 4.0 (documentation, generated data); chosen by the authors on 2026-12-11; scope in `NOTICE` | published |
 | `thesis/experiments/08_baseline_routers/embedllm_fast.py` | contains lines 185–263 of LLMRouterBench `baselines/EmbedLLM/algorithm/mf.py` verbatim | MIT (LLMRouterBench contributors) | notice in `THIRD_PARTY_NOTICES.md` |
 | LLMRouterBench code (incl. Avengers, EmbedLLM, GraphRouter (MIT, U Lab @ UIUC), Best-route (MIT, Microsoft)) | LLMRouterBench contributors and original authors | MIT | Git submodule, not vendored |
 | LLMRouterBench data release | LLMRouterBench contributors | MIT; underlying datasets keep their own terms | not redistributed; derived outcome matrix published with notice |

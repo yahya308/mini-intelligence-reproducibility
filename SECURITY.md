@@ -4,8 +4,8 @@
 
 If you find a security or privacy problem in this repository — for example a credential, a personal data item or
 third-party content that should not have been published — please do **not** open a public issue. Use GitHub's
-private vulnerability reporting ("Security" tab → "Report a vulnerability") or contact the corresponding author
-(e-mail address in the manuscript). We will acknowledge the report and remove or rotate the affected material.
+private vulnerability reporting ("Security" tab → "Report a vulnerability") or write to the corresponding author,
+Yahya Baltacı (yahyabltc2@gmail.com). We will acknowledge the report and remove or rotate the affected material.
 
 ## What was checked before publication
 

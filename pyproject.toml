@@ -8,6 +8,8 @@ version = "1.0.0"
 description = "Reproducibility package for 'Compact Query Routing for Language Model Selection: Controlled Evaluation and Transfer on LLMRouterBench'"
 readme = "README.md"
 requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
 authors = [{ name = "Yahya Baltacı" }, { name = "Emirhan Akgüneş" }, { name = "Berat Demirbaş" }]
 dependencies = ["numpy>=1.26", "pandas>=2.1", "PyYAML>=6.0", "matplotlib>=3.8"]
 

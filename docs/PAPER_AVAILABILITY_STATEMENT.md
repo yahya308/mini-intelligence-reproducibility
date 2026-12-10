@@ -18,7 +18,8 @@ angle brackets must be filled once they exist; do not cite a DOI before it has b
 > the ARC-Challenge transfer run; the models of the five official splits and of the LiveCodeBench transfer run were
 > fitted separately and are not publicly released, although their recorded test predictions are. The baselines
 > Avengers, EmbedLLM and GraphRouter were run with the LLMRouterBench code (commit c77cb05); RouterDC and MODEL-SAT
-> were not re-run. Code is released under <LICENSE NAME>.
+> were not re-run. The code is released under the Apache License 2.0 and the documentation and generated data
+> under CC BY 4.0.
 
 ## Data availability
 

@@ -9,11 +9,15 @@ type: software
 version: 1.0.0
 date-released: "2026-12-11"
 repository-code: "https://github.com/yahya308/mini-intelligence-reproducibility"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
 url: "https://github.com/yahya308/mini-intelligence-reproducibility"
 authors:
   - family-names: "Baltacı"
     given-names: "Yahya"
     affiliation: "Department of Computer Engineering, İstanbul Gedik University, İstanbul, Türkiye"
+    email: "yahyabltc2@gmail.com"
   - family-names: "Akgüneş"
     given-names: "Emirhan"
     affiliation: "Department of Computer Engineering, İstanbul Gedik University, İstanbul, Türkiye"
@@ -48,7 +52,7 @@ references:
     repository-code: "https://github.com/ynulihao/LLMRouterBench"
     commit: "c77cb0506949d8f959e97967d2fefca0e8ff1b05"
     license: MIT
-  - type: dataset
+  - type: data
     title: "LLMRouterBench benchmark results release (bench-release.tar.gz)"
     authors:
       - name: "LLMRouterBench contributors"
