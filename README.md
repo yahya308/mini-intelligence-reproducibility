@@ -255,7 +255,8 @@ python scripts/training/run_experiment.py e07 deep423   # e.g. E07-A training (n
 
 The data check was executed by the authors from this repository: the rebuilt input file is byte-identical to the
 one used in the study, which confirms the benchmark copy, the official splits, the inner partitions and the transfer
-partitions. **No training was re-run for this release** (no new GPU experiments); the training commands are the
+partitions. The original E07 evaluation (`python scripts/training/run_experiment.py e07 eval`, CPU) was also re-run
+from a fresh clone and regenerated every value of the committed E07 summary exactly. **No training was re-run for this release** (no new GPU experiments); the training commands are the
 original ones and are documented, not re-validated. Step-by-step instructions, expected outputs and the
 non-determinism to expect are in [`docs/REPRODUCTION_GUIDE.md`](docs/REPRODUCTION_GUIDE.md).
 

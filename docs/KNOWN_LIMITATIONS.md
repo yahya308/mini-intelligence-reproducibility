@@ -30,8 +30,9 @@
 
 ## Limitations of this reproducibility package
 
-1. **No training was re-executed for this release.** Level 3 commands are the original ones; their pre-flight checks
-   and the data-preparation chain were executed (the rebuilt input file is byte-identical), but no model was retrained.
+1. **No training was re-executed for this release.** Level 3 commands are the original ones; their pre-flight checks,
+   the data-preparation chain (the rebuilt input file is byte-identical) and the original E07 evaluation (identical
+   summary) were executed, but no model was retrained.
 2. **Non-determinism.** bf16 autocast and different GPU types change near-tied routes (F423 on L40S vs E06-A on the laptop
    GPU: 18.1% of raw routes differ, Sample-Avg −0.06 points, not robust). A re-run should match aggregates and intervals,
    not every route.

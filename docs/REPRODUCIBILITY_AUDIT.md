@@ -13,6 +13,7 @@ reported as tested that was not run.
 | 1 — results verification (CPU) | **Passed** | 183/183 manuscript numbers reproduced (179 on CPU from the repository, 4 with the benchmark data); 837/837 stored bootstrap intervals re-derived; 29/29 consistency checks; Online Resource 2 499/499 cells; Online Resource 1 tables 174/174 cells checked |
 | 2 — inference with the released checkpoint | **Passed** (ARC-Challenge transfer model only) | 94.03% reproduced; 1,168/1,172 routes identical on GPU fp32 (4 near-ties); CPU run in §4 |
 | 3 — data preparation | **Passed** | rebuilt input file byte-identical to the study's (SHA-256 `724f578e…`) from the pinned archive; 320/320 benchmark files match |
+| 3 — original evaluation code | **Passed** (E07) | `run.py --stage eval` re-run from a fresh clone with the pinned benchmark: every number in the regenerated `summary.json` and `tables.md` identical to the committed records (§4b) |
 | 3 — training and baselines | **Not re-executed** | commands, configurations and pre-flight checks provided and tested; no model trained, no GPU or cloud job run (constraint of this release) |
 
 ## 2. Verification of the reported results
@@ -111,6 +112,27 @@ bundled hashes, which equal the Hugging Face LFS object ids at revision `89aab85
 `7e29152f…`, `head.safetensors` `cf24e4e6…`); the 1.6 GB download itself was not repeated. The 4 switched routes had
 recorded top-two probability gaps of 2.3e-5 to 6.2e-4 (bf16 recording vs fp32 re-run).
 
+## 4b. Level 3: original E07 evaluation re-run from a fresh clone
+
+On 2026-12-11 the repository was cloned into an empty folder, the LLMRouterBench code (commit `c77cb05`) and the
+pinned benchmark were added, `scripts/setup/restore_compressed.py` was run, and the original E07 evaluation was
+started through the wrapper (`python scripts/training/run_experiment.py e07 eval`, CPU, Level 3 environment). It reads
+the published probabilities (`artifacts/probs_<arm>.npz`), the run records, E05/E06 records and the benchmark
+outcomes, and rewrites the E07 summaries. Result (`git status` / comparison after the run):
+
+| File | Result |
+|---|---|
+| `results/summary.json` (21,000+ values: all metrics, intervals, contrasts, calibration, per-dataset results) | **all values identical**; 3 differences, all in the `input_sha256` provenance block (below) |
+| `results/tables.md`, `results/checkpoint_manifest.json` | identical (apart from line endings) |
+| `artifacts/routes.csv.gz`, `artifacts/comparison_scores.csv.gz` | unchanged |
+| `results/run_info_eval.json` | provenance only: timestamps, commit, interpreter path, input hashes |
+
+The three differing input hashes are explained: two files (`05_difficulty_routing/artifacts/knn_scores.csv`,
+`06_model_success_prediction/artifacts/arc_e05_hybrid.csv`) were hashed in the original run as Windows working copies
+with CRLF line endings — hashing the published files with CRLF line endings gives exactly the stored values; the third
+(`06_model_success_prediction/results/training_info.json`) is one of the files whose local paths were masked for
+publication (its original blob with CRLF line endings gives the stored hash).
+
 ## 5. Reproducibility coverage matrix
 
 Legend: ✓ yes · ✗ no · ◐ partly · — not applicable. "Tested" means executed by the authors for this release.
@@ -124,7 +146,7 @@ Legend: ✓ yes · ✗ no · ◐ partly · — not applicable. "Tested" means ex
 | E05 difficulty + TF-IDF kNN | ✓ | ✓ | ✓ | ✓ | — (TF-IDF refit on CPU) | ✓ (40/40 intervals) | — | ✗ | ✓ | difficulty answers order-sensitive |
 | E06-A frozen / E06-B LoRA | ✓ | ✓ | ✓ | ✓ routes + probabilities | ◐ (ARC run of E06-B public as v1.0.0; 14 per-split files on request) | ✓ (168/168 intervals) | ✗ | ✗ | ✓ | laptop GPU; first job run before code commit, reproduced byte-for-byte (deviation 2) |
 | E07 F423 / Ffull / Dfull | ✓ | ✓ | ✓ | ✓ routes + probabilities | ✗ | ✓ (336/336 intervals) | ✗ | ✗ | ✓ | checkpoints not kept |
-| **E07-A (D423)** | ✓ | ✓ | ✓ | ✓ routes + probabilities | ◐ (ARC run public; split 42 kept privately; others not saved) | ✓ | ✓ (ARC run) | ✗ | ✓ | official-split models not downloadable |
+| **E07-A (D423)** | ✓ | ✓ | ✓ | ✓ routes + probabilities | ◐ (ARC run public; split 42 kept privately; others not saved) | ✓ (+ original evaluation code re-run, identical) | ✓ (ARC run) | ✗ (evaluation only) | ✓ | official-split models not downloadable |
 | E07-B kNN blend | ✓ | ✓ | ✓ | ✓ | — | ✓ (196/196 intervals) | — | ✗ | ✓ | needs E07 validation probabilities to rerun |
 | E08 Avengers | ✓ wrapper + submodule | ✓ | ✓ | ✓ | ✗ (embeddings not published) | ✓ | — | ✗ | ✓ (MIT code via submodule) | needs gte embeddings |
 | E08 EmbedLLM | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | — | ✗ | ✓ | no transfer run (cut) |
@@ -144,8 +166,8 @@ Legend: ✓ yes · ✗ no · ◐ partly · — not applicable. "Tested" means ex
 
 | Check | Method | Result |
 |---|---|---|
-| Secrets in the working tree | Gitleaks 8.30.1 (`gitleaks dir`), release binary verified against the official checksum | 13 findings, all false positives (Hugging Face revision hashes, SHA-256 digests, one model name); listed in `.gitleaksignore` with justification |
-| Secrets in the Git history | Gitleaks `git` mode on this repository's history before publication | see §8 (run before making the repository public) |
+| Secrets in the working tree | Gitleaks 8.30.1 (`gitleaks dir`), release binary verified against the official checksum | 13 findings, all false positives (Hugging Face revision hashes, SHA-256 digests, one model name); covered by a documented allowlist in `.gitleaks.toml`; re-scan: no leaks |
+| Secrets in the Git history | Gitleaks `git` mode on this repository's history before publication | no leaks (7 commits, local run and GitHub Actions); commit author identity is the GitHub no-reply address only |
 | API keys, tokens, SSH keys, `.env`, passwords | pattern search (`hf_…`, `sk-…`, `ghp_…`, `gho_…`, `BEGIN … PRIVATE KEY`, `password`, `MODAL_TOKEN`) | none |
 | Local paths and user names | 252 + 61 + 27 + 12 + 4 occurrences of Windows paths under the user profile in 100 files | masked (`<LOCAL_WORKSPACE>`, `<LOCAL_APPDATA>`, `<HOME>`); post-check finds none, also inside `.gz`/`.xz` logs |
 | Cloud-account identifiers | Modal workspace name in app URLs and CLI notes | masked (`<modal-workspace>`, `<modal-profile>`); app ids kept (no access without credentials) |
@@ -181,5 +203,4 @@ Filled in at publication; see the end of this file and [`CHANGELOG.md`](../CHANG
 1. Archive release v1.0.0 on Zenodo (GitHub integration) to obtain a DOI, then cite it in the manuscript.
 2. Upload the split-42 E07-A checkpoint (1.58 GB, kept by the authors) to allow a Level 2 check on an official split.
 3. Publish the 14 E06 checkpoints as release assets (converted to safetensors with a recorded equivalence check).
-4. Re-run one E07 evaluation step (`run.py --stage eval`, CPU) from this repository with the benchmark to demonstrate
-   that the original evaluation regenerates the committed summaries.
+4. Re-run the evaluation steps of E05, E06 and E08 from a clean clone in the same way as E07 (§4b).

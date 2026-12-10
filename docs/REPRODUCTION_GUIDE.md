@@ -172,7 +172,10 @@ type or precision can change near-tied routes (in the post-hoc comparison of F42
 GPU, 18.1% of raw routes differed while the mean Sample-Avg changed by −0.06 points, not robustly). Re-runs should
 therefore be compared at the level of aggregate metrics and paired intervals, not route by route.
 
-**Status (authors): no training step was re-executed for this release** (no new GPU experiments, no cloud spending).
+**Status (authors):** the E07 evaluation step (`e07 eval`, CPU) was re-run from a fresh clone and regenerated every
+value of `results/summary.json` and `results/tables.md` exactly (details in
+[`REPRODUCIBILITY_AUDIT.md`](REPRODUCIBILITY_AUDIT.md), §4b). **No training step was re-executed for this release**
+(no new GPU experiments, no cloud spending).
 The training code is the code that produced the published records (commit hashes in each run record). The
 pre-flight checks of every step were executed.
 
