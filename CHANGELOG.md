@@ -1,0 +1,21 @@
+# Changelog
+
+All notable changes to this repository. Versions follow semantic versioning; the experiment records under `thesis/`
+never change after release (a correction would be published as a new, documented file).
+
+## [1.0.0] — 2026-12-11
+
+First public release, accompanying the manuscript "Compact Query Routing for Language Model Selection: Controlled
+Evaluation and Transfer on LLMRouterBench" (prepared for Applied Intelligence; unpublished).
+
+- `thesis/`: snapshot of the experiment records of E01–E08 from the authors' private repository (commit `6cc212a`),
+  567 files, local paths and cloud-account names masked; manifest with original and published SHA-256.
+- `preregistration/`: 12 protocol and amendment records exported from the private Git history, with commit hashes,
+  timestamps and SHA-256; separate English account of the three deviations.
+- `src/mirepro`, `scripts/`: CPU verification of all 183 manuscript numbers, re-run of 837 stored bootstrap intervals,
+  regeneration of tables, figures and result CSV files; Level 2 inference and ARC-Challenge reproduction with the
+  released checkpoint; Level 3 data preparation (pinned benchmark archive, checksums, rebuild of the study's inputs)
+  and wrappers with pre-flight checks for every original pipeline step.
+- `docs/`: protocol, reproduction guide, experiment mapping, data and model availability, compute requirements, known
+  limitations, reproducibility audit, proposed availability statements.
+- Tests (pytest) and a GitHub Actions workflow (CPU verification and secret scanning).

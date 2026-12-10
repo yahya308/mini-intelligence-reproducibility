@@ -1,0 +1,12 @@
+title = "Gitleaks configuration of mini-intelligence-reproducibility"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Reviewed on 2026-12-10: public Hugging Face revision hashes and SHA-256 digests of files and data, and one model name, matched by the generic-api-key rule. Not secrets."
+regexTarget = "match"
+regexes = [
+  '''(?i)(revision|sha256)"?\s*[:=]\s*"?[0-9a-f]{40}([0-9a-f]{24})?"?''',
+  '''api_model_name:\s*gte_Qwen2-7B-instruct''',
+]

@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+message: >-
+  If you use this reproducibility package, please cite the associated manuscript (unpublished; prepared for
+  Applied Intelligence) and this repository. No DOI has been assigned to the manuscript.
+title: >-
+  Reproducibility package for "Compact Query Routing for Language Model Selection: Controlled Evaluation and
+  Transfer on LLMRouterBench"
+type: software
+version: 1.0.0
+date-released: "2026-12-11"
+repository-code: "https://github.com/yahya308/mini-intelligence-reproducibility"
+url: "https://github.com/yahya308/mini-intelligence-reproducibility"
+authors:
+  - family-names: "Baltacı"
+    given-names: "Yahya"
+    affiliation: "Department of Computer Engineering, İstanbul Gedik University, İstanbul, Türkiye"
+  - family-names: "Akgüneş"
+    given-names: "Emirhan"
+    affiliation: "Department of Computer Engineering, İstanbul Gedik University, İstanbul, Türkiye"
+  - family-names: "Demirbaş"
+    given-names: "Berat"
+    affiliation: "Department of Computer Engineering, İstanbul Gedik University, İstanbul, Türkiye"
+keywords:
+  - large language model routing
+  - query-dependent model selection
+  - compact encoders
+  - distribution shift
+  - reproducibility
+  - LLMRouterBench
+preferred-citation:
+  type: unpublished
+  title: >-
+    Compact Query Routing for Language Model Selection: Controlled Evaluation and Transfer on LLMRouterBench
+  authors:
+    - family-names: "Baltacı"
+      given-names: "Yahya"
+    - family-names: "Akgüneş"
+      given-names: "Emirhan"
+    - family-names: "Demirbaş"
+      given-names: "Berat"
+  notes: "Manuscript prepared for submission to Applied Intelligence (Springer); not yet accepted or published."
+  year: 2026
+references:
+  - type: software
+    title: LLMRouterBench
+    authors:
+      - name: "LLMRouterBench contributors"
+    repository-code: "https://github.com/ynulihao/LLMRouterBench"
+    commit: "c77cb0506949d8f959e97967d2fefca0e8ff1b05"
+    license: MIT
+  - type: dataset
+    title: "LLMRouterBench benchmark results release (bench-release.tar.gz)"
+    authors:
+      - name: "LLMRouterBench contributors"
+    url: "https://huggingface.co/datasets/NPULH/LLMRouterBench"
+    commit: "b95870f9e60c589e82f7972c91ffa8de9ca89f85"
+    license: MIT
+  - type: software
+    title: "Mini Intelligence"
+    authors:
+      - family-names: "Baltacı"
+        given-names: "Yahya"
+    version: 2.0.0
+    repository-code: "https://github.com/yahya308/Mini-Intelligence"
+    url: "https://huggingface.co/Yahya308/Mini-Intelligence"
+    license: Apache-2.0
