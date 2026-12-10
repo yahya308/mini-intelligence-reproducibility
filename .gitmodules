@@ -1,0 +1,3 @@
+[submodule "external/LLMRouterBench"]
+	path = external/LLMRouterBench
+	url = https://github.com/ynulihao/LLMRouterBench.git

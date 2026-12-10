@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv*/
+build/
+dist/
+.pytest_cache/
+
+# Benchmark data, downloads and caches (never committed; see data/README.md)
+/data/llmrouterbench/
+/data/downloads/
+.cache/
+.huggingface/
+
+# Prompt-bearing experiment inputs (regenerated locally; see docs/REPRODUCTION_GUIDE.md)
+thesis/experiments/07_deep_finetune_long_context/inputs/
+thesis/experiments/08_baseline_routers/inputs/
+
+# Files restored by scripts/setup/restore_compressed.py (the .gz copies are the tracked versions)
+thesis/experiments/01_strict_zero_shot/artifacts/per_query.csv
+thesis/experiments/02_profile_assisted_zero_shot/artifacts/e02a_per_query.csv
+thesis/experiments/02_profile_assisted_zero_shot/artifacts/e02b_per_query.csv
+thesis/experiments/03_benchmark_informed/artifacts/e03_laya_types.csv
+thesis/experiments/04_top_k_category_routing/artifacts/test_routes.csv
+thesis/experiments/04_top_k_category_routing/archive/hard_training/artifacts/test_routes.csv
+thesis/experiments/05_difficulty_routing/artifacts/e05_laya_predictions.csv
+thesis/experiments/05_difficulty_routing/artifacts/knn_scores.csv
+thesis/experiments/08_baseline_routers/logs/local/fair_avengers.log
+thesis/experiments/08_baseline_routers/logs/local/replicate_avengers.log
+
+# Local inference outputs
+/outputs/
+
+# OS / IDE
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

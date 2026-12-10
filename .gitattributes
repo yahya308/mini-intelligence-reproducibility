@@ -1,0 +1,11 @@
+# Our own source and documentation: normalised to LF.
+* text=auto eol=lf
+# Snapshot of the experiment records and the preregistration exports: stored byte for byte (their SHA-256 are in
+# provenance/snapshot_manifest.csv and preregistration/MANIFEST.json), never converted.
+thesis/** -text
+preregistration/** -text
+*.gz binary
+*.xz binary
+*.npz binary
+*.pdf binary
+*.png binary
