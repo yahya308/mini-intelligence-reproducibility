@@ -1,0 +1,20 @@
+contrast,source_summary,pair,sample_mean_pp,sample_ci_above_zero,sample_ci_below_zero,sample_robust,dataset_mean_pp,dataset_ci_above_zero,dataset_ci_below_zero,dataset_robust
+E05 D-A,e05,D-A,0.56,2,0,no,0.78,1,0,no
+E06 B-A,e06,B_raw-A_raw,0.02,0,0,no,0.08,0,1,no
+C1,e07,C1_raw,0.76,3,0,positive,1.11,2,0,no
+C2,e07,C2_raw,-0.22,0,1,no,-0.05,0,0,no
+C3,e07,C3_raw,-0.86,0,2,no,-1.03,0,2,no
+C4,e07,C4_raw,-0.18,1,1,no,0.03,1,0,no
+C5,e07,C5_raw,-0.10,1,1,no,0.09,1,0,no
+E07-B - E07-A,e07b,B_raw-A_raw,-0.04,1,0,no,-0.62,1,1,no
+S1 E07-A - E06-B,e07b,A_raw-E06_B_raw,0.68,3,0,positive,1.05,0,0,no
+S2 E07-A - TF-IDF kNN,e07,D423_raw-knn_prefix,1.47,4,0,positive,1.83,2,0,no
+S3 E07-A - Best Single,e07,D423_raw-best_outer,4.06,5,0,positive,4.39,5,0,positive
+E07-A - Avengers (fair),e08,E07A-fair_avengers,0.42,1,0,no,0.66,1,0,no
+E07-A - EmbedLLM (fair),e08,E07A-fair_embedllm,0.09,0,0,no,0.55,0,0,no
+E07-A - GraphRouter (fair),e08,E07A-fair_graphrouter,2.82,5,0,positive,2.70,4,0,positive
+E07-A - gte-kNN,e08,E07A-ctrl_gte_knn,0.10,1,0,no,0.59,1,0,no
+E07-A - gte + head,e08,E07A-ctrl_gte_head,1.46,3,0,positive,1.57,2,0,no
+GraphRouter replication peak - fair,e08,rep_graphrouter:peak-fair_graphrouter,1.11,4,0,positive,1.19,3,0,positive
+Avengers replication - fair,e08,rep_avengers:routed-fair_avengers,0.13,0,0,no,0.31,1,0,no
+EmbedLLM replication peak - fair,e08,rep_embedllm_d1024:peak-fair_embedllm,-1.03,0,1,no,-0.02,0,0,no

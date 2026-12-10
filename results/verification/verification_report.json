@@ -1,0 +1,2177 @@
+{
+ "summary": {
+  "integrity": {
+   "pass": 3,
+   "fail": 0,
+   "skip": 0
+  },
+  "consistency": {
+   "pass": 29,
+   "fail": 0,
+   "skip": 0
+  },
+  "paper": {
+   "pass": 179,
+   "fail": 0,
+   "skip": 4
+  }
+ },
+ "paper_evidence_of_passed": {
+  "per-query": 140,
+  "constant": 5,
+  "run-record": 13,
+  "summary": 21
+ },
+ "checks": [
+  {
+   "group": "integrity",
+   "name": "snapshot files match provenance/snapshot_manifest.csv",
+   "status": "pass",
+   "detail": "567 files; 0 hash mismatches; 0 missing",
+   "evidence": "sha256",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "integrity",
+   "name": "preregistration exports match preregistration/MANIFEST.json",
+   "status": "pass",
+   "detail": "16 files; 0 mismatches",
+   "evidence": "sha256",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "integrity",
+   "name": "every protocol/amendment commit precedes its first results commit",
+   "status": "pass",
+   "detail": "12/12 records (Git committer dates)",
+   "evidence": "git-metadata",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "outcome matrix: 11,481 records x 20 candidates, binary",
+   "status": "pass",
+   "detail": "11481 records, 20 candidate columns",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07 F423_raw: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07 F423_gate: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07 Ffull_raw: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07 Ffull_gate: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07 D423_raw: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07 D423_gate: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07 Dfull_raw: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07 Dfull_gate: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07 Best Single: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E08 E07A: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E08 fair_avengers: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E08 fair_embedllm: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "17247/17247 records (ARC-Challenge rows are outside the 15-dataset outcome matrix); 2227 records without a route (run not performed)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E08 fair_graphrouter: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "17247/17247 records (ARC-Challenge rows are outside the 15-dataset outcome matrix); 2227 records without a route (run not performed)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E08 ctrl_gte_knn: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E08 ctrl_gte_head: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E06 A_raw: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E06 B_raw: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07-B: routed score = outcome of the routed model",
+   "status": "pass",
+   "detail": "18302/18302 records (ARC-Challenge rows are outside the 15-dataset outcome matrix)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07-A routes identical in the E07 and E08 route tables",
+   "status": "pass",
+   "detail": "19474 records",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07-A stored probabilities: argmax = recorded raw route",
+   "status": "pass",
+   "detail": "19474/19474 records",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "head output order = candidate order of the run records",
+   "status": "pass",
+   "detail": "DeepHermes-3-Llama-3-8B-Preview, DeepSeek-R1-0528-Qwen3-8B, DeepSeek-R1-Distill-Qwen-7B, ...",
+   "evidence": "run-record",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07: recomputed split metrics = stored summary",
+   "status": "pass",
+   "detail": "196 values, max |diff| 0.00e+00",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E08: recomputed split metrics = stored summary",
+   "status": "pass",
+   "detail": "90 values, max |diff| 1.13e-07 (E08 stored its metrics from float32 score arrays; tolerance 1e-6)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E07-B: recomputed split metrics = stored summary",
+   "status": "pass",
+   "detail": "56 values, max |diff| 0.00e+00",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "E06: recomputed split metrics = stored summary",
+   "status": "pass",
+   "detail": "28 values, max |diff| 0.00e+00",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "five-split means and population SDs = stored official means",
+   "status": "pass",
+   "detail": "36 values, max |diff| 3.72e-08 (tolerance 1e-6: E08 stored float32 accumulations)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "Dataset Oracle (LLMRouterBench definition) from the outcome matrix = Table-11 record",
+   "status": "pass",
+   "detail": "max |diff| 4.4e-05 points (record rounded to 4 dp)",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "consistency",
+   "name": "per-query Oracle per dataset = Table-11 record",
+   "status": "pass",
+   "detail": "max |diff| 4.3e-05 points",
+   "evidence": "per-query",
+   "expected": null,
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "ai.e01.all",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "47.72",
+   "observed": "47.72",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "ai.e01.random.all",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "49.14",
+   "observed": "49.14",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "ai.e01.split.diff",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$-1.34$",
+   "observed": "$-1.34$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "ai.encoder.gte",
+   "status": "pass",
+   "detail": "",
+   "evidence": "constant",
+   "expected": "7{,}069{,}121{,}024",
+   "observed": "7{,}069{,}121{,}024",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "ai.encoder.ratio",
+   "status": "pass",
+   "detail": "",
+   "evidence": "run-record",
+   "expected": "17.91",
+   "observed": "17.91",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "ai.encoder.reduction",
+   "status": "pass",
+   "detail": "",
+   "evidence": "run-record",
+   "expected": "94.4",
+   "observed": "94.4",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "ai.lcb.avengers.ci",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "[3.98, 7.01]",
+   "observed": "[3.98, 7.01]",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "ai.lcb.avengers.delta",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "5.40",
+   "observed": "5.40",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "ai.lcb.gteknn.ci",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "[1.61, 4.08]",
+   "observed": "[1.61, 4.08]",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "ai.lcb.gteknn.delta",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "2.84",
+   "observed": "2.84",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "arc.bs",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "93.77",
+   "observed": "93.77",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "arc.max",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "94.20",
+   "observed": "94.20",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "arc.min",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "93.43",
+   "observed": "93.43",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "arc.n",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "1{,}172",
+   "observed": "1{,}172",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "boot.draws",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "2{,}000",
+   "observed": "2{,}000",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "bs.davg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "68.01",
+   "observed": "68.01",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "bs.savg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "66.72",
+   "observed": "66.72",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "cal.const.ll",
+   "status": "pass",
+   "detail": "",
+   "evidence": "constant",
+   "expected": "0.6931",
+   "observed": "0.6931",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "cal.d423.arc.brier",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "0.1391",
+   "observed": "0.1391",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "cal.d423.brier",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "0.1935",
+   "observed": "0.1935",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "cal.d423.lcb.ll",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "0.7146",
+   "observed": "0.7146",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "cal.f423.arc.brier",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "0.1895",
+   "observed": "0.1895",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "cal.f423.brier",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "0.1982",
+   "observed": "0.1982",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "cmp.e07.cost.total",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "9.08",
+   "observed": "9.08",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "cmp.e07.gpuh",
+   "status": "pass",
+   "detail": "",
+   "evidence": "run-record",
+   "expected": "3.64",
+   "observed": "3.64",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.c1.d",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+1.11$",
+   "observed": "$+1.11$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.c1.d.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "2",
+   "observed": "2",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.c1.s",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+0.76$",
+   "observed": "$+0.76$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.c1.s.splits",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "42, 999, 3407",
+   "observed": "42, 999, 3407",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.c2.s",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$-0.22$",
+   "observed": "$-0.22$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.c3.s",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$-0.86$",
+   "observed": "$-0.86$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.c3.s.negsplits",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "2025, 3407",
+   "observed": "2025, 3407",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.e06.s",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+0.02$",
+   "observed": "$+0.02$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.e07b.d",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$-0.62$",
+   "observed": "$-0.62$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.e07b.s",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$-0.04$",
+   "observed": "$-0.04$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.s1.s",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+0.68$",
+   "observed": "$+0.68$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.s1.s.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "3",
+   "observed": "3",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.s2.s",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+1.47$",
+   "observed": "$+1.47$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.s2.s.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "4",
+   "observed": "4",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.s3.d",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+4.39$",
+   "observed": "$+4.39$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "con.s3.s",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+4.06$",
+   "observed": "$+4.06$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "do.paper.davg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "73.10",
+   "observed": "73.10",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "do.paper.gainb",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "8.30",
+   "observed": "8.30",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "do.split.davg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "73.74",
+   "observed": "73.74",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e01.minus.rnd",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$-1.42$",
+   "observed": "$-1.42$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e01.minus.rnd.ci",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "[$-2.08$, $-0.75$]",
+   "observed": "[$-2.08$, $-0.75$]",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e01.optbudget",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "192",
+   "observed": "192",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e01.opttokens",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "288",
+   "observed": "288",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e01.trunc",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "46.3",
+   "observed": "46.3",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e03.datasetrouter.davg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "71.79",
+   "observed": "71.79",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e03.datasetrouter.savg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "70.34",
+   "observed": "70.34",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e03.typeoracle.savg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "67.94",
+   "observed": "67.94",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e07a.below.oracle",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "19.23",
+   "observed": "19.23",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e07a.davg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "72.40",
+   "observed": "72.40",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e07a.davg.sd",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "1.06",
+   "observed": "1.06",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e07a.gainb",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "7.27",
+   "observed": "7.27",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e07a.minus.avengers",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "0.46",
+   "observed": "0.46",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e07a.minus.modelsat",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "0.52",
+   "observed": "0.52",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e07a.over.bs.davg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "4.39",
+   "observed": "4.39",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e07a.savg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "70.78",
+   "observed": "70.78",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e07b.w",
+   "status": "pass",
+   "detail": "",
+   "evidence": "run-record",
+   "expected": "0.3, 0.7, 0.7, 0.3, 1.0",
+   "observed": "0.3, 0.7, 0.7, 0.3, 1.0",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.avengers.d",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+0.66$",
+   "observed": "$+0.66$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.avengers.d.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "1",
+   "observed": "1",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.embedllm.d",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+0.55$",
+   "observed": "$+0.55$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.embedllm.d.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "0",
+   "observed": "0",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.graphrouter.d",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+2.70$",
+   "observed": "$+2.70$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.graphrouter.d.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "4",
+   "observed": "4",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.graphrouter.s",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+2.82$",
+   "observed": "$+2.82$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.graphrouter.s.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "5",
+   "observed": "5",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.gtehead.d",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+1.57$",
+   "observed": "$+1.57$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.gtehead.d.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "2",
+   "observed": "2",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.gtehead.s",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+1.46$",
+   "observed": "$+1.46$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.gtehead.s.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "3",
+   "observed": "3",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.gteknn.d",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+0.59$",
+   "observed": "$+0.59$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.con.gteknn.d.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "1",
+   "observed": "1",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.cost",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "18.08",
+   "observed": "18.08",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.det.embedllm",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "bit-identical",
+   "observed": "bit-identical",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.det.epochs",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "300",
+   "observed": "300",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.emb.last.noisefree",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "72.17",
+   "observed": "72.17",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.emb.peak.noisefree",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "72.03",
+   "observed": "72.03",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.grid.edges",
+   "status": "pass",
+   "detail": "",
+   "evidence": "run-record",
+   "expected": "Avengers and gte-kNN",
+   "observed": "Avengers and gte-kNN",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.gteknn.davg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "71.82",
+   "observed": "71.82",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.lcb.avengers",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "22.46",
+   "observed": "22.46",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.lcb.gtehead",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "41.90",
+   "observed": "41.90",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.lcb.gteknn",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "25.02",
+   "observed": "25.02",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.peak.avengers.d",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+0.31$",
+   "observed": "$+0.31$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.peak.embedllm.d",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$-0.02$",
+   "observed": "$-0.02$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.peak.graphrouter.d",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+1.19$",
+   "observed": "$+1.19$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.peak.graphrouter.d.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "3",
+   "observed": "3",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.rep.avengers",
+   "status": "pass",
+   "detail": "",
+   "evidence": "run-record",
+   "expected": "72.05",
+   "observed": "72.05",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.rep.avengers.delta",
+   "status": "pass",
+   "detail": "",
+   "evidence": "run-record",
+   "expected": "$+0.11$",
+   "observed": "$+0.11$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.rep.embedllm",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "71.83",
+   "observed": "71.83",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.rep.embedllm.delta",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "$+0.59$",
+   "observed": "$+0.59$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.rep.graphrouter",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "70.90",
+   "observed": "70.90",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "e08.rep.graphrouter.delta",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "$+0.61$",
+   "observed": "$+0.61$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "hp.encoder.params",
+   "status": "pass",
+   "detail": "",
+   "evidence": "run-record",
+   "expected": "394{,}781{,}696",
+   "observed": "394{,}781{,}696",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "hw.acc.s",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$-0.06$",
+   "observed": "$-0.06$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "hw.changed.all",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "3{,}524",
+   "observed": "3{,}524",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "hw.changed.all.pct",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "18.1",
+   "observed": "18.1",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "hw.changed.off",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "3{,}259",
+   "observed": "3{,}259",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "hw.gap.changed",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "0.0126",
+   "observed": "0.0126",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "hw.gap.unchanged",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "0.0305",
+   "observed": "0.0305",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "hw.off.e06aright",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "324",
+   "observed": "324",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "hw.off.f423right",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "314",
+   "observed": "314",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "hw.rows.all",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "19{,}474",
+   "observed": "19{,}474",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "hw.rows.off",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "17{,}247",
+   "observed": "17{,}247",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lad.e01.savg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "47.76",
+   "observed": "47.76",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lad.e02a.savg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "56.81",
+   "observed": "56.81",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lad.e03.savg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "67.40",
+   "observed": "67.40",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lad.e05d.savg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "68.25",
+   "observed": "68.25",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lad.e06a.savg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "70.08",
+   "observed": "70.08",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lad.e07a.savg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "70.78",
+   "observed": "70.78",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lad.knn.savg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "69.31",
+   "observed": "69.31",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "laya.rev",
+   "status": "pass",
+   "detail": "",
+   "evidence": "run-record",
+   "expected": "e333cb7",
+   "observed": "e333cb7",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "laya.version",
+   "status": "pass",
+   "detail": "",
+   "evidence": "run-record",
+   "expected": "0.4.37",
+   "observed": "0.4.37",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lcb.bs",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "67.68",
+   "observed": "67.68",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lcb.c1",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$-10.43$",
+   "observed": "$-10.43$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lcb.c1.ci",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "[$-12.51$, $-8.25$]",
+   "observed": "[$-12.51$, $-8.25$]",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lcb.dfull.gate",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "60.57",
+   "observed": "60.57",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lcb.dfullgate.minus.bs",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$-7.11$",
+   "observed": "$-7.11$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lcb.e07a",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "27.87",
+   "observed": "27.87",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lcb.e07a.gate.thr",
+   "status": "pass",
+   "detail": "",
+   "evidence": "run-record",
+   "expected": "0.01",
+   "observed": "0.01",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lcb.e07a.minus.bs",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$-39.81$",
+   "observed": "$-39.81$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lcb.e07a.minus.bs.ci",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "[$-43.13$, $-36.68$]",
+   "observed": "[$-43.13$, $-36.68$]",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lcb.f423",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "38.29",
+   "observed": "38.29",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lcb.n",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "1{,}055",
+   "observed": "1{,}055",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lcbmix.e07a.model",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "Qwen2.5-Coder-7B-Instruct",
+   "observed": "Qwen2.5-Coder-7B-Instruct",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "lcbmix.f423.coder",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "65.9",
+   "observed": "65.9",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "len.lcb423",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "77.7",
+   "observed": "77.7",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "len.share423",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "34.9",
+   "observed": "34.9",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "len.uniquetest",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "9{,}512",
+   "observed": "9{,}512",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "n.cells",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "300",
+   "observed": "300",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "n.cells.ok",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "299",
+   "observed": "299",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "n.fit42",
+   "status": "pass",
+   "detail": "",
+   "evidence": "run-record",
+   "expected": "6{,}825",
+   "observed": "6{,}825",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "n.mmlupro.prompts",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "1{,}000",
+   "observed": "1{,}000",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "n.mmlupro.records",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "1{,}001",
+   "observed": "1{,}001",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "n.queries",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "11{,}481",
+   "observed": "11{,}481",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "n.queries.paper",
+   "status": "pass",
+   "detail": "",
+   "evidence": "constant",
+   "expected": "11{,}480",
+   "observed": "11{,}480",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "n.test.max",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "3{,}450",
+   "observed": "3{,}450",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "n.test.min",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "3{,}448",
+   "observed": "3{,}448",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "n.val42",
+   "status": "pass",
+   "detail": "",
+   "evidence": "run-record",
+   "expected": "1{,}206",
+   "observed": "1{,}206",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "or.davg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "91.64",
+   "observed": "91.64",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.aime.onequery",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "5.56",
+   "observed": "5.56",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.aime.testrows",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "18",
+   "observed": "18",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.belowbs.nohead.list",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "LiveCodeBench, FinQA, EmoryNLP",
+   "observed": "LiveCodeBench, FinQA, EmoryNLP",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.belowbs.nohead.n",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "3",
+   "observed": "3",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.bs.livecodebench",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "67.57",
+   "observed": "67.57",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.e07a.abovebs",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "9",
+   "observed": "9",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.e07a.abovedo",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "4",
+   "observed": "4",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.e07a.abovedo.list",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "HumanEval, KOR-Bench, K\\&K, BBH",
+   "observed": "HumanEval, KOR-Bench, K\\&K, BBH",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.e07a.belowbs.list",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "AIME, LiveCodeBench, FinQA, EmoryNLP, MELD",
+   "observed": "AIME, LiveCodeBench, FinQA, EmoryNLP, MELD",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.e07a.livecodebench",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "66.94",
+   "observed": "66.94",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.e07a.within1do",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "12",
+   "observed": "12",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.gain1.ds",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "MBPP",
+   "observed": "MBPP",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.gain1.pp",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+21.23$",
+   "observed": "$+21.23$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.gain2.ds",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "HumanEval",
+   "observed": "HumanEval",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.gain2.pp",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+19.20$",
+   "observed": "$+19.20$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.gain3.ds",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "BBH",
+   "observed": "BBH",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.gain3.pp",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$+6.48$",
+   "observed": "$+6.48$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pd.headroom.share",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "86",
+   "observed": "86",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pub.avengers",
+   "status": "pass",
+   "detail": "",
+   "evidence": "constant",
+   "expected": "71.94",
+   "observed": "71.94",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "pub.graphrouter",
+   "status": "pass",
+   "detail": "",
+   "evidence": "constant",
+   "expected": "70.29",
+   "observed": "70.29",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "q.nomodel",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "9.6",
+   "observed": "9.6",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "q.onetothree",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "12.0",
+   "observed": "12.0",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "qcoder.humaneval",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "76.00",
+   "observed": "76.00",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "qcoder.mbpp",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "75.49",
+   "observed": "75.49",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "qwen3.humaneval",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "58.40",
+   "observed": "58.40",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "qwen3.mbpp",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "53.92",
+   "observed": "53.92",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "rnd.davg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "48.22",
+   "observed": "48.22",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "rnd.savg",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "49.10",
+   "observed": "49.10",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "sub.c3.short",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "$-1.02$",
+   "observed": "$-1.02$",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "tmlr.codeshare",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "61.4",
+   "observed": "61.4",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "tmlr.distinct.prompts",
+   "status": "pass",
+   "detail": "",
+   "evidence": "summary",
+   "expected": "11{,}467",
+   "observed": "11{,}467",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "tmlr.dslabel.gap",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "0.61",
+   "observed": "0.61",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "tmlr.lcb.fit42",
+   "status": "skip",
+   "detail": "LiveCodeBench rows in the seed-42 fitting partition (inner partition groups by prompt text)",
+   "evidence": "needs-benchmark-data",
+   "expected": "622",
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "tmlr.lcb.mean-selected-prob",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "54.20",
+   "observed": "54.20",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "tmlr.lcb.val42",
+   "status": "skip",
+   "detail": "LiveCodeBench rows in the seed-42 validation partition (inner partition groups by prompt text)",
+   "evidence": "needs-benchmark-data",
+   "expected": "116",
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "tmlr.oracle.abs1",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "9",
+   "observed": "9",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "tmlr.overlap.max",
+   "status": "skip",
+   "detail": "seed-42 validation rows inside the other splits' test sets (needs the inner partition)",
+   "evidence": "needs-benchmark-data",
+   "expected": "390",
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "tmlr.overlap.min",
+   "status": "skip",
+   "detail": "seed-42 validation rows inside the other splits' test sets (needs the inner partition)",
+   "evidence": "needs-benchmark-data",
+   "expected": "343",
+   "observed": null,
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "tmlr.vsbs.avengers.d.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "5",
+   "observed": "5",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "tmlr.vsbs.embedllm.d.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "5",
+   "observed": "5",
+   "extra": {}
+  },
+  {
+   "group": "paper",
+   "name": "tmlr.vsbs.graphrouter.d.pos",
+   "status": "pass",
+   "detail": "",
+   "evidence": "per-query",
+   "expected": "5",
+   "observed": "5",
+   "extra": {}
+  }
+ ]
+}

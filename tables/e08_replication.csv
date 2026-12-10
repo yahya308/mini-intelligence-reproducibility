@@ -1,0 +1,4 @@
+router,published,rerun,delta_pp,last_epoch,verdict,source
+Avengers,71.94,72.05,+0.11,n/a,reproduced,thesis/experiments/08_baseline_routers/results/summary.json :: replication.rep_avengers
+EmbedLLM,71.24,71.83,+0.59,68.81,reproduced,thesis/experiments/08_baseline_routers/results/summary.json :: replication.rep_embedllm_d1024
+GraphRouter,70.29,70.90,+0.61,68.04,reproduced,thesis/experiments/08_baseline_routers/results/summary.json :: replication.rep_graphrouter

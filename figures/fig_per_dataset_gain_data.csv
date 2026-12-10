@@ -1,0 +1,16 @@
+dataset_id,dataset,e07a_minus_qwen3_pp,dataset_oracle_minus_qwen3_pp
+mbpp,MBPP,21.23,21.57
+humaneval,HumanEval,19.20,18.00
+bbh,BBH,6.48,5.25
+korbench,KOR-Bench,6.23,3.99
+kandk,K&K,4.83,3.98
+gpqa,GPQA,4.67,5.33
+mmlupro,MMLU-Pro,3.40,3.53
+mathbench,MathBench,2.67,2.67
+medqa,MedQA,1.88,2.09
+math500,MATH-500,0.00,2.13
+meld,MELD,-0.38,2.27
+livecodebench,LiveCodeBench,-0.63,0.00
+finqa,FinQA,-0.64,0.00
+emorynlp,EmoryNLP,-0.86,0.00
+aime,AIME,-2.22,5.56

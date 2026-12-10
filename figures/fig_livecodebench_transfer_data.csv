@@ -1,0 +1,12 @@
+router,livecodebench_pct
+Best Single (Qwen3-8B),67.68
+Dfull + Best-Single fallback,60.57
+gte + success head (control),41.90
+"Dfull (full FT, full)",39.91
+TF-IDF kNN (E05),39.43
+"F423 (frozen, 423)",38.29
+E07-B (kNN blend),33.18
+"Ffull (frozen, full)",31.47
+"E07-A (full FT, 423)",27.87
+gte-kNN (control),25.02
+"Avengers, re-run (fair arm)",22.46

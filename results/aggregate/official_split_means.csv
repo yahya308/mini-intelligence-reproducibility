@@ -1,0 +1,34 @@
+method,description,dataset_avg_mean_pct,dataset_avg_sd_pct,sample_avg_mean_pct,sample_avg_sd_pct,gain_at_b_pct,gap_at_o_pct
+random_expected,"Random choice, expected value (mean of the 20 candidates' outcomes)",48.2181,0.6028,49.0969,0.4870,-27.7473,47.7068
+best_outer,Best Single: candidate with the highest training-split accuracy (Qwen3-8B in every split),68.0125,1.0760,66.7189,0.8712,0.0000,26.1195
+best_fit,Best Single chosen on the ~85% fitting partition (used by the fallback),68.0125,1.0760,66.7189,0.8712,0.0000,26.1195
+knn_prefix,"E05 TF-IDF kNN, k=32, first 423 tokens",70.5704,0.9911,69.3106,0.5088,4.4377,23.4413
+knn_headtail,"E05 TF-IDF kNN, k=32, head+tail 423-token view",70.3347,0.7481,69.0323,0.4167,4.1028,23.7156
+e05_hybrid,E05 hybrid: kNN + category x difficulty table,70.4762,0.8634,69.7301,0.4074,4.1763,23.5552
+E06_A_raw,E06-A frozen encoder + success head (laptop GPU),71.2722,0.8801,70.0760,0.9100,5.6700,22.6904
+E06_B_raw,E06-B LoRA r=8 + head (laptop GPU),71.3486,1.1094,70.0992,0.9232,5.5867,22.6001
+E06_A_gate,E06-A with Best-Single fallback,71.1632,1.0175,69.9369,0.8359,5.5237,22.7641
+E06_B_gate,E06-B with Best-Single fallback,71.3178,1.2208,69.9078,0.9282,5.6632,22.5974
+F423_raw,"E07 F423 frozen, 423-token view",71.2898,1.0893,70.0180,0.9798,5.5776,22.6834
+F423_gate,F423 with fallback,71.1348,0.7565,69.7513,0.6764,5.4482,22.8153
+Ffull_raw,"E07 Ffull frozen, full input",71.2375,1.0600,69.7977,0.7073,5.4150,22.7581
+Ffull_gate,Ffull with fallback,71.1834,0.8000,69.8035,0.5835,5.5013,22.7226
+D423_raw,"E07-A (= D423): full fine-tuning, 423-token view",72.4031,1.0580,70.7776,0.5772,7.2743,21.4980
+D423_gate,E07-A with fallback,72.0792,0.9298,70.4007,0.8298,6.7552,21.8069
+Dfull_raw,"E07 Dfull: full fine-tuning, full input",71.3779,0.5127,69.9194,0.4478,5.5087,22.6482
+Dfull_gate,Dfull with fallback,71.4083,0.6050,69.8614,0.7386,5.6149,22.5779
+E07B,E07-B: E07-A blended with TF-IDF kNN (weight on inner validation),71.7822,1.4397,70.7369,0.9490,6.4075,22.1544
+oracle,per-query Oracle,91.6369,0.8527,90.1722,0.4979,40.2462,0.0000
+dataset_oracle_split,Dataset Oracle chosen within each split (hindsight),73.7391,1.2223,71.2993,0.5962,9.3141,19.9890
+fair_avengers,E08 fair arm: Avengers,71.7404,1.6939,70.3542,1.0842,6.3161,22.1946
+fair_embedllm,E08 fair arm: EmbedLLM,71.8506,0.6119,70.6905,0.4690,6.4904,22.0498
+fair_graphrouter,E08 fair arm: GraphRouter (receives the dataset task description),69.7031,0.9456,67.9539,0.8474,2.7782,24.3839
+ctrl_gte_knn,E08 control: kNN on frozen gte-Qwen2-7B embeddings,71.8159,0.8563,70.6731,0.8126,6.5395,22.0590
+ctrl_gte_head,E08 control: E06-style success head on frozen gte embeddings,70.8321,0.9171,69.3165,0.6834,4.7977,23.2175
+rep_avengers:routed,E08 replication: Avengers (published settings),72.0464,0.7555,70.4818,0.6608,6.8125,21.8463
+rep_embedllm_d1024:peak,"E08 replication: EmbedLLM, best test epoch (published selection)",71.8299,0.7717,69.6584,0.5730,6.2234,22.1068
+rep_embedllm_d1024:last,"E08 replication: EmbedLLM, last epoch",68.8129,0.5770,67.2465,0.4575,1.5245,25.4193
+rep_embedllm_d1024:peak_noisefree,"EmbedLLM best epoch, evaluated without training-time input noise",72.0317,0.6924,70.9920,0.4432,6.7181,21.8918
+rep_embedllm_d1024:last_noisefree,"EmbedLLM last epoch, evaluated without training-time input noise",72.1696,0.8437,71.0732,0.3662,7.0079,21.7170
+rep_graphrouter:peak,"E08 replication: GraphRouter, best test checkpoint (published selection)",70.8974,0.7741,69.0613,0.4791,4.9652,23.0799
+rep_graphrouter:last,"E08 replication: GraphRouter, last epoch",68.0452,0.2551,66.5217,0.3157,0.3543,26.1478
