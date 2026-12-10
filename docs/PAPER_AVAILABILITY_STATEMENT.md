@@ -8,7 +8,7 @@ angle brackets must be filled once they exist; do not cite a DOI before it has b
 
 > The code, configurations and recorded outputs needed to reproduce this study are publicly available at
 > https://github.com/yahya308/mini-intelligence-reproducibility (release v1.0.0, commit
-> <RELEASE_COMMIT_SHA>; archived at <ZENODO_DOI, if minted>). The repository contains the original training,
+> dc0bc160fb4820433b15b236219894c4c9584ffd; archived at <ZENODO_DOI — add only after it has been minted>). The repository contains the original training,
 > evaluation and baseline-wrapper code of all experimental stages (E01–E08), the experiment configurations, split
 > seeds and run records, the per-query routing decisions and predicted probabilities, the paired-bootstrap analyses,
 > the internal preregistration records with their commit hashes and dated amendments, and scripts that recompute

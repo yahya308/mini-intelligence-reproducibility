@@ -3,7 +3,15 @@
 All notable changes to this repository. Versions follow semantic versioning; the experiment records under `thesis/`
 never change after release (a correction would be published as a new, documented file).
 
+## [Unreleased]
+
+- Record of the v1.0.0 publication (`docs/REPRODUCIBILITY_AUDIT.md`, §8) and of its commit in the proposed
+  availability statement.
+
 ## [1.0.0] — 2026-12-11
+
+Tag `v1.0.0`, commit `dc0bc160fb4820433b15b236219894c4c9584ffd`;
+https://github.com/yahya308/mini-intelligence-reproducibility/releases/tag/v1.0.0
 
 First public release, accompanying the manuscript "Compact Query Routing for Language Model Selection: Controlled
 Evaluation and Transfer on LLMRouterBench" (prepared for Applied Intelligence; unpublished).

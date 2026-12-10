@@ -4,7 +4,8 @@ Short note for whoever edits the Applied Intelligence manuscript (LaTeX sources 
 repository did not modify them).
 
 1. **Repository is public**: https://github.com/yahya308/mini-intelligence-reproducibility — release `v1.0.0`
-   (commit and tag in [`CHANGELOG.md`](../CHANGELOG.md)). Replace `[REPRODUCIBILITY_REPOSITORY_URL]` and the
+   (https://github.com/yahya308/mini-intelligence-reproducibility/releases/tag/v1.0.0, commit
+   `dc0bc160fb4820433b15b236219894c4c9584ffd`). Replace `[REPRODUCIBILITY_REPOSITORY_URL]` and the
    "planned release" sentences with the text in [`PAPER_AVAILABILITY_STATEMENT.md`](PAPER_AVAILABILITY_STATEMENT.md)
    (Code and model availability, Data availability, two sentences in Limitations and Implementation).
 2. **All numbers verified, no correction needed.** All 183 `\res{}` numbers of the 2026-12-10 draft were recomputed

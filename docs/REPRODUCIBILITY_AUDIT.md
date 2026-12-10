@@ -196,7 +196,16 @@ figures beyond regenerated plots of the authors' own results.
 
 ## 8. Publication record
 
-Filled in at publication; see the end of this file and [`CHANGELOG.md`](../CHANGELOG.md).
+| Item | Value |
+|---|---|
+| Repository | https://github.com/yahya308/mini-intelligence-reproducibility (public since 2026-12-11; created private on 2026-12-10 and published after the checks above) |
+| Release | `v1.0.0` — https://github.com/yahya308/mini-intelligence-reproducibility/releases/tag/v1.0.0 |
+| Release commit | `dc0bc160fb4820433b15b236219894c4c9584ffd` (annotated tag object `54b83cd6`) |
+| Artifact manifest | `reproduction_artifact_manifest_v1.0.0.json` (release asset): SHA-256 of all 714 files of the release commit and the pinned external artefacts; SHA-256 of the manifest `5572c297cdd0f8dd36c89a949df6bc18c76ae3842957c35f9177ab0d443b82f0` |
+| CI on the release commit | GitHub Actions run 48646290638: Level 1 verification on Ubuntu (Python 3.10, 3.12) and Windows (Python 3.12), clean install from `requirements.txt`, tests, regeneration check, Gitleaks on the full history — all passed |
+| Earlier CI runs | three runs failed before the release and were fixed: a documentation-path test that assumed the extracted benchmark, and two report columns whose sub-1e-12 residuals differed between numpy builds (no reported value changed) |
+| Persistent identifier | none yet (Zenodo archiving requires the authors' account; see §9) |
+| Commits | authored with the GitHub no-reply identity of the first author; no AI co-author lines (AI assistance is disclosed in the README) |
 
 ## 9. Possible follow-ups (not done; need the authors' decision)
 
