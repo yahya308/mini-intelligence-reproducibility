@@ -39,11 +39,11 @@ Evidence class of the manuscript numbers that passed: constant 5, per-query 140,
 | consistency | E07-A routes identical in the E07 and E08 route tables | pass | per-query |  |  | 19474 records |
 | consistency | E07-A stored probabilities: argmax = recorded raw route | pass | per-query |  |  | 19474/19474 records |
 | consistency | head output order = candidate order of the run records | pass | run-record |  |  | DeepHermes-3-Llama-3-8B-Preview, DeepSeek-R1-0528-Qwen3-8B, DeepSeek-R1-Distill-Qwen-7B, ... |
-| consistency | E07: recomputed split metrics = stored summary | pass | per-query |  |  | 196 values, max \|diff\| 0.00e+00 |
-| consistency | E08: recomputed split metrics = stored summary | pass | per-query |  |  | 90 values, max \|diff\| 1.13e-07 (E08 stored its metrics from float32 score arrays; tolerance 1e-6) |
-| consistency | E07-B: recomputed split metrics = stored summary | pass | per-query |  |  | 56 values, max \|diff\| 0.00e+00 |
-| consistency | E06: recomputed split metrics = stored summary | pass | per-query |  |  | 28 values, max \|diff\| 0.00e+00 |
-| consistency | five-split means and population SDs = stored official means | pass | per-query |  |  | 36 values, max \|diff\| 3.72e-08 (tolerance 1e-6: E08 stored float32 accumulations) |
+| consistency | E07: recomputed split metrics = stored summary | pass | per-query |  |  | 196 values, max \|diff\| <1e-12 |
+| consistency | E08: recomputed split metrics = stored summary | pass | per-query |  |  | 90 values, max \|diff\| 1.1e-07 (E08 stored its metrics from float32 score arrays; tolerance 1e-6) |
+| consistency | E07-B: recomputed split metrics = stored summary | pass | per-query |  |  | 56 values, max \|diff\| <1e-12 |
+| consistency | E06: recomputed split metrics = stored summary | pass | per-query |  |  | 28 values, max \|diff\| <1e-12 |
+| consistency | five-split means and population SDs = stored official means | pass | per-query |  |  | 36 values, max \|diff\| 3.7e-08 (tolerance 1e-6: E08 stored float32 accumulations) |
 | consistency | Dataset Oracle (LLMRouterBench definition) from the outcome matrix = Table-11 record | pass | per-query |  |  | max \|diff\| 4.4e-05 points (record rounded to 4 dp) |
 | consistency | per-query Oracle per dataset = Table-11 record | pass | per-query |  |  | max \|diff\| 4.3e-05 points |
 | paper | ai.e01.all | pass | per-query | 47.72 | 47.72 |  |

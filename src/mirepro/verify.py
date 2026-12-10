@@ -37,6 +37,11 @@ class Check:
     extra: dict = field(default_factory=dict)
 
 
+def _fmt(x: float) -> str:
+    """Differences below 1e-12 depend on the numpy build (summation order); report them platform-independently."""
+    return "<1e-12" if x < 1e-12 else f"{x:.1e}"
+
+
 def _sha(path):
     h = hashlib.sha256()
     with open(path, "rb") as fh:
@@ -148,7 +153,7 @@ def consistency() -> list[Check]:
                     worst = max(worst, abs(rec[metric] - ref[metric]))
                     n += 1
         return Check("consistency", f"{title}: recomputed split metrics = stored summary",
-                     "pass" if n and worst < tol else "fail", f"{n} values, max |diff| {worst:.2e}" + note, "per-query")
+                     "pass" if n and worst < tol else "fail", f"{n} values, max |diff| {_fmt(worst)}" + note, "per-query")
 
     s7 = R.summary("e07")
     out.append(cmp_summary(s7, {k: k for k in ("best_outer", "knn_prefix", "knn_headtail", "e05_hybrid", "E06_A_raw",
@@ -173,7 +178,7 @@ def consistency() -> list[Check]:
         for k in ("sample_avg_mean", "sample_avg_sd", "dataset_avg_mean", "dataset_avg_sd"):
             worst, n = max(worst, abs(o[k] - ref[k])), n + 1
     out.append(Check("consistency", "five-split means and population SDs = stored official means",
-                     "pass" if worst < 1e-6 else "fail", f"{n} values, max |diff| {worst:.2e} (tolerance 1e-6: E08 "
+                     "pass" if worst < 1e-6 else "fail", f"{n} values, max |diff| {_fmt(worst)} (tolerance 1e-6: E08 "
                      "stored float32 accumulations)", "per-query"))
 
     # outcome-matrix references vs the Table-11 check record
@@ -181,12 +186,12 @@ def consistency() -> list[Check]:
     do = D.dataset_oracle_paper_definition()
     worst = max(abs(100 * do[d] - v) for d, v in zip(R.DATASETS, t11["dataset_oracle_paper_definition"]["ours"]))
     out.append(Check("consistency", "Dataset Oracle (LLMRouterBench definition) from the outcome matrix = Table-11 record",
-                     "pass" if worst < 6e-5 else "fail", f"max |diff| {worst:.1e} points (record rounded to 4 dp)",
+                     "pass" if worst < 6e-5 else "fail", f"max |diff| {_fmt(worst)} points (record rounded to 4 dp)",
                      "per-query"))
     orc = D.official("oracle")["per_dataset"]
     worst = max(abs(100 * orc[d] - v) for d, v in zip(R.DATASETS, t11["oracle"]["ours"]))
     out.append(Check("consistency", "per-query Oracle per dataset = Table-11 record", "pass" if worst < 6e-5 else "fail",
-                     f"max |diff| {worst:.1e} points", "per-query"))
+                     f"max |diff| {_fmt(worst)} points", "per-query"))
     return out
 
 
