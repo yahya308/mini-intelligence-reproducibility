@@ -1,0 +1,46 @@
+id: E07
+title: Controlled encoder-adaptation and input-length comparison (2 x 2) and the release candidate E07-A (= D423)
+code_dir: thesis/experiments/07_deep_finetune_long_context
+preregistration: [E07-protocol, E07-amendment-1, E07-amendment-2, E07-amendment-3]
+arms:
+  F423: frozen encoder, 423-token view (repeats E06-A on another GPU)
+  Ffull: frozen encoder, full input (up to about 2,600 tokens)
+  D423: full fine-tuning of all 394,781,696 encoder parameters, 423-token view; E07-A by the release-candidate rule
+  Dfull: full fine-tuning, full input
+contrasts: {C1: D423 - F423, C2: Ffull - F423, C3: Dfull - D423, C4: Dfull - E06-B, C5: Dfull - F423}
+primary_metric: sample_avg of raw routing
+release_candidate_rule: lowest five-split mean best-epoch validation BCE (D423 0.5615; F423 0.5726; Ffull 0.5736; Dfull 0.5647)
+settings:  # thesis/experiments/07_deep_finetune_long_context/results/runs/D423/42.json :: config.settings
+  encoder: {model: convaiinnovations/laya, revision: e333cb7c823cd1787276228260f56d02fbf5180b, layers: 28, parameters: 394781696}
+  head: {architecture: "LayerNorm, 1024->128, GELU, dropout 0.1, 128->20", parameters: 135828}
+  encoder_lr: 5.0e-5      # stage 0 grid {1e-5, 2e-5, 5e-5} on seed-42 inner validation only; reused for all runs
+  head_lr: 1.0e-3
+  weight_decay: 0.01
+  optimizer: AdamW(betas=(0.9, 0.999), eps=1e-8)
+  schedule: linear warm-up over 6% of the steps, then linear decay; 5 epochs of steps
+  max_epochs: 5
+  patience: 2
+  logical_batch: 16
+  precision: fp32 master weights with bf16 autocast; last-layer MLP in fp32 at the CLS position
+  gradient_checkpoint_token_threshold: 2048
+  init_seed: 42
+  epoch_selection: lowest inner-validation BCE, earliest epoch on ties
+  fallback_threshold_grid: [0, 0.01, 0.025, 0.05, 0.10, 0.20, inf]
+  frozen_head: {epochs: 16, batch: 128, lr: 1.0e-3, weight_decay: 0.01}
+runs: ["42", "999", "2024", "2025", "3407", livecodebench, arcc]
+records: [results/summary.json, "results/runs/<arm>/<run>.json", results/lr_selection.json, "results/run_info_<stage>.json",
+          "artifacts/probs_<arm>.npz", artifacts/routes.csv.gz, artifacts/comparison_scores.csv.gz, results/posthoc.json,
+          results/checkpoint_manifest.json]
+environment: laya 0.4.37 + torch 2.14.0+cu130 + transformers 5.17.0 (cloud image requirements-cloud.txt; Python 3.12.16)
+hardware: Modal cloud, NVIDIA L40S 48 GB, one GPU per stage; 3.64 summed stage GPU-hours; 9.08 USD including set-up
+cloud: thesis/experiments/07_deep_finetune_long_context/CLOUD.md (Modal launcher cloud/modal_e07.py; needs a Modal account)
+needs: [benchmark, submodule, restored_artifacts, laya_new]
+steps:
+  - {name: inputs, command: thesis/experiments/07_deep_finetune_long_context/export_inputs.py, device: cpu}
+  - {name: tests, command: thesis/experiments/07_deep_finetune_long_context/test_e07_model.py -v, device: gpu}
+  - {name: frozen, command: thesis/experiments/07_deep_finetune_long_context/run.py --stage frozen --amp bf16, device: gpu, transfer: true}
+  - {name: lr, command: thesis/experiments/07_deep_finetune_long_context/run.py --stage lr --deep full --amp bf16, device: gpu}
+  - {name: deep423, command: thesis/experiments/07_deep_finetune_long_context/run.py --stage deep423 --deep full --amp bf16 --gc-tokens 2048 --vram-cap auto --save-checkpoint-for arcc, device: gpu, transfer: true, vram_gb: 40}
+  - {name: deepfull, command: thesis/experiments/07_deep_finetune_long_context/run.py --stage deepfull --deep full --amp bf16 --gc-tokens 2048 --vram-cap auto --save-checkpoint-for arcc, device: gpu, transfer: true, vram_gb: 40}
+  - {name: eval, command: thesis/experiments/07_deep_finetune_long_context/run.py --stage eval, device: cpu, transfer: true}
+  - {name: posthoc, command: thesis/experiments/07_deep_finetune_long_context/posthoc_analysis.py, device: cpu}

@@ -1,0 +1,732 @@
+# Numbers printed in the manuscript, exported from its LaTeX source (\res{key} macros).
+# Manuscript: "Compact Query Routing for Language Model Selection: Controlled Evaluation and Transfer on
+# LLMRouterBench" (Applied Intelligence submission version, local revision of 2026-12-10).
+# `printed` is the literal LaTeX value; `source` is the provenance comment the authors' generator wrote next to it
+# (paths are relative to the experiment tree, i.e. to thesis/ in this repository).
+# scripts/verify_results.py recomputes every key from the recorded outputs (src/mirepro/paper_values.py) and
+# compares after removing LaTeX markup only. If the manuscript changes, re-export this file; never edit values by
+# hand to make a check pass.
+manuscript_revision: "2026-12-10 (Applied Intelligence submission draft)"
+numbers:
+  "ai.e01.all":
+    printed: "47.72"
+    used_in: [04_routers.tex]
+  "ai.e01.random.all":
+    printed: "49.14"
+    used_in: [04_routers.tex]
+  "ai.e01.split.diff":
+    printed: "$-1.34$"
+    used_in: [06_results.tex]
+  "ai.encoder.gte":
+    printed: "7{,}069{,}121{,}024"
+    used_in: [05_experimental_setup.tex]
+  "ai.encoder.ratio":
+    printed: "17.91"
+    used_in: [06_results.tex, 07_discussion.tex]
+  "ai.encoder.reduction":
+    printed: "94.4"
+    used_in: [01_introduction.tex, 08_conclusion.tex, main.tex]
+  "ai.lcb.avengers.ci":
+    printed: "[3.98, 7.01]"
+    used_in: [06_results.tex]
+  "ai.lcb.avengers.delta":
+    printed: "5.40"
+    used_in: [06_results.tex]
+  "ai.lcb.gteknn.ci":
+    printed: "[1.61, 4.08]"
+    used_in: [06_results.tex]
+  "ai.lcb.gteknn.delta":
+    printed: "2.84"
+    used_in: [06_results.tex]
+  "arc.bs":
+    printed: "93.77"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.arcc.metrics.best_outer.sample_avg"
+  "arc.max":
+    printed: "94.20"
+    used_in: [06_results.tex]
+    source: "computed: max ARC accuracy over the transfer-table routers"
+  "arc.min":
+    printed: "93.43"
+    used_in: [06_results.tex]
+    source: "computed: min ARC accuracy over the transfer-table routers"
+  "arc.n":
+    printed: "1{,}172"
+    used_in: [03_setup.tex, 06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.arcc.n_test"
+  "boot.draws":
+    printed: "2{,}000"
+    used_in: [05_experimental_setup.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: bootstrap.draws"
+  "bs.davg":
+    printed: "68.01"
+    used_in: [01_introduction.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_means.best_outer.dataset_avg_mean"
+  "bs.savg":
+    printed: "66.72"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_means.best_outer.sample_avg_mean"
+  "cal.const.ll":
+    printed: "0.6931"
+    used_in: [06_results.tex]
+    source: "computed: ln 2"
+  "cal.d423.arc.brier":
+    printed: "0.1391"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.arcc.probabilities.D423.brier"
+  "cal.d423.brier":
+    printed: "0.1935"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: mean over per_split.<5 splits>.probabilities.D423.brier"
+  "cal.d423.lcb.ll":
+    printed: "0.7146"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.livecodebench.probabilities.D423.log_loss"
+  "cal.f423.arc.brier":
+    printed: "0.1895"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.arcc.probabilities.F423.brier"
+  "cal.f423.brier":
+    printed: "0.1982"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: mean over per_split.<5 splits>.probabilities.F423.brier"
+  "cmp.e07.cost.total":
+    printed: "9.08"
+    used_in: [05_experimental_setup.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/logs/run_nvidia-l40s/modal_billing_hourly_20261120.json :: sum(cost)"
+  "cmp.e07.gpuh":
+    printed: "3.64"
+    used_in: [05_experimental_setup.tex]
+    source: "computed: sum of E07 stage wall times (run_info_<stage>.json)"
+  "con.c1.d":
+    printed: "$+1.11$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_pairs.C1_raw [dataset.mean_diff]"
+  "con.c1.d.pos":
+    printed: "2"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_pairs.C1_raw [dataset.ci_pos count]"
+  "con.c1.s":
+    printed: "$+0.76$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_pairs.C1_raw [sample.mean_diff]"
+  "con.c1.s.splits":
+    printed: "42, 999, 3407"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_pairs.C1_raw.sample.ci_pos"
+  "con.c2.s":
+    printed: "$-0.22$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_pairs.C2_raw [sample.mean_diff]"
+  "con.c3.s":
+    printed: "$-0.86$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_pairs.C3_raw [sample.mean_diff]"
+  "con.c3.s.negsplits":
+    printed: "2025, 3407"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_pairs.C3_raw.sample.ci_neg"
+  "con.e06.s":
+    printed: "$+0.02$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/06_model_success_prediction/results/summary.json :: per_split.*.paired.B_raw-A_raw [sample.mean_diff]"
+  "con.e07b.d":
+    printed: "$-0.62$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/e07b_summary.json :: official_pairs.B_raw-A_raw [dataset.mean_diff]"
+  "con.e07b.s":
+    printed: "$-0.04$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/e07b_summary.json :: official_pairs.B_raw-A_raw [sample.mean_diff]"
+  "con.s1.s":
+    printed: "$+0.68$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/e07b_summary.json :: official_pairs.A_raw-E06_B_raw [sample.mean_diff]"
+  "con.s1.s.pos":
+    printed: "3"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/e07b_summary.json :: official_pairs.A_raw-E06_B_raw [sample.ci_pos count]"
+  "con.s2.s":
+    printed: "$+1.47$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_pairs.D423_raw-knn_prefix [sample.mean_diff]"
+  "con.s2.s.pos":
+    printed: "4"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_pairs.D423_raw-knn_prefix [sample.ci_pos count]"
+  "con.s3.d":
+    printed: "$+4.39$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_pairs.D423_raw-best_outer [dataset.mean_diff]"
+  "con.s3.s":
+    printed: "$+4.06$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_pairs.D423_raw-best_outer [sample.mean_diff]"
+  "do.paper.davg":
+    printed: "73.10"
+    used_in: [01_introduction.tex, 03_setup.tex]
+    source: "thesis/notes/llmrouterbench_table11_check.json :: dataset_oracle_paper_definition.ours[15]"
+  "do.paper.gainb":
+    printed: "8.30"
+    used_in: [06_results.tex]
+    source: "computed: Gain@B of the Dataset Oracle (Li et al. def.)"
+  "do.split.davg":
+    printed: "73.74"
+    used_in: [03_setup.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/e07b_summary.json :: official_means.dataset_oracle.dataset_avg_mean"
+  "e01.minus.rnd":
+    printed: "$-1.42$"
+    used_in: [04_routers.tex]
+    source: "thesis/experiments/01_strict_zero_shot/results/post_hoc_analysis.json :: laya_minus_random.mean"
+  "e01.minus.rnd.ci":
+    printed: "[$-2.08$, $-0.75$]"
+    used_in: [04_routers.tex]
+    source: "thesis/experiments/01_strict_zero_shot/results/post_hoc_analysis.json :: laya_minus_random.ci95"
+  "e01.optbudget":
+    printed: "192"
+    used_in: [04_routers.tex]
+    source: "thesis/experiments/01_strict_zero_shot/results/post_hoc_analysis.json :: option_truncation.head_max_len"
+  "e01.opttokens":
+    printed: "288"
+    used_in: [04_routers.tex]
+    source: "thesis/experiments/01_strict_zero_shot/results/post_hoc_analysis.json :: option_truncation.full_option_tokens_total"
+  "e01.trunc":
+    printed: "46.3"
+    used_in: [04_routers.tex]
+    source: "thesis/experiments/01_strict_zero_shot/results/post_hoc_analysis.json :: query_truncation.truncated_share"
+  "e03.datasetrouter.davg":
+    printed: "71.79"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/03_benchmark_informed/results/summary.json :: test_split_mean_over_seeds.analysis_dataset_router.dataset_avg_mean"
+  "e03.datasetrouter.savg":
+    printed: "70.34"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/03_benchmark_informed/results/summary.json :: test_split_mean_over_seeds.analysis_dataset_router.sample_avg_mean"
+  "e03.typeoracle.savg":
+    printed: "67.94"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/03_benchmark_informed/results/summary.json :: test_split_mean_over_seeds.analysis_type_oracle.sample_avg_mean"
+  "e07a.below.oracle":
+    printed: "19.23"
+    used_in: [06_results.tex]
+    source: "computed: Oracle - E07-A Dataset-Avg"
+  "e07a.davg":
+    printed: "72.40"
+    used_in: [01_introduction.tex, 06_results.tex, 08_conclusion.tex, main.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_means.D423_raw.dataset_avg_mean"
+  "e07a.davg.sd":
+    printed: "1.06"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_means.D423_raw.dataset_avg_sd"
+  "e07a.gainb":
+    printed: "7.27"
+    used_in: [06_results.tex]
+    source: "computed: Gain@B over official_means.D423_raw"
+  "e07a.minus.avengers":
+    printed: "0.46"
+    used_in: [06_results.tex]
+    source: "computed: E07-A Dataset-Avg - Avengers (published)"
+  "e07a.minus.modelsat":
+    printed: "0.52"
+    used_in: [06_results.tex]
+    source: "computed: E07-A Dataset-Avg - MODEL-SAT (published)"
+  "e07a.over.bs.davg":
+    printed: "4.39"
+    used_in: [01_introduction.tex, 08_conclusion.tex, main.tex]
+    source: "computed: E07-A - Best Single, Dataset-Avg (means)"
+  "e07a.savg":
+    printed: "70.78"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_means.D423_raw.sample_avg_mean"
+  "e07b.w":
+    printed: "0.3, 0.7, 0.7, 0.3, 1.0"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/e07b_summary.json :: chosen_w.<split>.w"
+  "e08.con.avengers.d":
+    printed: "$+0.66$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-fair_avengers.dataset.mean_diff"
+  "e08.con.avengers.d.pos":
+    printed: "1"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-fair_avengers.dataset.ci_pos (count)"
+  "e08.con.embedllm.d":
+    printed: "$+0.55$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-fair_embedllm.dataset.mean_diff"
+  "e08.con.embedllm.d.pos":
+    printed: "0"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-fair_embedllm.dataset.ci_pos (count)"
+  "e08.con.graphrouter.d":
+    printed: "$+2.70$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-fair_graphrouter.dataset.mean_diff"
+  "e08.con.graphrouter.d.pos":
+    printed: "4"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-fair_graphrouter.dataset.ci_pos (count)"
+  "e08.con.graphrouter.s":
+    printed: "$+2.82$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-fair_graphrouter.sample.mean_diff"
+  "e08.con.graphrouter.s.pos":
+    printed: "5"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-fair_graphrouter.sample.ci_pos (count)"
+  "e08.con.gtehead.d":
+    printed: "$+1.57$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-ctrl_gte_head.dataset.mean_diff"
+  "e08.con.gtehead.d.pos":
+    printed: "2"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-ctrl_gte_head.dataset.ci_pos (count)"
+  "e08.con.gtehead.s":
+    printed: "$+1.46$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-ctrl_gte_head.sample.mean_diff"
+  "e08.con.gtehead.s.pos":
+    printed: "3"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-ctrl_gte_head.sample.ci_pos (count)"
+  "e08.con.gteknn.d":
+    printed: "$+0.59$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-ctrl_gte_knn.dataset.mean_diff"
+  "e08.con.gteknn.d.pos":
+    printed: "1"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.E07A-ctrl_gte_knn.dataset.ci_pos (count)"
+  "e08.cost":
+    printed: "18.08"
+    used_in: [05_experimental_setup.tex]
+    source: "thesis/experiments/08_baseline_routers/logs/eval/billing_{nov,dec}_final.json :: sum(cost) where description starts with e08"
+  "e08.det.embedllm":
+    printed: "bit-identical"
+    used_in: [05_experimental_setup.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: determinism.embedllm.all_identical"
+  "e08.det.epochs":
+    printed: "300"
+    used_in: [05_experimental_setup.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: determinism.embedllm.epochs"
+  "e08.emb.last.noisefree":
+    printed: "72.17"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_means.rep_embedllm_d1024:last_noisefree.dataset_avg_mean"
+  "e08.emb.peak.noisefree":
+    printed: "72.03"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_means.rep_embedllm_d1024:peak_noisefree.dataset_avg_mean"
+  "e08.grid.edges":
+    printed: "Avengers and gte-kNN"
+    used_in: [07_discussion.tex]
+    source: "computed: selected k equals the largest grid value"
+  "e08.gteknn.davg":
+    printed: "71.82"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_means.ctrl_gte_knn.dataset_avg_mean"
+  "e08.lcb.avengers":
+    printed: "22.46"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: per_split.livecodebench.metrics.fair_avengers.sample_avg"
+  "e08.lcb.gtehead":
+    printed: "41.90"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: per_split.livecodebench.metrics.ctrl_gte_head.sample_avg"
+  "e08.lcb.gteknn":
+    printed: "25.02"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: per_split.livecodebench.metrics.ctrl_gte_knn.sample_avg"
+  "e08.peak.avengers.d":
+    printed: "$+0.31$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.rep_avengers:routed-fair_avengers.dataset.mean_diff"
+  "e08.peak.embedllm.d":
+    printed: "$-0.02$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.rep_embedllm_d1024:peak-fair_embedllm.dataset.mean_diff"
+  "e08.peak.graphrouter.d":
+    printed: "$+1.19$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.rep_graphrouter:peak-fair_graphrouter.dataset.mean_diff"
+  "e08.peak.graphrouter.d.pos":
+    printed: "3"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.rep_graphrouter:peak-fair_graphrouter.dataset.ci_pos (count)"
+  "e08.rep.avengers":
+    printed: "72.05"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: replication.rep_avengers.code_prompt_level.dataset_avg_mean"
+  "e08.rep.avengers.delta":
+    printed: "$+0.11$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: replication.rep_avengers.code_prompt_level.diff_points"
+  "e08.rep.embedllm":
+    printed: "71.83"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: replication.rep_embedllm_d1024.code_prompt_level.dataset_avg_mean"
+  "e08.rep.embedllm.delta":
+    printed: "$+0.59$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: replication.rep_embedllm_d1024.code_prompt_level.diff_points"
+  "e08.rep.graphrouter":
+    printed: "70.90"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: replication.rep_graphrouter.code_prompt_level.dataset_avg_mean"
+  "e08.rep.graphrouter.delta":
+    printed: "$+0.61$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: replication.rep_graphrouter.code_prompt_level.diff_points"
+  "hp.encoder.params":
+    printed: "394{,}781{,}696"
+    used_in: [04_routers.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/runs/D423/42.json :: parameters.encoder"
+  "hw.acc.s":
+    printed: "$-0.06$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_pairs.F423_raw-E06_A_raw.sample.mean_diff"
+  "hw.changed.all":
+    printed: "3{,}524"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: f423_vs_e06a.pooled.all.changed"
+  "hw.changed.all.pct":
+    printed: "18.1"
+    used_in: [06_results.tex]
+    source: "computed: changed / n (all seven runs)"
+  "hw.changed.off":
+    printed: "3{,}259"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: f423_vs_e06a.pooled.official.changed"
+  "hw.gap.changed":
+    printed: "0.0126"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: f423_vs_e06a.pooled.official.gap_e06a.changed.mean"
+  "hw.gap.unchanged":
+    printed: "0.0305"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: f423_vs_e06a.pooled.official.gap_e06a.unchanged.mean"
+  "hw.off.e06aright":
+    printed: "324"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: f423_vs_e06a.pooled.official.e06a_right_f423_wrong"
+  "hw.off.f423right":
+    printed: "314"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: f423_vs_e06a.pooled.official.f423_right_e06a_wrong"
+  "hw.rows.all":
+    printed: "19{,}474"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: f423_vs_e06a.pooled.all.n"
+  "hw.rows.off":
+    printed: "17{,}247"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: f423_vs_e06a.pooled.official.n"
+  "lad.e01.savg":
+    printed: "47.76"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/02_profile_assisted_zero_shot/results/summary.json :: test_split_*.e01_strict_zero_shot [sample]"
+  "lad.e02a.savg":
+    printed: "56.81"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/02_profile_assisted_zero_shot/results/summary.json :: test_split_*.e02a_task_type_profiles [sample]"
+  "lad.e03.savg":
+    printed: "67.40"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/03_benchmark_informed/results/summary.json :: test_split_*.e03_123_soft_gated [sample]"
+  "lad.e05d.savg":
+    printed: "68.25"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/05_difficulty_routing/results/summary.json :: overall.D [sample]"
+  "lad.e06a.savg":
+    printed: "70.08"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_means.E06_A_raw [sample]"
+  "lad.e07a.savg":
+    printed: "70.78"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_means.D423_raw [sample]"
+  "lad.knn.savg":
+    printed: "69.31"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/05_difficulty_routing/results/summary.json :: overall.knn_prefix [sample]"
+  "laya.rev":
+    printed: "e333cb7"
+    used_in: [04_routers.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/runs/D423/42.json :: config.encoder.revision"
+  "laya.version":
+    printed: "0.4.37"
+    used_in: [04_routers.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/runs/D423/42.json :: config.encoder.laya_version"
+  "lcb.bs":
+    printed: "67.68"
+    used_in: [06_results.tex, 07_discussion.tex, main.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.livecodebench.metrics.best_outer.sample_avg"
+  "lcb.c1":
+    printed: "$-10.43$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.livecodebench.paired.C1_raw.sample_diff"
+  "lcb.c1.ci":
+    printed: "[$-12.51$, $-8.25$]"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.livecodebench.paired.C1_raw.sample_ci95"
+  "lcb.dfull.gate":
+    printed: "60.57"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.livecodebench.metrics.Dfull_gate.sample_avg"
+  "lcb.dfullgate.minus.bs":
+    printed: "$-7.11$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.livecodebench.paired.Dfull_gate-best_outer.sample_diff"
+  "lcb.e07a":
+    printed: "27.87"
+    used_in: [06_results.tex, 07_discussion.tex, main.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.livecodebench.metrics.D423_raw.sample_avg"
+  "lcb.e07a.gate.thr":
+    printed: "0.01"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.livecodebench.thresholds.D423"
+  "lcb.e07a.minus.bs":
+    printed: "$-39.81$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.livecodebench.paired.D423_raw-best_outer.sample_diff"
+  "lcb.e07a.minus.bs.ci":
+    printed: "[$-43.13$, $-36.68$]"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.livecodebench.paired.D423_raw-best_outer.sample_ci95"
+  "lcb.f423":
+    printed: "38.29"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.livecodebench.metrics.F423_raw.sample_avg"
+  "lcb.n":
+    printed: "1{,}055"
+    used_in: [03_setup.tex, 06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: per_split.livecodebench.n_test"
+  "lcbmix.e07a.model":
+    printed: "Qwen2.5-Coder-7B-Instruct"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: transfer.splits.livecodebench.route_mix.D423_raw.top[0].model"
+  "lcbmix.f423.coder":
+    printed: "65.9"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: transfer.splits.livecodebench.route_mix.F423_raw.top[0].share"
+  "len.lcb423":
+    printed: "77.7"
+    used_in: [04_routers.tex, 07_discussion.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: interpretation.lcb_share_content_over_423"
+  "len.share423":
+    printed: "34.9"
+    used_in: [04_routers.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: interpretation.share_content_over_423"
+  "len.uniquetest":
+    printed: "9{,}512"
+    used_in: [04_routers.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: interpretation.unique_official_test_queries"
+  "n.cells":
+    printed: "300"
+    used_in: [03_setup.tex]
+    source: "thesis/notes/llmrouterbench_table11_check.json :: model_cells_compared"
+  "n.cells.ok":
+    printed: "299"
+    used_in: [03_setup.tex]
+    source: "thesis/notes/llmrouterbench_table11_check.json :: model_cells_compared - len(model_cells_outside_tolerance)"
+  "n.fit42":
+    printed: "6{,}825"
+    used_in: [05_experimental_setup.tex]
+    source: "thesis/experiments/06_model_success_prediction/results/summary.json :: per_split.42.n_fit"
+  "n.mmlupro.prompts":
+    printed: "1{,}000"
+    used_in: [03_setup.tex]
+    source: "thesis/notes/llmrouterbench_table11_check.json :: dataset_sizes.mmlupro.ours_unique_prompts"
+  "n.mmlupro.records":
+    printed: "1{,}001"
+    used_in: [03_setup.tex]
+    source: "thesis/notes/llmrouterbench_table11_check.json :: dataset_sizes.mmlupro.ours_queries"
+  "n.queries":
+    printed: "11{,}481"
+    used_in: [03_setup.tex, 04_routers.tex]
+    source: "thesis/notes/llmrouterbench_table11_check.json :: total_queries_ours"
+  "n.queries.paper":
+    printed: "11{,}480"
+    used_in: [03_setup.tex]
+    source: "thesis/notes/llmrouterbench_table11_check.json :: total_queries_paper_table9"
+  "n.test.max":
+    printed: "3{,}450"
+    used_in: [03_setup.tex]
+    source: "thesis/notes/llmrouterbench_table11_check.json :: splits.*.test_queries (max)"
+  "n.test.min":
+    printed: "3{,}448"
+    used_in: [03_setup.tex]
+    source: "thesis/notes/llmrouterbench_table11_check.json :: splits.*.test_queries (min)"
+  "n.val42":
+    printed: "1{,}206"
+    used_in: [05_experimental_setup.tex]
+    source: "thesis/experiments/06_model_success_prediction/results/summary.json :: per_split.42.n_validation"
+  "or.davg":
+    printed: "91.64"
+    used_in: [01_introduction.tex, 03_setup.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/e07b_summary.json :: official_means.oracle.dataset_avg_mean"
+  "pd.aime.onequery":
+    printed: "5.56"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: per_dataset.D423-F423.rows[aime].one_query_points"
+  "pd.aime.testrows":
+    printed: "18"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/posthoc.json :: per_dataset.D423-F423.rows[aime].mean_test_rows_per_split"
+  "pd.belowbs.nohead.list":
+    printed: "LiveCodeBench, FinQA, EmoryNLP"
+    used_in: [06_results.tex]
+    source: "computed: datasets with E07-A < Best Single and Dataset Oracle = Best Single"
+  "pd.belowbs.nohead.n":
+    printed: "3"
+    used_in: [06_results.tex]
+    source: "computed: datasets with E07-A < Best Single and Dataset Oracle = Best Single"
+  "pd.bs.livecodebench":
+    printed: "67.57"
+    used_in: [07_discussion.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_per_dataset.best_outer.livecodebench"
+  "pd.e07a.abovebs":
+    printed: "9"
+    used_in: [06_results.tex]
+    source: "computed: datasets where E07-A > Best Single (per-dataset means)"
+  "pd.e07a.abovedo":
+    printed: "4"
+    used_in: [06_results.tex]
+    source: "computed: datasets where E07-A > Dataset Oracle (Li et al. def.)"
+  "pd.e07a.abovedo.list":
+    printed: "HumanEval, KOR-Bench, K\\&K, BBH"
+    used_in: [06_results.tex]
+    source: "computed: datasets where E07-A > Dataset Oracle (Li et al. def.)"
+  "pd.e07a.belowbs.list":
+    printed: "AIME, LiveCodeBench, FinQA, EmoryNLP, MELD"
+    used_in: [06_results.tex]
+    source: "computed: datasets where E07-A < Best Single"
+  "pd.e07a.livecodebench":
+    printed: "66.94"
+    used_in: [07_discussion.tex, main.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_per_dataset.D423_raw.livecodebench"
+  "pd.e07a.within1do":
+    printed: "12"
+    used_in: [06_results.tex]
+    source: "computed: datasets where E07-A is within 1 pp of the Dataset Oracle (Li et al. def.)"
+  "pd.gain1.ds":
+    printed: "MBPP"
+    used_in: [06_results.tex]
+    source: "computed: i-th largest E07-A - Best Single gain"
+  "pd.gain1.pp":
+    printed: "$+21.23$"
+    used_in: [06_results.tex]
+    source: "computed: i-th largest E07-A - Best Single gain"
+  "pd.gain2.ds":
+    printed: "HumanEval"
+    used_in: [06_results.tex]
+    source: "computed: i-th largest E07-A - Best Single gain"
+  "pd.gain2.pp":
+    printed: "$+19.20$"
+    used_in: [06_results.tex]
+    source: "computed: i-th largest E07-A - Best Single gain"
+  "pd.gain3.ds":
+    printed: "BBH"
+    used_in: [06_results.tex]
+    source: "computed: i-th largest E07-A - Best Single gain"
+  "pd.gain3.pp":
+    printed: "$+6.48$"
+    used_in: [06_results.tex]
+    source: "computed: i-th largest E07-A - Best Single gain"
+  "pd.headroom.share":
+    printed: "86"
+    used_in: [06_results.tex]
+    source: "computed: (E07-A - Best Single) / (Dataset Oracle - Best Single), Dataset-Avg"
+  "pub.avengers":
+    printed: "71.94"
+    used_in: [01_introduction.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: table13_dataset_avg_context.Avengers"
+  "pub.graphrouter":
+    printed: "70.29"
+    used_in: [01_introduction.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: table13_dataset_avg_context.GraphRouter"
+  "q.nomodel":
+    printed: "9.6"
+    used_in: [01_introduction.tex]
+    source: "thesis/experiments/01_strict_zero_shot/results/post_hoc_analysis.json :: query_difficulty.no_model_solves (all 11,481 queries)"
+  "q.onetothree":
+    printed: "12.0"
+    used_in: [01_introduction.tex]
+    source: "thesis/experiments/01_strict_zero_shot/results/post_hoc_analysis.json :: query_difficulty.solved_by_1_to_3_models"
+  "qcoder.humaneval":
+    printed: "76.00"
+    used_in: [06_results.tex]
+    source: "thesis/notes/llmrouterbench_table11_check.json :: models.Qwen-Coder.ours[4] (humaneval)"
+  "qcoder.mbpp":
+    printed: "75.49"
+    used_in: [06_results.tex]
+    source: "thesis/notes/llmrouterbench_table11_check.json :: models.Qwen-Coder.ours[3] (mbpp)"
+  "qwen3.humaneval":
+    printed: "58.40"
+    used_in: [06_results.tex]
+    source: "thesis/notes/llmrouterbench_table11_check.json :: models.Qwen3-8B.ours[4] (humaneval)"
+  "qwen3.mbpp":
+    printed: "53.92"
+    used_in: [06_results.tex]
+    source: "thesis/notes/llmrouterbench_table11_check.json :: models.Qwen3-8B.ours[3] (mbpp)"
+  "rnd.davg":
+    printed: "48.22"
+    used_in: [03_setup.tex]
+    source: "thesis/experiments/02_profile_assisted_zero_shot/results/summary.json :: test_split_mean_over_seeds.random_expected.dataset_avg_mean"
+  "rnd.savg":
+    printed: "49.10"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/02_profile_assisted_zero_shot/results/summary.json :: test_split_mean_over_seeds.random_expected.sample_avg_mean"
+  "sub.c3.short":
+    printed: "$-1.02$"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/07_deep_finetune_long_context/results/summary.json :: official_subset.paired_complement.C3_raw.sample.mean_diff"
+  "tmlr.codeshare":
+    printed: "61.4"
+    used_in: [06_results.tex]
+    source: "computed: (MBPP + HumanEval gain) / sum of the 15 per-dataset gains, E07-A - Best Single (thesis/experiments/07_deep_finetune_long_context/results/summary.json official_per_dataset)"
+  "tmlr.distinct.prompts":
+    printed: "11{,}467"
+    used_in: [03_setup.tex]
+    source: "computed: sum of distinct prompt counts within each dataset in the Table 13 check"
+  "tmlr.dslabel.gap":
+    printed: "0.61"
+    used_in: [06_results.tex]
+    source: "computed: E07-A Dataset-Avg - E03 dataset-label analysis router Dataset-Avg (unpaired)"
+  "tmlr.lcb.fit42":
+    printed: "622"
+    used_in: [07_discussion.tex]
+    source: "computed: LiveCodeBench rows in the seed-42 fitting partition; thesis/experiments/07_deep_finetune_long_context/inputs/e07_inputs.json.xz (not in Git; seed-42 fit/valid index SHA-256 equal thesis/experiments/07_deep_finetune_long_context/results/runs/D423/42.json config.fit_index_sha256 / valid_index_sha256)"
+  "tmlr.lcb.mean-selected-prob":
+    printed: "54.20"
+    used_in: [07_discussion.tex]
+    source: "computed: mean maximum success probability on the held-out split in thesis/experiments/07_deep_finetune_long_context/artifacts/probs_D423.npz"
+  "tmlr.lcb.val42":
+    printed: "116"
+    used_in: [07_discussion.tex]
+    source: "computed: LiveCodeBench rows in the seed-42 validation partition; thesis/experiments/07_deep_finetune_long_context/inputs/e07_inputs.json.xz (not in Git; seed-42 fit/valid index SHA-256 equal thesis/experiments/07_deep_finetune_long_context/results/runs/D423/42.json config.fit_index_sha256 / valid_index_sha256)"
+  "tmlr.oracle.abs1":
+    printed: "9"
+    used_in: [06_results.tex]
+    source: "computed: absolute E07-A versus Dataset Oracle distance at most 1 pp"
+  "tmlr.overlap.max":
+    printed: "390"
+    used_in: [05_experimental_setup.tex]
+    source: "computed: |seed-42 validation rows in split s's test set|, max over s; thesis/experiments/07_deep_finetune_long_context/inputs/e07_inputs.json.xz (not in Git; seed-42 fit/valid index SHA-256 equal thesis/experiments/07_deep_finetune_long_context/results/runs/D423/42.json config.fit_index_sha256 / valid_index_sha256)"
+  "tmlr.overlap.min":
+    printed: "343"
+    used_in: [05_experimental_setup.tex]
+    source: "computed: |seed-42 validation rows in split s's test set|, min over s; thesis/experiments/07_deep_finetune_long_context/inputs/e07_inputs.json.xz (not in Git; seed-42 fit/valid index SHA-256 equal thesis/experiments/07_deep_finetune_long_context/results/runs/D423/42.json config.fit_index_sha256 / valid_index_sha256)"
+  "tmlr.vsbs.avengers.d.pos":
+    printed: "5"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.fair_avengers-best_outer.dataset.ci_pos"
+  "tmlr.vsbs.embedllm.d.pos":
+    printed: "5"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.fair_embedllm-best_outer.dataset.ci_pos"
+  "tmlr.vsbs.graphrouter.d.pos":
+    printed: "5"
+    used_in: [06_results.tex]
+    source: "thesis/experiments/08_baseline_routers/results/summary.json :: official_pairs.fair_graphrouter-best_outer.dataset.ci_pos"

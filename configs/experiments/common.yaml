@@ -1,0 +1,36 @@
+# Settings shared by every experiment (sources: thesis/shared/benchmark.py, thesis/config/llmrouterbench_performance.yaml,
+# thesis/shared/metrics.py, thesis/experiments/06_model_success_prediction/README.md).
+benchmark:
+  name: LLMRouterBench (performance-oriented setting)
+  code: external/LLMRouterBench (git submodule, commit c77cb0506949d8f959e97967d2fefca0e8ff1b05)
+  data: data/llmrouterbench/bench  (scripts/data/prepare_benchmark.py; HF revision b95870f9, SHA-256 b79f8cde...)
+  loader_config: thesis/config/llmrouterbench_performance.yaml
+  datasets: [aime, bbh, emorynlp, finqa, gpqa, humaneval, kandk, korbench, livecodebench, math500, mathbench, mbpp,
+             medqa, meld, mmlupro]
+  transfer_dataset_outside_pool: arcc   # ARC-Challenge, 1,172 records with outcomes of all 20 candidates
+  records: 11481          # 15 datasets; 11,467 distinct prompts within datasets (MMLU-Pro has 1,001 records / 1,000 prompts)
+  candidates: 20          # Python-sorted order = head output order; see thesis/experiments/07_deep_finetune_long_context/results/runs/D423/42.json
+official_split:
+  function: BaselineDataLoader.split_by_dataset_then_prompt   # LLMRouterBench code
+  train_ratio: 0.7
+  seeds: [42, 999, 2024, 2025, 3407]
+  test_records_per_split: [3448, 3450]
+inner_partition:            # E06 onwards
+  rule: about 85% fitting / 15% validation of each split's training part, grouped by full prompt
+  seed: the outer split seed (42 for both transfer runs)
+  example: {split: 42, fit: 6825, validation: 1206}
+transfer_runs:
+  livecodebench: all 1,055 LiveCodeBench records are the test set; fitting and validation use the other 14 datasets
+  arcc: fitting and validation on all 15 datasets; the 1,172 ARC-Challenge records are the test set
+metrics:
+  sample_avg: accuracy over the test records of a split
+  dataset_avg: unweighted mean of the 15 per-dataset accuracies (LLMRouterBench AvgAcc)
+  aggregation: mean over the five official splits, population standard deviation (ddof = 0)
+  gain_at_b: mean over datasets of (router - best single) / best single, five-split means
+  gap_at_o: mean over datasets of (oracle - router) / oracle, five-split means
+statistics:
+  paired_bootstrap: {resamples: 2000, seed: 0, interval: "95% percentile", dataset_avg: "resampled within dataset"}
+  implementation_e06_to_e08: thesis/experiments/06_model_success_prediction/evaluate.py (paired_comparisons); src/mirepro/bootstrap.py
+  implementation_e02_to_e05: thesis/shared/metrics.py (paired_bootstrap); thesis/experiments/05_difficulty_routing/evaluate.py
+  robustness_rule: "a contrast is robust if its 95% interval excludes zero in the same direction in >= 3 of the 5 official splits"
+  primary_metric: {E05: sample_avg, E06: sample_avg, E07: sample_avg, E07-B: sample_avg, E08: dataset_avg}

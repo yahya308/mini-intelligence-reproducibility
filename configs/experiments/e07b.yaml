@@ -1,0 +1,13 @@
+id: E07-B
+title: E07-A blended with TF-IDF kNN (preregistered after the E07 results were known, before any blend was computed)
+code_dir: thesis/experiments/07_deep_finetune_long_context
+preregistration: [E07AB-protocol]
+definition: "p_B = w * p_A + (1 - w) * p_kNN; w in {0, 0.1, ..., 1} chosen per run by inner-validation routed accuracy; neighbours from the fitting partition only"
+primary_contrast: "E07-B - E07-A on Sample-Avg (paper: -0.04 pp, 1/0 splits; Dataset-Avg -0.62, 1/1)"
+chosen_w: {"42": 0.3, "999": 0.7, "2024": 0.7, "2025": 0.3, "3407": 1.0, livecodebench: 0.5, arcc: 0.4}
+records: [results/e07b_summary.json, artifacts/e07b_routes.csv.gz, artifacts/probs_E07B.npz, results/run_info_e07b.json]
+needs: [benchmark, submodule, restored_artifacts, e07_cache]
+note: run_e07b.py needs the per-run validation and test probabilities of E07 (.cache/runs/<arm>/<run>.npz written by the E07 stages; not published)
+steps:
+  - {name: blend, command: thesis/experiments/07_deep_finetune_long_context/run_e07b.py, device: cpu, transfer: true}
+  - {name: tests, command: thesis/experiments/07_deep_finetune_long_context/test_e07b.py, device: cpu}

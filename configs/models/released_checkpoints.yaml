@@ -1,0 +1,40 @@
+# Checkpoints of the study and where they are (checked on 2026-12-10).
+# Only one E07-A checkpoint is public: the ARC-Challenge transfer run. It is NOT the model of the five official splits
+# (each split has its own separately fitted model) and NOT the LiveCodeBench transfer model.
+
+public:
+  - name: "Mini Intelligence v2.0.0 (E07-A, ARC-Challenge transfer run 'arcc')"
+    experiment: "E07-A (= arm D423 of E07), run 'arcc': fitted and validated on the 15 benchmark datasets, tested on ARC-Challenge"
+    weights: "https://huggingface.co/Yahya308/Mini-Intelligence"
+    weights_revision: "89aab85dd0a906c2c42399237786451fffc2afdb"   # Hugging Face tag v2.0.0
+    weights_sha256:
+      model.safetensors: "7e29152f140bc4dadaf78152bc99210bda242a91a4ae66723aebe797a245b41e"   # 1,579,143,688 bytes
+      head.safetensors: "cf24e4e656b54404f06c72513eb2e03ca1929fe55f58965e397286fe2b495155"    # 543,816 bytes
+    code: "https://github.com/yahya308/Mini-Intelligence/releases/tag/v2.0.0"
+    code_commit: "457e6105d2c734a27ff0bd90c09d527d5e194083"
+    license: "apache-2.0"
+    format: "ModernBERT encoder (fp32 model.safetensors) + success head (head.safetensors) + tokenizer; no Laya dependency"
+    run_record: "thesis/experiments/07_deep_finetune_long_context/results/runs/D423/arcc.json"
+    level2_check: "scripts/inference/reproduce_arc_transfer.py reproduces 94.03% (1,102 / 1,172) on ARC-Challenge"
+  - name: "Mini Intelligence v1.0.0 (E06-B, ARC-Challenge transfer run)"
+    experiment: "E06-B (LoRA r=8 on the last MLP output projection + success head), run 'arcc'"
+    code_and_weights: "https://github.com/yahya308/Mini-Intelligence/releases/tag/v1.0.0"
+    license: "apache-2.0"
+    run_record: "thesis/experiments/06_model_success_prediction/results/training_info.json"
+
+not_public:
+  - name: "E07-A (D423), official split 42"
+    status: >-
+      Kept by the authors (fp32 safetensors, 1.58 GB) from a bit-identical re-run of the split-42 model
+      (logs/run_nvidia-l40s_ck42/); not uploaded. Its SHA-256 is in
+      thesis/experiments/07_deep_finetune_long_context/logs/run_nvidia-l40s_ck42/D423_42_record_with_checkpoint.json.
+  - name: "E07-A (D423), splits 999, 2024, 2025, 3407 and the LiveCodeBench transfer run"
+    status: >-
+      Not saved: the preregistered storage rule kept full fine-tuning checkpoints only for the ARC run. The recorded
+      test probabilities of these models are published (artifacts/probs_D423.npz).
+  - name: "Dfull, F423 and Ffull checkpoints"
+    status: "Dfull-arcc was deleted together with the cloud volumes on 2026-12-05; the other runs were not saved or not exported."
+  - name: "E06-A / E06-B per-split checkpoints (14 files, 8.5 MB)"
+    status: "Committed in the private repository; not published here (pickle format); SHA-256 in provenance/excluded_files.csv; available from the corresponding author on request."
+  - name: "E08 baseline models and gte embeddings (about 181 MB)"
+    status: "Not published (the embeddings are derived from benchmark prompt text); SHA-256 in thesis/experiments/08_baseline_routers/results/embedding_manifest_primary.json."

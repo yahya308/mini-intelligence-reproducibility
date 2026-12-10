@@ -1,0 +1,8 @@
+# Level 1: CPU-only results verification (scripts/verify_results.py, run_statistics.py, generate_tables.py,
+# generate_figures.py, export_results.py). No GPU, no model, no benchmark download.
+# Tested with Python 3.10-3.13; exact versions of the authors' test run: requirements-lock-level1.txt
+numpy>=1.26
+pandas>=2.1
+PyYAML>=6.0
+matplotlib>=3.8
+pytest>=8.0

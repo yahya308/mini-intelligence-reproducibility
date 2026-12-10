@@ -1,0 +1,21 @@
+# Frozen embedding backbone of the E08 baselines (Avengers, EmbedLLM, GraphRouter) and of the two E08 controls.
+# Used by: thesis/experiments/08_baseline_routers/embed_modal.py (embeddings were computed once on Modal; the
+# 3,584-dimensional vectors are NOT published, their SHA-256 are in
+# thesis/experiments/08_baseline_routers/results/embedding_manifest_primary.json).
+repository: Alibaba-NLP/gte-Qwen2-7B-instruct
+revision: a8d08b36ada9cacfe34c4d6f80957772a025daf2
+license: apache-2.0
+url: https://huggingface.co/Alibaba-NLP/gte-Qwen2-7B-instruct/tree/a8d08b36ada9cacfe34c4d6f80957772a025daf2
+
+# Parameter count of the encoder used for routing (paper, Sect. "Re-running published routers"):
+# all checkpoint parameters minus the language-modelling output projection (lm_head), which an embedding model
+# does not use. Facts below were read from the Hugging Face Hub at the pinned revision on 2026-12-10:
+#   * API /api/models/<repo>/revision/<rev>: safetensors.parameters.F32 = 7,612,620,288
+#   * model.safetensors.index.json: weight_map contains "lm_head.weight" (untied; total_size 30,450,481,152 bytes)
+#   * config.json: vocab_size 151,646; hidden_size 3,584; tie_word_embeddings false
+checkpoint_parameters: 7612620288
+vocab_size: 151646
+hidden_size: 3584
+# encoder parameters = 7,612,620,288 - 151,646 * 3,584 = 7,069,121,024
+embedding_dimension: 3584
+pooling: last token (bidirectional attention, is_causal false), L2-normalised

@@ -1,0 +1,25 @@
+# Level 3: training and evaluation with the original experiment code (E06, E07, E07-B; E05 data loading).
+# Versions are those recorded by the experiments (thesis/experiments/07_deep_finetune_long_context/requirements-cloud.txt;
+# thesis/experiments/06_model_success_prediction/results/env_new_pip_freeze.txt). Python 3.12.
+# Install the CUDA build of PyTorch FIRST, e.g. (the authors' build, CUDA 13.0):
+#   pip install torch==2.14.0 --index-url https://download.pytorch.org/whl/cu130
+# Then: pip install -r requirements-training.txt
+#
+# E01-E05 used the earlier Laya package 0.3.20 (thesis/environment/requirements-lock.txt), and E08 used its own
+# environment (thesis/experiments/08_baseline_routers/results/env_e08_pip_freeze.txt; adds torch-geometric 2.8.1).
+torch==2.14.0
+transformers==5.17.0
+tokenizers==0.23.2
+safetensors==0.8.0
+huggingface_hub==1.33.0
+numpy==2.5.3
+pandas==2.2.3
+scikit-learn==1.9.1
+scipy==1.18.1
+PyYAML==6.0.3
+loguru==0.7.3
+tqdm
+tiktoken==0.14.0
+vegaml==0.16.5
+cryptography==50.0.2
+laya @ git+https://github.com/NandhaKishorM/laya.git@d1282e791d71e92f24f816ff3836e4fd1c2ded4a

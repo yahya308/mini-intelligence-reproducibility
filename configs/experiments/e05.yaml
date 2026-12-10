@@ -1,0 +1,25 @@
+id: E05
+title: Difficulty question, head+tail view, TF-IDF kNN baselines and LiveCodeBench hold-out
+code_dir: thesis/experiments/05_difficulty_routing
+preregistration: [E05-protocol]
+primary_contrast: "D - A on Sample-Avg (paper: +0.56 pp, 2/0 splits; Dataset-Avg +0.78, 1/0)"
+settings:
+  arms: {A: "head view, category (= E04-A)", B: "head, category x difficulty", C: "head+tail, category", D: "head+tail, category x difficulty (main)"}
+  view_tokens: 423 (head) or 211 + 212 (head+tail)
+  shrinkage_grid: [0, 30, 100, 300, inf]   # pseudo-observations towards the category mean; chosen by 5-fold CV inside training
+  min_cell_support: 30
+  option_orders: 3
+  tfidf_knn: {k: 32, ngram_range: [1, 2], min_df: 2, sublinear_tf: true, metric: cosine, tokenizer: "Laya 7b928d8"}
+  hybrid_knn_weight_grid: [0, 0.25, 0.5, 0.75, 1]
+records: [results/summary.json, results/knn_summary.json, results/secondary_summary.json, artifacts/test_routes.csv.gz,
+          artifacts/knn_scores.csv.gz, artifacts/hybrid_scores.csv.gz, artifacts/transfer_scores.csv.gz]
+environment: "old environment (laya==0.3.20); thesis/environment/requirements-lock.txt"
+hardware: NVIDIA RTX 4070 Laptop GPU
+needs: [benchmark, submodule, restored_artifacts, laya_old]
+steps:
+  - {name: run, command: thesis/experiments/05_difficulty_routing/run.py, device: gpu}
+  - {name: knn, command: thesis/experiments/05_difficulty_routing/knn_baseline.py, device: cpu}
+  - {name: evaluate, command: thesis/experiments/05_difficulty_routing/evaluate.py, device: cpu}
+  - {name: evaluate-secondary, command: thesis/experiments/05_difficulty_routing/evaluate_secondary.py, device: cpu, transfer: true}
+  - {name: test, command: thesis/experiments/05_difficulty_routing/test_routing.py, device: cpu}
+  - {name: posthoc, command: thesis/experiments/05_difficulty_routing/posthoc_analysis.py, device: cpu}

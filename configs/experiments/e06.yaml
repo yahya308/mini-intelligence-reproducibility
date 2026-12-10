@@ -1,0 +1,29 @@
+id: E06
+title: Success-prediction head on the Laya encoder (E06-A frozen, E06-B LoRA r=8 on the last MLP output projection)
+code_dir: thesis/experiments/06_model_success_prediction
+preregistration: [E06-protocol, E06-amendment-1]
+primary_contrast: "B - A on Sample-Avg (paper: +0.02 pp, 0/0)"
+settings:
+  encoder: Laya ModernBERT-large, revision e333cb7 (laya 0.4.37), CLS after final_norm, bf16 autocast
+  view: 423 content tokens (head 211 + tail 212 when longer)
+  head: "LayerNorm(1024) -> Linear(1024,128) -> GELU -> Dropout(0.1) -> Linear(128,20)"
+  loss: mean BCE over the 20 candidates
+  optimizer: {name: AdamW, max_epochs: 16, batch: 128, head_lr: 1.0e-3, lora_lr: 3.0e-4, weight_decay: 0.01}
+  lora: {rank: 8, alpha: 16, target: last transformer block MLP output projection (Wo)}
+  selection: first epoch with the lowest inner-validation BCE
+  fallback_threshold_grid: [0, 0.01, 0.025, 0.05, 0.10, 0.20, inf]   # chosen by inner-validation routed accuracy
+  seeds: {torch: 42, inner_partition: outer split seed}
+records: [results/summary.json, results/training_info.json, results/features_info.json, artifacts/e06_routes.csv.gz,
+          artifacts/e06_probabilities.npz, artifacts/comparison_scores.csv.gz]
+checkpoints: "14 files in the private repository (SHA-256 in provenance/excluded_files.csv); arm B, run arcc = Mini Intelligence v1.0.0"
+environment: "new environment: laya 0.4.37 (GitHub d1282e79) + torch 2.14 + CUDA 13.0; results/env_new_pip_freeze.txt"
+hardware: NVIDIA RTX 4070 Laptop GPU
+needs: [benchmark, submodule, restored_artifacts, laya_new]
+steps:
+  - {name: extract, command: thesis/experiments/06_model_success_prediction/extract.py, device: gpu}
+  - {name: train, command: thesis/experiments/06_model_success_prediction/train.py, device: gpu, transfer: true}
+  - {name: compare-e05-arc, command: thesis/experiments/06_model_success_prediction/compare_e05_arc.py --stage all, device: gpu, transfer: true}
+  - {name: evaluate, command: thesis/experiments/06_model_success_prediction/evaluate.py, device: cpu, transfer: true}
+  - {name: test-training, command: thesis/experiments/06_model_success_prediction/test_training.py -v, device: gpu}
+  - {name: test-evaluation, command: thesis/experiments/06_model_success_prediction/test_evaluation.py -v, device: cpu}
+  - {name: posthoc, command: thesis/experiments/06_model_success_prediction/posthoc_analysis.py, device: cpu}

@@ -1,0 +1,33 @@
+# E01-E04: exploratory prompting stages (not preregistered). Old environment: Laya package 0.3.20, model revision 7b928d8.
+title: Exploratory prompting stages E01-E04 (Laya option scoring; not preregistered)
+experiments:
+  E01:
+    title: Strict zero-shot Laya (query + 20 model names as options A-T)
+    code_dir: thesis/experiments/01_strict_zero_shot
+    records: [results/summary.json, results/post_hoc_analysis.json, artifacts/per_query.csv.gz]
+    note: >-
+      artifacts/per_query.csv also holds the 20 candidates' recorded 0/1 outcomes for all 11,481 records; the CPU
+      verification uses it as the outcome matrix.
+  E02:
+    title: Profile-assisted zero-shot (E02a task type -> profile table; E02b per-model yes/no)
+    code_dir: thesis/experiments/02_profile_assisted_zero_shot
+    records: [results/summary.json, artifacts/e02a_per_query.csv.gz, artifacts/e02b_per_query.csv.gz]
+  E03:
+    title: Benchmark-informed category table (main variant 1+2+3 fixed in code before execution)
+    code_dir: thesis/experiments/03_benchmark_informed
+    records: [results/summary.json, artifacts/per_query_scores.csv, artifacts/e03_laya_types.csv.gz]
+  E04:
+    title: Top-k category routing (E04-A = E03 idea 1)
+    code_dir: thesis/experiments/04_top_k_category_routing
+    records: [results/summary.json, artifacts/test_routes.csv.gz, archive/hard_training/]
+environment: "Python 3.12, laya==0.3.20 (Laya revision 7b928d828b7b0e022f929d9bd2e44165aa270148), torch 2.14 + CUDA 13.0; see thesis/environment/requirements-lock.txt"
+hardware: NVIDIA RTX 4070 Laptop GPU (8 GB)
+needs: [benchmark, submodule, restored_artifacts, laya_old, gpu]
+steps:
+  - {name: e01-run, command: thesis/experiments/01_strict_zero_shot/run.py, device: gpu}
+  - {name: e01-analysis, command: thesis/experiments/01_strict_zero_shot/analysis.py, device: cpu}
+  - {name: e02-run, command: thesis/experiments/02_profile_assisted_zero_shot/run.py, device: gpu}
+  - {name: e02-evaluate, command: thesis/experiments/02_profile_assisted_zero_shot/evaluate.py, device: cpu}
+  - {name: e03-run, command: thesis/experiments/03_benchmark_informed/run.py, device: gpu}
+  - {name: e03-evaluate, command: thesis/experiments/03_benchmark_informed/evaluate.py, device: cpu}
+  - {name: e04-evaluate, command: thesis/experiments/04_top_k_category_routing/evaluate.py, device: cpu}

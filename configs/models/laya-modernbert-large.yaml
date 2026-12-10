@@ -1,0 +1,23 @@
+# Starting checkpoint of every Laya-based router (E01-E07).
+repository: convaiinnovations/laya
+license: apache-2.0
+encoder: ModernBERT-large architecture, 28 layers, hidden size 1024 (subfolder "encoder" of the Laya repository)
+encoder_parameters: 394781696   # thesis/experiments/07_deep_finetune_long_context/results/runs/D423/42.json :: parameters.encoder
+
+revisions:
+  # E06, E07 (and therefore E07-A) and the Mini Intelligence releases
+  - revision: e333cb7c823cd1787276228260f56d02fbf5180b
+    laya_package: "0.4.37 (GitHub d1282e791d71e92f24f816ff3836e4fd1c2ded4a)"
+    used_by: [E06, E07, E07-B, E08 (E07-A rows)]
+  # E01-E05 (earlier package); the five model files used are byte-identical to e333cb7
+  # (SHA-256 comparison recorded in thesis/experiments/06_model_success_prediction/CALISMA_GUNLUGU.md, step 6)
+  - revision: 7b928d828b7b0e022f929d9bd2e44165aa270148
+    laya_package: "0.3.20"
+    used_by: [E01, E02, E03, E04, E05]
+
+# The TF-IDF kNN baselines (E05, E07-B) tokenize with Laya's tokenizer at revision 7b928d8
+# (thesis/experiments/05_difficulty_routing/knn_baseline.py :: TOKENIZER_REVISION).
+method_reference: https://doi.org/10.20944/preprints202611.0781.v1
+note: >
+  The paper's E07-A has 394,781,696 encoder parameters (ModernBERT-large as shipped inside Laya) and a 135,828-parameter
+  success head (LayerNorm, 1024->128, GELU, dropout 0.1, 128->20); 394,917,524 trainable parameters in total.

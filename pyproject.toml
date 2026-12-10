@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mirepro"
+version = "1.0.0"
+description = "Reproducibility package for 'Compact Query Routing for Language Model Selection: Controlled Evaluation and Transfer on LLMRouterBench'"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Yahya Baltacı" }, { name = "Emirhan Akgüneş" }, { name = "Berat Demirbaş" }]
+dependencies = ["numpy>=1.26", "pandas>=2.1", "PyYAML>=6.0", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+mirepro = "mirepro.cli:main"
+
+[project.urls]
+Repository = "https://github.com/yahya308/mini-intelligence-reproducibility"
+"Released model" = "https://huggingface.co/Yahya308/Mini-Intelligence"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: re-runs bootstrap statistics (about one minute)"]

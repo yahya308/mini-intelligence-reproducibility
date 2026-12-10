@@ -1,0 +1,9 @@
+# Level 2: inference with the released E07-A checkpoint (Mini Intelligence v2.0.0, ARC-Challenge transfer run).
+# Install PyTorch first for your platform (CPU wheels are enough), e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# then: pip install -r requirements.txt -r requirements-inference.txt
+torch>=2.4
+transformers==5.17.0
+safetensors>=0.4
+huggingface_hub>=0.20
+mini-intelligence @ git+https://github.com/yahya308/Mini-Intelligence.git@v2.0.0
