@@ -1,0 +1,238 @@
+{
+ "commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef",
+ "tag": "real_136d2d8",
+ "phase": 1,
+ "gpus": {
+  "embedllm": "L4",
+  "graphrouter": "L4"
+ },
+ "budget": {
+  "cap": 24.0,
+  "spent": 1.71,
+  "left": 22.29,
+  "estimate": 19.842677977868203,
+  "margin": 1.1,
+  "estimate_with_margin": 21.826945775655023
+ },
+ "calls": [
+  {
+   "function": "run_embedllm",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "rep_embedllm",
+     "label": "42",
+     "dim": 1024
+    },
+    {
+     "kind": "rep_embedllm",
+     "label": "999",
+     "dim": 1024
+    }
+   ],
+   "call": "fc-01M90ZKN1YW1RERJ551FVZK4VE"
+  },
+  {
+   "function": "run_embedllm",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "rep_embedllm",
+     "label": "2024",
+     "dim": 1024
+    },
+    {
+     "kind": "rep_embedllm",
+     "label": "2025",
+     "dim": 1024
+    }
+   ],
+   "call": "fc-01M90ZKP2KVPQA8FYGJDTRP7F2"
+  },
+  {
+   "function": "run_embedllm",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "rep_embedllm",
+     "label": "3407",
+     "dim": 1024
+    },
+    {
+     "kind": "embedllm_grid",
+     "dim": 3584,
+     "lr": 0.0001
+    }
+   ],
+   "call": "fc-01M90ZKQ7GFQATDBVGZXZBHN2Z"
+  },
+  {
+   "function": "run_embedllm",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "embedllm_grid",
+     "dim": 3584,
+     "lr": 0.001
+    },
+    {
+     "kind": "embedllm_grid",
+     "dim": 1024,
+     "lr": 0.0001
+    }
+   ],
+   "call": "fc-01M90ZKR7MZJFDHA49X1VN7FF9"
+  },
+  {
+   "function": "run_embedllm",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "embedllm_grid",
+     "dim": 1024,
+     "lr": 0.001
+    }
+   ],
+   "call": "fc-01M90ZKS8JW90Y3RVPT17827K4"
+  },
+  {
+   "function": "run_graphrouter",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "rep_graphrouter",
+     "label": "42"
+    }
+   ],
+   "call": "fc-01M90ZKT9WXTZP1WRK9CWSAJ2T"
+  },
+  {
+   "function": "run_graphrouter",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "rep_graphrouter",
+     "label": "999"
+    }
+   ],
+   "call": "fc-01M90ZKVADJ5A8F17GYXCCTH6A"
+  },
+  {
+   "function": "run_graphrouter",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "rep_graphrouter",
+     "label": "2024"
+    }
+   ],
+   "call": "fc-01M90ZKWA3RCDAP0TET07H1XPD"
+  },
+  {
+   "function": "run_graphrouter",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "rep_graphrouter",
+     "label": "2025"
+    }
+   ],
+   "call": "fc-01M90ZKXHPV5CGKERR8KWJA2A5"
+  },
+  {
+   "function": "run_graphrouter",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "rep_graphrouter",
+     "label": "3407"
+    }
+   ],
+   "call": "fc-01M90ZKYGD67CYV72RFJNRAV82"
+  },
+  {
+   "function": "run_graphrouter",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "fair_graphrouter",
+     "label": "42"
+    }
+   ],
+   "call": "fc-01M90ZKZG5HZH68R6W4CBRFPBC"
+  },
+  {
+   "function": "run_graphrouter",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "fair_graphrouter",
+     "label": "999"
+    }
+   ],
+   "call": "fc-01M90ZM0GBXX72KS930QZ1DA94"
+  },
+  {
+   "function": "run_graphrouter",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "fair_graphrouter",
+     "label": "2024"
+    }
+   ],
+   "call": "fc-01M90ZM1GHWX14GK08ZMK4Z4SS"
+  },
+  {
+   "function": "run_graphrouter",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "fair_graphrouter",
+     "label": "2025"
+    }
+   ],
+   "call": "fc-01M90ZM2GAZ341R591F05PPTC2"
+  },
+  {
+   "function": "run_graphrouter",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "fair_graphrouter",
+     "label": "3407"
+    }
+   ],
+   "call": "fc-01M90ZM3FAHKFKZKR9568C7JH3"
+  },
+  {
+   "function": "run_graphrouter",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "determinism",
+     "router": "graphrouter",
+     "epochs": 300
+    }
+   ],
+   "call": "fc-01M90ZM4GY9P9RCKDN5HWF3EYK"
+  },
+  {
+   "function": "run_embedllm",
+   "gpu": "L4",
+   "specs": [
+    {
+     "kind": "determinism",
+     "router": "embedllm",
+     "epochs": 300
+    }
+   ],
+   "call": "fc-01M90ZM5FF9KEFZQ2CSEZVGCK3"
+  },
+  {
+   "function": "phase2_watch",
+   "call": "fc-01M90ZM64JY88ZYJ6ACE4NC5NN"
+  }
+ ],
+ "launched_utc": "2026-12-04T16:53:59.128000+00:00"
+}

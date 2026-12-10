@@ -1,0 +1,13 @@
+<LOCAL_WORKSPACE>\adaptive-llm-routing\.venv\Lib\site-packages\laya\agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+test_1a_zero_B_is_exactly_the_frozen_encoder (__main__.RealEncoderTests.test_1a_zero_B_is_exactly_the_frozen_encoder) ... ok
+test_1b_checkpoint_round_trip_gives_identical_predictions (__main__.RealEncoderTests.test_1b_checkpoint_round_trip_gives_identical_predictions) ... ok
+test_1c_restoring_pretrained_weights_is_exact (__main__.RealEncoderTests.test_1c_restoring_pretrained_weights_is_exact)
+Full fine-tuning restarts every run from the checkpoint file; that must equal what laya.load built. ... ok
+test_2_dynamic_checkpointing_gives_the_same_loss_and_gradients (__main__.RealEncoderTests.test_2_dynamic_checkpointing_gives_the_same_loss_and_gradients) ... ok
+test_3_accumulated_micro_batches_equal_the_single_batch_gradient (__main__.RealEncoderTests.test_3_accumulated_micro_batches_equal_the_single_batch_gradient) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.849s
+
+OK

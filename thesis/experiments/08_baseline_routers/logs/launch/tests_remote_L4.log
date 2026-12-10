@@ -1,0 +1,62 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-Z42mcctMxlQkXV8STikqKI
+✓ Created objects.
+├── ✓ Uploaded 
+│   <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experi
+│   ments\08_baseline_routers\modal_runs.py
+├── ✓ Created Function run_embedllm.
+├── ✓ Created Function run_graphrouter.
+├── ✓ Created Function phase2_watch.
+├── ✓ Created Function bench_remote.
+└── ✓ Created Function tests_remote.
+{"returncode": 0, "environment": {"nvidia_smi": "NVIDIA L4, 620.70.06, 23034 MiB", "modal_task_id": "ta-01M90FPQRB6R91RMMD3DQ22ZER", "region": "eu-west", "function_call_id": "fc-01M90FPQECHCB5SP1S5N5PPY6S"}}
+9.999 | INFO     | baselines.adaptors.embedllm_adaptor:generate_question_embeddings:310 - Saved embeddings to: /tmp/tmpd48w8lpc/inputs/question_embeddings.pth
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:34<?, ?it/s, dataset_acc=0.507, train_loss=0.693]
+ 25%|██▌       | 1/4 [00:34<01:43, 34.60s/it, dataset_acc=0.507, train_loss=0.693]
+ 25%|██▌       | 1/4 [00:49<01:43, 34.60s/it, dataset_acc=0.527, train_loss=0.693]
+ 50%|█████     | 2/4 [00:49<00:45, 22.97s/it, dataset_acc=0.527, train_loss=0.693]
+ 50%|█████     | 2/4 [01:03<00:45, 22.97s/it, dataset_acc=0.557, train_loss=0.693]
+ 75%|███████▌  | 3/4 [01:04<00:19, 19.21s/it, dataset_acc=0.557, train_loss=0.693]
+ 75%|███████▌  | 3/4 [01:18<00:19, 19.21s/it, dataset_acc=0.554, train_loss=0.692]
+100%|██████████| 4/4 [01:18<00:00, 17.23s/it, dataset_acc=0.554, train_loss=0.692]
+100%|██████████| 4/4 [01:30<00:00, 22.54s/it, dataset_acc=0.554, train_loss=0.692]
+
+  0%|          | 0/4 [00:00<?, ?it/s]
+  0%|          | 0/4 [00:20<?, ?it/s, dataset_acc=0.507, train_loss=0.693]
+ 25%|██▌       | 1/4 [00:21<01:03, 21.03s/it, dataset_acc=0.507, train_loss=0.693]
+ 25%|██▌       | 1/4 [00:24<01:03, 21.03s/it, dataset_acc=0.527, train_loss=0.693]
+ 50%|█████     | 2/4 [00:25<00:22, 11.11s/it, dataset_acc=0.527, train_loss=0.693]
+ 50%|█████     | 2/4 [00:28<00:22, 11.11s/it, dataset_acc=0.557, train_loss=0.693]
+ 75%|███████▌  | 3/4 [00:29<00:07,  7.88s/it, dataset_acc=0.557, train_loss=0.693]
+ 75%|███████▌  | 3/4 [00:33<00:07,  7.88s/it, dataset_acc=0.554, train_loss=0.692]
+100%|██████████| 4/4 [00:33<00:00,  6.26s/it, dataset_acc=0.554, train_loss=0.692]
+100%|██████████| 4/4 [00:36<00:00,  9.17s/it, dataset_acc=0.554, train_loss=0.692]
+
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/2 [00:35<?, ?it/s, dataset_acc=0.522, train_loss=0.693]
+ 50%|█████     | 1/2 [00:35<00:35, 35.34s/it, dataset_acc=0.522, train_loss=0.693]
+ 50%|█████     | 1/2 [00:50<00:35, 35.34s/it, dataset_acc=0.58, train_loss=0.692] 
+100%|██████████| 2/2 [00:51<00:00, 23.85s/it, dataset_acc=0.58, train_loss=0.692]
+100%|██████████| 2/2 [01:02<00:00, 31.47s/it, dataset_acc=0.58, train_loss=0.692]
+
+  0%|          | 0/2 [00:00<?, ?it/s]
+  0%|          | 0/2 [00:21<?, ?it/s, dataset_acc=0.522, train_loss=0.693]
+ 50%|█████     | 1/2 [00:21<00:21, 21.80s/it, dataset_acc=0.522, train_loss=0.693]
+ 50%|█████     | 1/2 [00:26<00:21, 21.80s/it, dataset_acc=0.58, train_loss=0.692] 
+100%|██████████| 2/2 [00:26<00:00, 12.02s/it, dataset_acc=0.58, train_loss=0.692]
+100%|██████████| 2/2 [00:30<00:00, 15.42s/it, dataset_acc=0.58, train_loss=0.692]
+test_d1024_four_epochs (__main__.FastEvaluatorEquivalenceTest.test_d1024_four_epochs) ... ok
+test_d3584_two_epochs (__main__.FastEvaluatorEquivalenceTest.test_d3584_two_epochs) ... ok
+test_official_evaluator_restored (__main__.FastEvaluatorEquivalenceTest.test_official_evaluator_restored) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 321.273s
+
+OK
+
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-Z42mcctMxlQkXV8STikqKI

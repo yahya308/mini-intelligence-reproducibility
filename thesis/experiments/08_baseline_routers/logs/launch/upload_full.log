@@ -1,0 +1,13 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-jKkBzO5S10vsxilddge6TV
+✓ Created objects.
+├── ✓ Uploaded 
+│   <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experi
+│   ments\08_baseline_routers\embed_modal.py
+├── ✓ Created Function download.
+├── ✓ Created Function embed.
+└── ✓ Created Function sensitivity.
+{"uploaded": "e08_texts.jsonl.xz", "bytes": 2344416, "json_sha256": "baa005cf16a4b230a80ca7b367c948f6a846b35488005f35720c63cea84ade8b"}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-jKkBzO5S10vsxilddge6TV

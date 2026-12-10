@@ -1,0 +1,21 @@
+{
+  "method": "ctrl_gte_knn",
+  "label": "arcc",
+  "run_hash": "812317f9f2ca95ed2a1867b0287ec675b9e471da1e44d78935ed7dd2ef66bf23",
+  "config": {
+    "control": "gte_knn",
+    "k": 64,
+    "split": {
+      "train": "c5dd77435c7cce789acded6b9f3dd8073c43365383557a04f77016fa2cc21be6",
+      "test": "16fb967564ce707330370664beafb7e71cacde1b2a9a528f91d650066f7de4b0",
+      "fit": "a9ed0a11ecaf098d1276d9f1e96b57c961d91f21f7f8a4e17568e7386a4a35fd",
+      "valid": "4d98b5850aa7071b2b77e0a792895747e8831fb4d25488e19aaf00e8858343a0"
+    }
+  },
+  "seconds": 2.213363299961202,
+  "outputs": ".cache/runs/ctrl_gte_knn/arcc.npz",
+  "outputs_sha256": "77277d60e97f3d68275ab15325c5c84f5f4fc50f90b43ffe62d37c23d3b4e39d",
+  "written_utc": "2026-12-04T16:53:05.167680+00:00",
+  "git_commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef",
+  "git_dirty": false
+}

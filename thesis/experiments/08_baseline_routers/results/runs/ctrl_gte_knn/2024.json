@@ -1,0 +1,21 @@
+{
+  "method": "ctrl_gte_knn",
+  "label": "2024",
+  "run_hash": "8a579762f8c03269d72aa6fa8c9a1bfb312c14ca02ddda200636eb3677444e9f",
+  "config": {
+    "control": "gte_knn",
+    "k": 64,
+    "split": {
+      "train": "6aca11c46ee1b16264ebe4e1be8161d81da696e1a593ed0943427177b3af2f6b",
+      "test": "ed57e92d2d2a6f9ff2efe2c8e8bf3993c6e541a709f1bd2768917f53faa08dea",
+      "fit": "a629c762bca740c08ab612ea564032cba07f132cacb484a2be1cf9e3857476fd",
+      "valid": "86a1e5bb691d6674b9eed0db8f866ae5c3e76b266360ca9aa47d446af0195eac"
+    }
+  },
+  "seconds": 2.2408134000143036,
+  "outputs": ".cache/runs/ctrl_gte_knn/2024.npz",
+  "outputs_sha256": "046659dbbb2903373ce8ae0fded201fffa6cea10f838d9630a599544fe3a8ac7",
+  "written_utc": "2026-12-04T16:52:42.009633+00:00",
+  "git_commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef",
+  "git_dirty": false
+}

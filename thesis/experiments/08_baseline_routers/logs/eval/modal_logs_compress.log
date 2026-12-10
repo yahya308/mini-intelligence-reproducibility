@@ -1,0 +1,63 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-3ahCIwrKw5Ty3s3T6kO0BX
+✓ Created objects.
+├── ✓ Uploaded 
+│   <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experi
+│   ments\08_baseline_routers\modal_logs.py
+└── ✓ Created Function compress.
+{
+ "fair_graphrouter_2024.log": {
+  "bytes": 6734743,
+  "xz_bytes": 2400,
+  "sha256": "5605805acdfb4a2d689e59337f7ead9abdbf5c6a606e77120f7a6b1d4e4129ba"
+ },
+ "fair_graphrouter_2025.log": {
+  "bytes": 6734743,
+  "xz_bytes": 2408,
+  "sha256": "0a52e70a04359a6828351ca1298e70e320bccc947fcd9174ceffe5dc48ed2000"
+ },
+ "fair_graphrouter_3407.log": {
+  "bytes": 6734748,
+  "xz_bytes": 2416,
+  "sha256": "67922952469bcad691a46413906c9a48aeb8b1a1b518c83139020803f7d97ab2"
+ },
+ "fair_graphrouter_42.log": {
+  "bytes": 6734741,
+  "xz_bytes": 2396,
+  "sha256": "daddf2a4461fc3e20bf2a9b96ca6bbf0ee82eb6e324487977ff1af419a4c56bb"
+ },
+ "fair_graphrouter_999.log": {
+  "bytes": 6734744,
+  "xz_bytes": 2400,
+  "sha256": "b0fd66f8d58b5062e7a36aca97fb7e69937f4647e2a8877e4c6b3b699df85d71"
+ },
+ "rep_graphrouter_2024.log": {
+  "bytes": 6734816,
+  "xz_bytes": 2444,
+  "sha256": "7de62c360ac8ee73358137f988b86553d813a290008626f2887e6ca6ce3d2345"
+ },
+ "rep_graphrouter_2025.log": {
+  "bytes": 6734814,
+  "xz_bytes": 2436,
+  "sha256": "e9f051d0fa5bcc63461b864d99211385ec5de71bead331de7997f343d1c01e84"
+ },
+ "rep_graphrouter_3407.log": {
+  "bytes": 6734816,
+  "xz_bytes": 2432,
+  "sha256": "3ed96dd042305fb43c462149ea5085d8058f01e81968e41d4121c7990197a6ba"
+ },
+ "rep_graphrouter_42.log": {
+  "bytes": 6734811,
+  "xz_bytes": 2432,
+  "sha256": "78f452965c822ad1ab04837f2f209c36613c4f46aa48dc02932c0b6a24916b80"
+ },
+ "rep_graphrouter_999.log": {
+  "bytes": 6734812,
+  "xz_bytes": 2444,
+  "sha256": "d01e028d5786eb719a2002a950723b5f4d4126f48de8b3e8a92a25c86a1118b7"
+ }
+}
+Stopping app - local entrypoint completed.
+[modal-client] 2026-12-05T16:00:13+0300 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-3ahCIwrKw5Ty3s3T6kO0BX

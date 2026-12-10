@@ -1,0 +1,106 @@
+LLMRouterBench yükleniyor...
+2026-11-14 01:51:13.825 | INFO     | baselines.data_loader:__init__:74 - Initialized BaselineDataLoader with results_dir=<LOCAL_WORKSPACE>\adaptive-llm-routing\data\llmrouterbench\bench
+2026-11-14 01:51:13.976 | INFO     | baselines.data_loader:_find_result_files:183 - Found 700 total result files
+2026-11-14 01:51:55.221 | INFO     | baselines.data_loader:_find_result_files:188 - After config filtering (skip_demo, datasets, models, splits): 300 files
+2026-11-14 01:51:55.221 | INFO     | baselines.data_loader:_find_result_files:190 -   ├─ Skipped 400 files (demo results or excluded by config)
+2026-11-14 01:52:06.290 | INFO     | baselines.data_loader:_find_result_files:211 - After deduplication (keep latest per dataset/split/model): 300 unique combinations
+2026-11-14 01:52:06.290 | INFO     | baselines.data_loader:_find_result_files:214 -   └─ Final: 300 unique dataset/split/model combinations to load
+2026-11-14 01:52:06.294 | INFO     | baselines.data_loader:load_records_iter:231 - Starting iteration over 300 result files
+2026-11-14 01:52:19.799 | INFO     | baselines.data_loader:load_records_iter:278 - Finished iteration: 229620 total records
+2026-11-14 01:52:26.352 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:392 - Splitting 229620 records across 15 datasets
+2026-11-14 01:52:26.352 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:393 - Train ratio: 0.7, Random seed: 42
+2026-11-14 01:52:26.353 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset aime: 60 prompts -> 42 train (840 records), 18 test (360 records)
+2026-11-14 01:52:26.372 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset bbh: 1080 prompts -> 756 train (15120 records), 324 test (6480 records)
+2026-11-14 01:52:26.382 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset emorynlp: 696 prompts -> 487 train (9740 records), 209 test (4200 records)
+2026-11-14 01:52:26.417 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset finqa: 1138 prompts -> 796 train (16060 records), 342 test (6880 records)
+2026-11-14 01:52:26.419 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset gpqa: 198 prompts -> 138 train (2760 records), 60 test (1200 records)
+2026-11-14 01:52:26.422 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset humaneval: 164 prompts -> 114 train (2280 records), 50 test (1000 records)
+2026-11-14 01:52:26.431 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset kandk: 700 prompts -> 489 train (9780 records), 211 test (4220 records)
+2026-11-14 01:52:26.471 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset korbench: 1248 prompts -> 873 train (17480 records), 375 test (7520 records)
+2026-11-14 01:52:26.491 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset livecodebench: 1055 prompts -> 738 train (14760 records), 317 test (6340 records)
+2026-11-14 01:52:26.495 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset math500: 500 prompts -> 350 train (7000 records), 150 test (3000 records)
+2026-11-14 01:52:26.497 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mathbench: 150 prompts -> 105 train (2100 records), 45 test (900 records)
+2026-11-14 01:52:26.506 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mbpp: 974 prompts -> 681 train (13620 records), 293 test (5860 records)
+2026-11-14 01:52:26.527 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset medqa: 1273 prompts -> 891 train (17820 records), 382 test (7640 records)
+2026-11-14 01:52:26.550 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset meld: 1231 prompts -> 861 train (17240 records), 370 test (7400 records)
+2026-11-14 01:52:26.563 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mmlupro: 1000 prompts -> 700 train (14020 records), 300 test (6000 records)
+2026-11-14 01:52:26.563 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:447 - Split complete: 160620 train records, 69000 test records
+Seed 42 · E04-A 67.73% | E04-B 67.21% | E04-C 67.18%
+2026-11-14 01:52:26.948 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:392 - Splitting 229620 records across 15 datasets
+2026-11-14 01:52:26.948 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:393 - Train ratio: 0.7, Random seed: 999
+2026-11-14 01:52:26.948 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset aime: 60 prompts -> 42 train (840 records), 18 test (360 records)
+2026-11-14 01:52:26.963 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset bbh: 1080 prompts -> 756 train (15120 records), 324 test (6480 records)
+2026-11-14 01:52:26.970 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset emorynlp: 696 prompts -> 487 train (9760 records), 209 test (4180 records)
+2026-11-14 01:52:26.990 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset finqa: 1138 prompts -> 796 train (16040 records), 342 test (6900 records)
+2026-11-14 01:52:26.991 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset gpqa: 198 prompts -> 138 train (2760 records), 60 test (1200 records)
+2026-11-14 01:52:26.993 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset humaneval: 164 prompts -> 114 train (2280 records), 50 test (1000 records)
+2026-11-14 01:52:27.000 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset kandk: 700 prompts -> 489 train (9780 records), 211 test (4220 records)
+2026-11-14 01:52:27.029 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset korbench: 1248 prompts -> 873 train (17480 records), 375 test (7520 records)
+2026-11-14 01:52:27.043 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset livecodebench: 1055 prompts -> 738 train (14760 records), 317 test (6340 records)
+2026-11-14 01:52:27.048 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset math500: 500 prompts -> 350 train (7000 records), 150 test (3000 records)
+2026-11-14 01:52:27.049 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mathbench: 150 prompts -> 105 train (2100 records), 45 test (900 records)
+2026-11-14 01:52:27.055 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mbpp: 974 prompts -> 681 train (13620 records), 293 test (5860 records)
+2026-11-14 01:52:27.070 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset medqa: 1273 prompts -> 891 train (17820 records), 382 test (7640 records)
+2026-11-14 01:52:27.085 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset meld: 1231 prompts -> 861 train (17240 records), 370 test (7400 records)
+2026-11-14 01:52:27.095 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mmlupro: 1000 prompts -> 700 train (14020 records), 300 test (6000 records)
+2026-11-14 01:52:27.095 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:447 - Split complete: 160620 train records, 69000 test records
+Seed 999 · E04-A 66.71% | E04-B 66.14% | E04-C 66.25%
+2026-11-14 01:52:27.488 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:392 - Splitting 229620 records across 15 datasets
+2026-11-14 01:52:27.488 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:393 - Train ratio: 0.7, Random seed: 2024
+2026-11-14 01:52:27.488 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset aime: 60 prompts -> 42 train (840 records), 18 test (360 records)
+2026-11-14 01:52:27.502 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset bbh: 1080 prompts -> 756 train (15120 records), 324 test (6480 records)
+2026-11-14 01:52:27.510 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset emorynlp: 696 prompts -> 487 train (9760 records), 209 test (4180 records)
+2026-11-14 01:52:27.529 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset finqa: 1138 prompts -> 796 train (16040 records), 342 test (6900 records)
+2026-11-14 01:52:27.530 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset gpqa: 198 prompts -> 138 train (2760 records), 60 test (1200 records)
+2026-11-14 01:52:27.532 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset humaneval: 164 prompts -> 114 train (2280 records), 50 test (1000 records)
+2026-11-14 01:52:27.537 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset kandk: 700 prompts -> 489 train (9780 records), 211 test (4220 records)
+2026-11-14 01:52:27.559 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset korbench: 1248 prompts -> 873 train (17480 records), 375 test (7520 records)
+2026-11-14 01:52:27.572 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset livecodebench: 1055 prompts -> 738 train (14760 records), 317 test (6340 records)
+2026-11-14 01:52:27.575 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset math500: 500 prompts -> 350 train (7000 records), 150 test (3000 records)
+2026-11-14 01:52:27.576 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mathbench: 150 prompts -> 105 train (2100 records), 45 test (900 records)
+2026-11-14 01:52:27.582 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mbpp: 974 prompts -> 681 train (13620 records), 293 test (5860 records)
+2026-11-14 01:52:27.597 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset medqa: 1273 prompts -> 891 train (17820 records), 382 test (7640 records)
+2026-11-14 01:52:27.615 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset meld: 1231 prompts -> 861 train (17240 records), 370 test (7400 records)
+2026-11-14 01:52:27.625 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mmlupro: 1000 prompts -> 700 train (14020 records), 300 test (6000 records)
+2026-11-14 01:52:27.625 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:447 - Split complete: 160620 train records, 69000 test records
+Seed 2024 · E04-A 67.97% | E04-B 67.86% | E04-C 67.85%
+2026-11-14 01:52:27.913 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:392 - Splitting 229620 records across 15 datasets
+2026-11-14 01:52:27.913 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:393 - Train ratio: 0.7, Random seed: 2025
+2026-11-14 01:52:27.914 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset aime: 60 prompts -> 42 train (840 records), 18 test (360 records)
+2026-11-14 01:52:27.928 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset bbh: 1080 prompts -> 756 train (15120 records), 324 test (6480 records)
+2026-11-14 01:52:27.935 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset emorynlp: 696 prompts -> 487 train (9760 records), 209 test (4180 records)
+2026-11-14 01:52:27.955 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset finqa: 1138 prompts -> 796 train (16060 records), 342 test (6880 records)
+2026-11-14 01:52:27.956 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset gpqa: 198 prompts -> 138 train (2760 records), 60 test (1200 records)
+2026-11-14 01:52:27.958 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset humaneval: 164 prompts -> 114 train (2280 records), 50 test (1000 records)
+2026-11-14 01:52:27.963 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset kandk: 700 prompts -> 489 train (9780 records), 211 test (4220 records)
+2026-11-14 01:52:27.984 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset korbench: 1248 prompts -> 873 train (17500 records), 375 test (7500 records)
+2026-11-14 01:52:27.998 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset livecodebench: 1055 prompts -> 738 train (14760 records), 317 test (6340 records)
+2026-11-14 01:52:28.001 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset math500: 500 prompts -> 350 train (7000 records), 150 test (3000 records)
+2026-11-14 01:52:28.002 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mathbench: 150 prompts -> 105 train (2100 records), 45 test (900 records)
+2026-11-14 01:52:28.008 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mbpp: 974 prompts -> 681 train (13620 records), 293 test (5860 records)
+2026-11-14 01:52:28.025 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset medqa: 1273 prompts -> 891 train (17820 records), 382 test (7640 records)
+2026-11-14 01:52:28.040 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset meld: 1231 prompts -> 861 train (17240 records), 370 test (7400 records)
+2026-11-14 01:52:28.051 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mmlupro: 1000 prompts -> 700 train (14020 records), 300 test (6000 records)
+2026-11-14 01:52:28.051 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:447 - Split complete: 160660 train records, 68960 test records
+Seed 2025 · E04-A 67.09% | E04-B 67.19% | E04-C 67.19%
+2026-11-14 01:52:28.339 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:392 - Splitting 229620 records across 15 datasets
+2026-11-14 01:52:28.339 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:393 - Train ratio: 0.7, Random seed: 3407
+2026-11-14 01:52:28.339 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset aime: 60 prompts -> 42 train (840 records), 18 test (360 records)
+2026-11-14 01:52:28.353 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset bbh: 1080 prompts -> 756 train (15120 records), 324 test (6480 records)
+2026-11-14 01:52:28.361 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset emorynlp: 696 prompts -> 487 train (9760 records), 209 test (4180 records)
+2026-11-14 01:52:28.381 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset finqa: 1138 prompts -> 796 train (16060 records), 342 test (6880 records)
+2026-11-14 01:52:28.382 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset gpqa: 198 prompts -> 138 train (2760 records), 60 test (1200 records)
+2026-11-14 01:52:28.384 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset humaneval: 164 prompts -> 114 train (2280 records), 50 test (1000 records)
+2026-11-14 01:52:28.389 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset kandk: 700 prompts -> 489 train (9780 records), 211 test (4220 records)
+2026-11-14 01:52:28.411 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset korbench: 1248 prompts -> 873 train (17480 records), 375 test (7520 records)
+2026-11-14 01:52:28.424 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset livecodebench: 1055 prompts -> 738 train (14760 records), 317 test (6340 records)
+2026-11-14 01:52:28.427 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset math500: 500 prompts -> 350 train (7000 records), 150 test (3000 records)
+2026-11-14 01:52:28.428 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mathbench: 150 prompts -> 105 train (2100 records), 45 test (900 records)
+2026-11-14 01:52:28.437 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mbpp: 974 prompts -> 681 train (13620 records), 293 test (5860 records)
+2026-11-14 01:52:28.451 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset medqa: 1273 prompts -> 891 train (17820 records), 382 test (7640 records)
+2026-11-14 01:52:28.467 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset meld: 1231 prompts -> 861 train (17240 records), 370 test (7400 records)
+2026-11-14 01:52:28.477 | DEBUG    | baselines.data_loader:split_by_dataset_then_prompt:441 - Dataset mmlupro: 1000 prompts -> 700 train (14020 records), 300 test (6000 records)
+2026-11-14 01:52:28.477 | INFO     | baselines.data_loader:split_by_dataset_then_prompt:447 - Split complete: 160640 train records, 68980 test records
+Seed 3407 · E04-A 68.94% | E04-B 68.89% | E04-C 68.76%
+E03 bölmeleri ve kayıtlı test puanları doğrulandı.
+E04 sonuçları kaydedildi.

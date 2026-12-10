@@ -1,0 +1,8 @@
+test_fetch_filter (test_e08_cloud.ModalFilesTest.test_fetch_filter) ... ok
+test_image_pins_are_the_local_versions (test_e08_cloud.ModalFilesTest.test_image_pins_are_the_local_versions) ... ok
+test_modal_files_import_only_stdlib_and_modal (test_e08_cloud.ModalFilesTest.test_modal_files_import_only_stdlib_and_modal) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.051s
+
+OK

@@ -1,0 +1,84 @@
+{
+    "environment": {
+        "laya_version": "0.3.20",
+        "torch": "2.14.0+cu130",
+        "cuda": "13.0",
+        "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "batch_size": 8,
+        "max_len": 512,
+        "head_max_len": 192,
+        "queries": 11481,
+        "git": {
+            "commit": "2de3095ca82fc3a842f7b7c3e746fa07c3306790",
+            "dirty": true
+        },
+        "date": "2026-11-07 16:25:02"
+    },
+    "warmup_states": 1000,
+    "warmup_seconds": 15.374677299987525,
+    "orders": [
+        {
+            "order_index": 0,
+            "order_seed": null,
+            "order": [
+                "math",
+                "code",
+                "medical",
+                "finance",
+                "science",
+                "logic",
+                "emotion",
+                "general"
+            ],
+            "head_tokens": 85,
+            "query_token_room": 423,
+            "truncated_query_share": 0.3487501088755335,
+            "seconds": 151.74599790002685,
+            "queries_per_second": 75.65932649877134,
+            "milliseconds_per_query": 13.217141181084127,
+            "peak_vram_gb": 2.501159191131592
+        },
+        {
+            "order_index": 1,
+            "order_seed": 1,
+            "order": [
+                "finance",
+                "emotion",
+                "code",
+                "logic",
+                "general",
+                "math",
+                "science",
+                "medical"
+            ],
+            "head_tokens": 85,
+            "query_token_room": 423,
+            "truncated_query_share": 0.3487501088755335,
+            "seconds": 159.439767999982,
+            "queries_per_second": 72.00838375530813,
+            "milliseconds_per_query": 13.88727184043045,
+            "peak_vram_gb": 2.461942672729492
+        },
+        {
+            "order_index": 2,
+            "order_seed": 2,
+            "order": [
+                "logic",
+                "finance",
+                "science",
+                "code",
+                "medical",
+                "emotion",
+                "general",
+                "math"
+            ],
+            "head_tokens": 85,
+            "query_token_room": 423,
+            "truncated_query_share": 0.3487501088755335,
+            "seconds": 158.44527619995642,
+            "queries_per_second": 72.46034893152061,
+            "milliseconds_per_query": 13.800651180206987,
+            "peak_vram_gb": 2.461942672729492
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+test_423_view_matches_e06_token_ids_for_every_record (__main__.RealTokenTests.test_423_view_matches_e06_token_ids_for_every_record) ... ok
+test_full_view_is_the_untruncated_tokenization (__main__.RealTokenTests.test_full_view_is_the_untruncated_tokenization) ... ok
+test_423_view_is_e05_query_views (__main__.SyntheticViewTests.test_423_view_is_e05_query_views) ... ok
+test_full_view_and_guard (__main__.SyntheticViewTests.test_full_view_and_guard) ... ok
+test_input_differs_is_more_than_423_content_tokens (__main__.SyntheticViewTests.test_input_differs_is_more_than_423_content_tokens) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 7.743s
+
+OK

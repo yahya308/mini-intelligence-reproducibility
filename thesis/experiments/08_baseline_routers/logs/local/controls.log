@@ -1,0 +1,19 @@
+[19:52:24] [ctrl_gte_knn] grid k=8: validation Dataset-Avg 0.7285
+[19:52:24] [ctrl_gte_knn] grid k=16: validation Dataset-Avg 0.7312
+[19:52:25] [ctrl_gte_knn] grid k=32: validation Dataset-Avg 0.7510
+[19:52:26] [ctrl_gte_knn] grid k=64: validation Dataset-Avg 0.7562
+[19:52:26] [ctrl_gte_knn] selection: {'k': 64}
+[19:52:28] [ctrl_gte_knn] 42: wrote results/runs/ctrl_gte_knn/42.json
+[19:52:33] [ctrl_gte_head] 42: wrote results/runs/ctrl_gte_head/42.json
+[19:52:36] [ctrl_gte_knn] 999: wrote results/runs/ctrl_gte_knn/999.json
+[19:52:39] [ctrl_gte_head] 999: wrote results/runs/ctrl_gte_head/999.json
+[19:52:42] [ctrl_gte_knn] 2024: wrote results/runs/ctrl_gte_knn/2024.json
+[19:52:45] [ctrl_gte_head] 2024: wrote results/runs/ctrl_gte_head/2024.json
+[19:52:47] [ctrl_gte_knn] 2025: wrote results/runs/ctrl_gte_knn/2025.json
+[19:52:50] [ctrl_gte_head] 2025: wrote results/runs/ctrl_gte_head/2025.json
+[19:52:53] [ctrl_gte_knn] 3407: wrote results/runs/ctrl_gte_knn/3407.json
+[19:52:56] [ctrl_gte_head] 3407: wrote results/runs/ctrl_gte_head/3407.json
+[19:52:58] [ctrl_gte_knn] livecodebench: wrote results/runs/ctrl_gte_knn/livecodebench.json
+[19:53:02] [ctrl_gte_head] livecodebench: wrote results/runs/ctrl_gte_head/livecodebench.json
+[19:53:05] [ctrl_gte_knn] arcc: wrote results/runs/ctrl_gte_knn/arcc.json
+[19:53:10] [ctrl_gte_head] arcc: wrote results/runs/ctrl_gte_head/arcc.json

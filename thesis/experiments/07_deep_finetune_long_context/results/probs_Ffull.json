@@ -1,0 +1,29 @@
+{
+  "arm": "Ffull",
+  "view": "full",
+  "splits": [
+    "42",
+    "999",
+    "2024",
+    "2025",
+    "3407",
+    "livecodebench",
+    "arcc"
+  ],
+  "run_hashes": {
+    "42": "edfebfe7b7801ad8aeb6d9a62a8f9cc11ae7c0574336de9a03db391e004f3e70",
+    "999": "672f240a292b6a7f02a9c5a886f8687a76b185b5e2dc42d8831f1c7b5422eeda",
+    "2024": "a7722a7f7a04587c57d1ef4650ade6fdf2935891b81deb6ec62669526e7d5547",
+    "2025": "1241ebefa84ec1bf6e9cfcbe201aeb20ccc0b458c8fd74a4e5d903142e4f30e9",
+    "3407": "47ef354bc2b8988f25ea10df3f4195d5865e163ffdd704efd9f879cf0609f8db",
+    "livecodebench": "ad8ec9afe474f7dd045339e148e209f55893b3336bd1508e986408268d99fd95",
+    "arcc": "7e7e66a66320b8c65e5fa95e9c2dfcb8e51afd0e80000d87d828f2ef66ae9e25"
+  },
+  "sha256": "383c2c9a51d87c7b59a4a1fbc8da145de1f3f402868b7148a8a0c6e7f0a07ec7",
+  "bytes": 1417423,
+  "deep_variant": null,
+  "amp": "bf16",
+  "gpu": "NVIDIA L40S",
+  "gc_tokens": null,
+  "written_utc": "2026-11-20T04:38:07.332285+00:00"
+}

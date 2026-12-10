@@ -1,0 +1,252 @@
+[32m2026-11-25 00:21:52.274[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36m__init__[0m:[36m74[0m - [1mInitialized BaselineDataLoader with results_dir=<LOCAL_APPDATA>\Temp\tmp6fu4m8a9[0m
+[32m2026-11-25 00:21:52.276[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_router_data_csv[0m:[36m236[0m - [1mPreparing data for CSV generation...[0m
+[32m2026-11-25 00:21:52.276[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_router_data_csv[0m:[36m245[0m - [1mDeriving Avengers-style split (per-dataset, per-prompt, seeded shuffle)...[0m
+[32m2026-11-25 00:21:52.277[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36msplit_by_dataset_then_prompt[0m:[36m392[0m - [1mSplitting 1040 records across 3 datasets[0m
+[32m2026-11-25 00:21:52.277[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36msplit_by_dataset_then_prompt[0m:[36m393[0m - [1mTrain ratio: 0.7, Random seed: 42[0m
+[32m2026-11-25 00:21:52.277[0m | [34m[1mDEBUG   [0m | [36mbaselines.data_loader[0m:[36msplit_by_dataset_then_prompt[0m:[36m441[0m - [34m[1mDataset finqa: 17 prompts -> 11 train (220 records), 6 test (140 records)[0m
+[32m2026-11-25 00:21:52.277[0m | [34m[1mDEBUG   [0m | [36mbaselines.data_loader[0m:[36msplit_by_dataset_then_prompt[0m:[36m441[0m - [34m[1mDataset gpqa: 17 prompts -> 11 train (220 records), 6 test (120 records)[0m
+[32m2026-11-25 00:21:52.277[0m | [34m[1mDEBUG   [0m | [36mbaselines.data_loader[0m:[36msplit_by_dataset_then_prompt[0m:[36m441[0m - [34m[1mDataset humaneval: 17 prompts -> 11 train (220 records), 6 test (120 records)[0m
+[32m2026-11-25 00:21:52.277[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36msplit_by_dataset_then_prompt[0m:[36m447[0m - [1mSplit complete: 660 train records, 380 test records[0m
+[32m2026-11-25 00:21:52.277[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_router_data_csv[0m:[36m261[0m - [1mProcessing 51 unique queries...[0m
+Processing queries:   0%|          | 0/51 [00:00<?, ?it/s]Processing queries: 100%|██████████| 51/51 [00:00<00:00, 3917.40it/s]
+[32m2026-11-25 00:21:52.293[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_router_data_csv[0m:[36m330[0m - [1mCreating DataFrame with 1020 rows...[0m
+[32m2026-11-25 00:21:52.295[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_router_data_csv[0m:[36m335[0m - [1mCreating normalized cost column for training (per task_id min-max)...[0m
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\adaptors\graphrouter_adaptor.py:383: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  df = df.groupby('task_id', group_keys=False).apply(normalize_group)
+[32m2026-11-25 00:21:52.301[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_router_data_csv[0m:[36m343[0m - [1mReordering rows so that train queries appear before test queries within each task...[0m
+[32m2026-11-25 00:21:52.302[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_router_data_csv[0m:[36m350[0m - [1mWriting CSV to <LOCAL_APPDATA>\Temp\tmp6fu4m8a9\router_data.csv...[0m
+[32m2026-11-25 00:21:52.338[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_router_data_csv[0m:[36m352[0m - [1mSuccessfully wrote 1020 rows to <LOCAL_APPDATA>\Temp\tmp6fu4m8a9\router_data.csv[0m
+[32m2026-11-25 00:21:52.338[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_router_data_csv[0m:[36m356[0m - [1mWriting Parquet to <LOCAL_APPDATA>\Temp\tmp6fu4m8a9\router_data.parquet...[0m
+[32m2026-11-25 00:21:52.356[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_router_data_csv[0m:[36m358[0m - [1mSuccessfully wrote 1020 rows to <LOCAL_APPDATA>\Temp\tmp6fu4m8a9\router_data.parquet (Parquet format)[0m
+[32m2026-11-25 00:21:52.357[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_llm_embeddings[0m:[36m398[0m - [1mGenerating embeddings for 20 LLM descriptions...[0m
+Generating LLM embeddings:   0%|          | 0/20 [00:00<?, ?it/s]Generating LLM embeddings: 100%|██████████| 20/20 [00:00<?, ?it/s]
+[32m2026-11-25 00:21:52.357[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_llm_embeddings[0m:[36m421[0m - [1mGenerated embeddings array of shape: (20, 16)[0m
+[32m2026-11-25 00:21:52.358[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_llm_embeddings[0m:[36m428[0m - [1mSaved LLM embeddings to <LOCAL_APPDATA>\Temp\tmp6fu4m8a9\llm_description_embedding.pkl[0m
+[32m2026-11-25 00:21:52.358[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_llm_descriptions_json[0m:[36m442[0m - [1mGenerating LLM descriptions JSON for 20 models...[0m
+[32m2026-11-25 00:21:52.359[0m | [1mINFO    [0m | [36mbaselines.adaptors.graphrouter_adaptor[0m:[36m_generate_llm_descriptions_json[0m:[36m457[0m - [1mSaved LLM descriptions to <LOCAL_APPDATA>\Temp\tmp6fu4m8a9\LLM_Descriptions.json[0m
+[32m2026-11-25 00:21:52.359[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36msplit_by_dataset_then_prompt[0m:[36m392[0m - [1mSplitting 1040 records across 3 datasets[0m
+[32m2026-11-25 00:21:52.359[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36msplit_by_dataset_then_prompt[0m:[36m393[0m - [1mTrain ratio: 0.7, Random seed: 42[0m
+[32m2026-11-25 00:21:52.359[0m | [34m[1mDEBUG   [0m | [36mbaselines.data_loader[0m:[36msplit_by_dataset_then_prompt[0m:[36m441[0m - [34m[1mDataset finqa: 17 prompts -> 11 train (220 records), 6 test (140 records)[0m
+[32m2026-11-25 00:21:52.359[0m | [34m[1mDEBUG   [0m | [36mbaselines.data_loader[0m:[36msplit_by_dataset_then_prompt[0m:[36m441[0m - [34m[1mDataset gpqa: 17 prompts -> 11 train (220 records), 6 test (120 records)[0m
+[32m2026-11-25 00:21:52.359[0m | [34m[1mDEBUG   [0m | [36mbaselines.data_loader[0m:[36msplit_by_dataset_then_prompt[0m:[36m441[0m - [34m[1mDataset humaneval: 17 prompts -> 11 train (220 records), 6 test (120 records)[0m
+[32m2026-11-25 00:21:52.359[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36msplit_by_dataset_then_prompt[0m:[36m447[0m - [1mSplit complete: 660 train records, 380 test records[0m
+<LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:132: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.train_mask = torch.tensor(data.train_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:133: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.valide_mask = torch.tensor(data.valide_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:134: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.test_mask = torch.tensor(data.test_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:355: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:418: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:355: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:418: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:355: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:418: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:355: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:418: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:355: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:418: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:355: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:418: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:355: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:418: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:355: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:418: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:355: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:418: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:355: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:418: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:355: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:418: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:355: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:418: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:132: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.train_mask = torch.tensor(data.train_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:133: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.valide_mask = torch.tensor(data.valide_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:134: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.test_mask = torch.tensor(data.test_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+test_arrays (__main__.GraphRouterEquivalenceTest.test_arrays) ... ok
+test_best_picks_reproduce_best_metrics (__main__.GraphRouterEquivalenceTest.test_best_picks_reproduce_best_metrics) ... ok
+test_frame (__main__.GraphRouterEquivalenceTest.test_frame) ... ok
+test_metrics_and_weights (__main__.GraphRouterEquivalenceTest.test_metrics_and_weights) ... ok
+test_split_is_the_adaptor_split (__main__.GraphRouterEquivalenceTest.test_split_is_the_adaptor_split) ... ok
+test_subset_size (__main__.GraphRouterEquivalenceTest.test_subset_size) ... ok
+test_vectorized_helpers_equal_original (__main__.GraphRouterEquivalenceTest.test_vectorized_helpers_equal_original) ... <LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:355: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:418: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 10.015s
+
+OK
+Loading router data from Parquet: <LOCAL_APPDATA>\Temp\tmp6fu4m8a9\router_data.parquet
+GNN training successfully initialized.
+
+======================================================================
+BEST TEST CHECKPOINT METRICS (used for model selection)
+======================================================================
+
+[Summary Metrics]
+  Dataset-Level Average Accuracy: 0.6111
+  Sample-Level Average Accuracy:  0.6111
+  Total Cost:                     0.0173
+  Cost Source:                    usd
+
+[Per-Task Metrics]
+  finqa                          Acc: 0.6667  |  Total Cost: 0.0063
+  gpqa                           Acc: 0.3333  |  Total Cost: 0.0058
+  humaneval                      Acc: 0.8333  |  Total Cost: 0.0051
+======================================================================
+
+
+======================================================================
+LAST EPOCH METRICS
+======================================================================
+
+[Summary Metrics]
+  Dataset-Level Average Accuracy: 0.6111
+  Sample-Level Average Accuracy:  0.6111
+  Total Cost:                     0.0156
+  Cost Source:                    usd
+
+[Per-Task Metrics]
+  finqa                          Acc: 0.6667  |  Total Cost: 0.0047
+  gpqa                           Acc: 0.3333  |  Total Cost: 0.0058
+  humaneval                      Acc: 0.8333  |  Total Cost: 0.0051
+======================================================================
+
+
+======================================================================
+BEST TEST CHECKPOINT METRICS (used for model selection)
+======================================================================
+
+[Summary Metrics]
+  Dataset-Level Average Accuracy: 0.6111
+  Sample-Level Average Accuracy:  0.6111
+  Total Cost:                     0.0173
+  Cost Source:                    usd
+
+[Per-Task Metrics]
+  finqa                          Acc: 0.6667  |  Total Cost: 0.0063
+  gpqa                           Acc: 0.3333  |  Total Cost: 0.0058
+  humaneval                      Acc: 0.8333  |  Total Cost: 0.0051
+======================================================================
+
+
+======================================================================
+LAST EPOCH METRICS
+======================================================================
+
+[Summary Metrics]
+  Dataset-Level Average Accuracy: 0.6111
+  Sample-Level Average Accuracy:  0.6111
+  Total Cost:                     0.0156
+  Cost Source:                    usd
+
+[Per-Task Metrics]
+  finqa                          Acc: 0.6667  |  Total Cost: 0.0047
+  gpqa                           Acc: 0.3333  |  Total Cost: 0.0058
+  humaneval                      Acc: 0.8333  |  Total Cost: 0.0051
+======================================================================
+

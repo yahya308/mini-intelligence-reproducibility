@@ -1,0 +1,37 @@
+[
+ {
+  "specs": [
+   {
+    "kind": "fair_embedllm",
+    "label": "42"
+   },
+   {
+    "kind": "fair_embedllm",
+    "label": "999"
+   }
+  ],
+  "call": "fc-01M911XQVABZ9MRWP9DZXJQFT2"
+ },
+ {
+  "specs": [
+   {
+    "kind": "fair_embedllm",
+    "label": "2024"
+   },
+   {
+    "kind": "fair_embedllm",
+    "label": "2025"
+   }
+  ],
+  "call": "fc-01M911XQZJYDPWYNHWK2APCXQE"
+ },
+ {
+  "specs": [
+   {
+    "kind": "fair_embedllm",
+    "label": "3407"
+   }
+  ],
+  "call": "fc-01M911XR3R0GTCVD2QFZY1YZEG"
+ }
+]

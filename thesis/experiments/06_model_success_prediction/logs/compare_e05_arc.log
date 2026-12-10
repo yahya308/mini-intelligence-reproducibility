@@ -1,0 +1,16 @@
+E05 fit on 11481 training queries, selected kNN weight 0.75
+<LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\laya\agent.py:928: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+2026-11-19 16:30:45  [TileLang:tilelang.language.eager.builder:WARNING] (tl_kernels.py:114): Immutable value `v` is re-bound; use T.alloc_var to create a mutable variable.
+2026-11-19 16:30:45  [TileLang:tilelang.language.eager.builder:WARNING] (tl_kernels.py:114): Immutable value `v` is re-bound; use T.alloc_var to create a mutable variable.
+2026-11-19 16:30:45  [TileLang:tilelang.language.eager.builder:WARNING] (tl_kernels.py:42): Immutable value `v` is re-bound; use T.alloc_var to create a mutable variable.
+2026-11-19 16:30:45  [TileLang:tilelang.language.eager.builder:WARNING] (tl_kernels.py:42): Immutable value `v` is re-bound; use T.alloc_var to create a mutable variable.
+2026-11-19 16:30:45  [TileLang:tilelang.language.eager.builder:WARNING] (tl_kernels.py:42): Immutable value `v` is re-bound; use T.alloc_var to create a mutable variable.
+2026-11-19 16:30:45  [TileLang:tilelang.language.eager.builder:WARNING] (tl_kernels.py:42): Immutable value `v` is re-bound; use T.alloc_var to create a mutable variable.
+E05 ARC category order 0 complete
+E05 ARC difficulty order 0 complete
+E05 ARC category order 1 complete
+E05 ARC difficulty order 1 complete
+E05 ARC category order 2 complete
+E05 ARC difficulty order 2 complete
+ARC: E05 hybrid 93.6576%

@@ -1,0 +1,12 @@
+{
+  "spec": {
+    "kind": "rep_embedllm",
+    "label": "2025",
+    "dim": 1024
+  },
+  "ok": true,
+  "seconds": 1597.909343072,
+  "finished_utc": "2026-12-04T17:20:25.777731+00:00",
+  "gpu": "NVIDIA L4",
+  "commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef"
+}

@@ -1,0 +1,176 @@
+{
+  "arm": "Ffull",
+  "split_id": "arcc",
+  "view": "full",
+  "deep_variant": null,
+  "amp": "bf16",
+  "gpu": "NVIDIA L40S",
+  "gc_tokens": null,
+  "config": {
+    "kind": "frozen",
+    "arm": "Ffull",
+    "view": "full",
+    "split_id": "arcc",
+    "fold_seed": 42,
+    "features_config_hash": "48f6dfca4267d58da1e3b8c0dd22ef7c3f15446bb20f3dd052f023ff1880bb23",
+    "features_sha256": "3d29e32ae4d9ee4897098e8b880e34c045fc434736b30e54183dedf19090bce5",
+    "fit_index_sha256": "a9ed0a11ecaf098d1276d9f1e96b57c961d91f21f7f8a4e17568e7386a4a35fd",
+    "valid_index_sha256": "4d98b5850aa7071b2b77e0a792895747e8831fb4d25488e19aaf00e8858343a0",
+    "test_index_sha256": "16fb967564ce707330370664beafb7e71cacde1b2a9a528f91d650066f7de4b0",
+    "labels_sha256": "01dda3d40f20eec67dca8430066f63ca65b63347c18d73364dc54f8bff86125c",
+    "recipe": {
+      "epochs": 16,
+      "batch": 128,
+      "head_lr": 0.001,
+      "weight_decay": 0.01,
+      "init_seed": 42,
+      "validation_share": 0.15,
+      "thresholds": [
+        "always_fallback",
+        "0.2",
+        "0.1",
+        "0.05",
+        "0.025",
+        "0.01",
+        "0.0"
+      ],
+      "code": "E06 train.fit_arm('A')"
+    },
+    "amp": "bf16",
+    "gpu": "NVIDIA L40S",
+    "sources": {
+      "thesis/experiments/07_deep_finetune_long_context/pipeline.py": "d7b5d09c72442a2b18ed05b5ea9fb9b651137ea6ff85e4f9f5a06ee8198a61e5",
+      "thesis/experiments/07_deep_finetune_long_context/datasource.py": "c20322cb080c81da2c5ae3bd27f8e152b877f639c3602fb9a1a4e605e2de4ccd",
+      "thesis/experiments/07_deep_finetune_long_context/views.py": "69cdaa1d5e0c4a0502091d908b71ac8cf8331573f4c59e6f91e4bf9d5dcf9079",
+      "thesis/experiments/07_deep_finetune_long_context/deep_model.py": "fa95618ba1d27aa57ae2b2a25eec3f75afb579d3292b98593bdd0021aa782ac7",
+      "thesis/experiments/07_deep_finetune_long_context/bucketing.py": "779a379a7f9a56de164cfb17f85e3a23979e347e0dcc1db53439fdc192d98475",
+      "thesis/experiments/07_deep_finetune_long_context/deep_train.py": "6a4d48434564a5969aa1afd66617f7999e63657b630c267154ad9e41dbf8830c",
+      "thesis/experiments/07_deep_finetune_long_context/frozen_arms.py": "587a52c3cb64859bcdc263f50921cfae7a3652ae249407e4967e12d9c4154b95",
+      "thesis/experiments/07_deep_finetune_long_context/recipe.py": "4cdc250278ff4604c2269b4cc3494c455963baeb8ad13ddb7f807dbc699537f1",
+      "thesis/experiments/06_model_success_prediction/data.py": "1d8928da61930c9fbc4d4f5ced6e2403ec35fe27bd52ba8cc148ad2a6fdda976",
+      "thesis/experiments/06_model_success_prediction/encoder.py": "e1f5746ea4be01f09cad53b59aa07fdda2d31a743f3a69f79f9efe30bb208169",
+      "thesis/experiments/06_model_success_prediction/model.py": "06cbb6a6d588bf4076879cc8ef9ffdcde804a77602179e1974dd23985900ec5a",
+      "thesis/experiments/06_model_success_prediction/train.py": "76860b72d219e2f26feae29b694dfb8545b2ffd3bf915a1becb64cffd2917ddb",
+      "thesis/experiments/05_difficulty_routing/input_design.py": "87d9e4fe81d2c704f6a295c0cd01ba31cbf6f6c25dbefd617df74e5a0465ac73",
+      "thesis/experiments/05_difficulty_routing/bench_inputs.py": "d536f5285c13d2b5435a5049feb7e1b3cb85068c16672840161cfb898ba2019e",
+      "thesis/shared/benchmark.py": "7e37047c88839eeb36780b094ed320e2508ce9ee535d9777c0168a5302aff8b0"
+    }
+  },
+  "run_hash": "7e7e66a66320b8c65e5fa95e9c2dfcb8e51afd0e80000d87d828f2ef66ae9e25",
+  "fold_seed": 42,
+  "n_fit": 9759,
+  "n_validation": 1722,
+  "n_test": 1172,
+  "fit_index_sha256": "a9ed0a11ecaf098d1276d9f1e96b57c961d91f21f7f8a4e17568e7386a4a35fd",
+  "valid_index_sha256": "4d98b5850aa7071b2b77e0a792895747e8831fb4d25488e19aaf00e8858343a0",
+  "test_index_sha256": "16fb967564ce707330370664beafb7e71cacde1b2a9a528f91d650066f7de4b0",
+  "best_model_index": 14,
+  "fit_best_model": "Qwen3-8B",
+  "best_epoch": 14,
+  "min_val_bce": 0.5687426328659058,
+  "history": [
+    {
+      "epoch": 1,
+      "train_bce": 0.6277830880469311,
+      "val_bce": 0.6095276474952698
+    },
+    {
+      "epoch": 2,
+      "train_bce": 0.5974990933849523,
+      "val_bce": 0.5943225622177124
+    },
+    {
+      "epoch": 3,
+      "train_bce": 0.5849490794555026,
+      "val_bce": 0.5849202871322632
+    },
+    {
+      "epoch": 4,
+      "train_bce": 0.579274179603443,
+      "val_bce": 0.5806479454040527
+    },
+    {
+      "epoch": 5,
+      "train_bce": 0.5727156302835844,
+      "val_bce": 0.5776724219322205
+    },
+    {
+      "epoch": 6,
+      "train_bce": 0.5678308664598063,
+      "val_bce": 0.5785266160964966
+    },
+    {
+      "epoch": 7,
+      "train_bce": 0.5642369783661236,
+      "val_bce": 0.5775342583656311
+    },
+    {
+      "epoch": 8,
+      "train_bce": 0.5637728134766625,
+      "val_bce": 0.5779923796653748
+    },
+    {
+      "epoch": 9,
+      "train_bce": 0.5607279478398145,
+      "val_bce": 0.5752243399620056
+    },
+    {
+      "epoch": 10,
+      "train_bce": 0.5561718069538375,
+      "val_bce": 0.5728144645690918
+    },
+    {
+      "epoch": 11,
+      "train_bce": 0.5546445208429398,
+      "val_bce": 0.576453685760498
+    },
+    {
+      "epoch": 12,
+      "train_bce": 0.5508795666980479,
+      "val_bce": 0.5709264278411865
+    },
+    {
+      "epoch": 13,
+      "train_bce": 0.5481455619492264,
+      "val_bce": 0.5711539387702942
+    },
+    {
+      "epoch": 14,
+      "train_bce": 0.5474569948252894,
+      "val_bce": 0.5687426328659058
+    },
+    {
+      "epoch": 15,
+      "train_bce": 0.5428807903281586,
+      "val_bce": 0.56895911693573
+    },
+    {
+      "epoch": 16,
+      "train_bce": 0.5413651120920432,
+      "val_bce": 0.5695361495018005
+    }
+  ],
+  "threshold": "0.05",
+  "val_successes_by_threshold": [
+    1151,
+    1178,
+    1216,
+    1234,
+    1225,
+    1220,
+    1224
+  ],
+  "trainable_parameters": 135828,
+  "seconds": 1.3789679129999968,
+  "checkpoint": {
+    "path": "artifacts/checkpoints/Ffull/arcc.pt",
+    "sha256": "f410995a784db956548f535c06b68f1d859cf279df0ac1dd435921865ff0a46c",
+    "bytes": 547333,
+    "format": "torch .pt, head state_dict fp32"
+  },
+  "outputs": {
+    "path": ".cache/runs/Ffull/arcc.npz",
+    "sha256": "a0d1a5c7231acebbe3cab23f9dce1a43e5bce03292cba8a2ed5b99adab7c0d45"
+  },
+  "finished_utc": "2026-11-20T04:38:06.552052+00:00"
+}

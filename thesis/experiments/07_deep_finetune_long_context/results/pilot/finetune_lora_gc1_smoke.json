@@ -1,0 +1,97 @@
+{
+  "args": {
+    "mode": "lora",
+    "gc": 1,
+    "lengths": "512",
+    "n": 64,
+    "logical": 16,
+    "maxb": 4,
+    "max_tokens": 65536,
+    "base_bf16": 0,
+    "tag": "smoke"
+  },
+  "memory": {
+    "free_at_start_gib": 6.90234375,
+    "total_gib": 7.99560546875,
+    "allocator_cap_gib": 6.755859375
+  },
+  "lora_modules": 112,
+  "trainable_encoder": 7196672,
+  "trainable_head": 135828,
+  "trainable_total": 7332500,
+  "realistic_sample_n": 65,
+  "realistic_sample_by_dataset": {
+    "aime": 1,
+    "bbh": 6,
+    "emorynlp": 4,
+    "finqa": 6,
+    "gpqa": 1,
+    "humaneval": 1,
+    "kandk": 4,
+    "korbench": 7,
+    "livecodebench": 6,
+    "math500": 3,
+    "mathbench": 1,
+    "mbpp": 5,
+    "medqa": 7,
+    "meld": 7,
+    "mmlupro": 6
+  },
+  "worst_case": [
+    {
+      "L": 512,
+      "B": 1,
+      "ok": true,
+      "peak_alloc_gib": 1.6798720359802246,
+      "peak_reserved_gib": 1.8203125,
+      "step_s": 0.16713680000975728,
+      "samples_per_s": 5.983122806836202,
+      "tokens_per_s": 3063.3588771001355,
+      "loss": 0.695482611656189
+    },
+    {
+      "L": 512,
+      "B": 2,
+      "ok": true,
+      "peak_alloc_gib": 1.7688937187194824,
+      "peak_reserved_gib": 1.91015625,
+      "step_s": 0.17608600005041808,
+      "samples_per_s": 11.358086386352959,
+      "tokens_per_s": 5815.340229812715,
+      "loss": 0.6319678425788879
+    },
+    {
+      "L": 512,
+      "B": 4,
+      "ok": true,
+      "peak_alloc_gib": 1.9499926567077637,
+      "peak_reserved_gib": 2.142578125,
+      "step_s": 0.3142486000433564,
+      "samples_per_s": 12.728775878231838,
+      "tokens_per_s": 6517.133249654701,
+      "loss": 0.6141960620880127
+    }
+  ],
+  "realistic": [
+    {
+      "L": 512,
+      "token_cap": 2048,
+      "logical": 16,
+      "n": 65,
+      "seconds": 3.698786500026472,
+      "samples_per_s": 17.573331145102536,
+      "micro_batches": 14,
+      "optimizer_steps": 5,
+      "mean_len": 318.4307692307692,
+      "padding_overhead": 0.06778432698811487,
+      "peak_alloc_gib": 1.9773430824279785,
+      "peak_reserved_gib": 2.1875,
+      "loss_first": 0.6786284953355789,
+      "loss_last": 0.6786284953355789,
+      "finite": true,
+      "est_epoch_6825_s": 388.37258250277955,
+      "eval_seconds": 1.1799873999552801,
+      "eval_samples_per_s": 55.08533396412827
+    }
+  ]
+}

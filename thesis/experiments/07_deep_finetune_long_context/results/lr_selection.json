@@ -1,0 +1,40 @@
+{
+  "rule": "lowest best-epoch validation BCE on the seed-42 inner validation partition; exact ties go to the smaller lr; test rows never loaded into the stage-0 code path",
+  "deep_variant": "full",
+  "amp": "bf16",
+  "gpu": "NVIDIA L40S",
+  "gc_tokens": 2048,
+  "grid": [
+    1e-05,
+    2e-05,
+    5e-05
+  ],
+  "chosen_lr": 5e-05,
+  "split_id": "42",
+  "max_epochs": 5,
+  "results": {
+    "1e-05": {
+      "min_val_bce": 0.5738355235985738,
+      "best_epoch": 2,
+      "epochs_run": 4,
+      "train_hash": "14c8f537f6abb0a86b6d199ee77509b30b5985347fa5a87da508e52b2f9188a3",
+      "record": "results/lr_selection/D423_42_lr1e-05.json"
+    },
+    "2e-05": {
+      "min_val_bce": 0.5675889201415599,
+      "best_epoch": 2,
+      "epochs_run": 4,
+      "train_hash": "e5e81b74d7e468c91d409b00dd3fee5d2b05643807fa8a07f41809797e7e1ef1",
+      "record": "results/lr_selection/D423_42_lr2e-05.json"
+    },
+    "5e-05": {
+      "min_val_bce": 0.5637985238913464,
+      "best_epoch": 3,
+      "epochs_run": 5,
+      "train_hash": "35c78e0e2e655ee2124d8e4a889a244821e2916cffa3409f3f63e32498b9520f",
+      "record": "results/lr_selection/D423_42_lr5e-05.json"
+    }
+  },
+  "chosen_train_hash": "35c78e0e2e655ee2124d8e4a889a244821e2916cffa3409f3f63e32498b9520f",
+  "written_utc": "2026-11-20T04:59:56.473569+00:00"
+}

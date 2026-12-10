@@ -1,0 +1,21 @@
+{
+  "memory": {
+    "free_at_start_gib": 6.90234375,
+    "total_gib": 7.99560546875,
+    "allocator_cap_gib": 6.755859375
+  },
+  "bf16_base_vs_fp32_base_cls": {
+    "n": 256,
+    "max_abs": 0.39750468730926514,
+    "mean_abs": 0.010160397738218307,
+    "min_cos": 0.9986826181411743,
+    "mean_cos": 0.9999130964279175,
+    "cls_norm_mean": 36.86019515991211
+  },
+  "nondeterministic_mode_grad_repeat_max_abs": 0.0,
+  "nondeterministic_mode_grad_norm": 0.5450044274330139,
+  "deterministic_mode": {
+    "ok": true,
+    "repeat_max_abs": 0.0
+  }
+}

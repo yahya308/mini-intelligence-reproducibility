@@ -1,0 +1,29 @@
+{
+  "arm": "Dfull",
+  "view": "full",
+  "splits": [
+    "42",
+    "999",
+    "2024",
+    "2025",
+    "3407",
+    "livecodebench",
+    "arcc"
+  ],
+  "run_hashes": {
+    "42": "392bb70a889f13df5b54e74c6e71e25a74190d40ee863e728ab91164ce06a4f4",
+    "999": "d514145513ef03c9fc9cc769be54bd899d1053c5c8beaec8b5985df95ff1433a",
+    "2024": "842d39b3670731b325b2218bd581db5ddc46746f65bdad2359847ca3c90ae286",
+    "2025": "41ff1bc25fec981f66e37368a6439d371011f410bf6307f7358d3754c85c61ce",
+    "3407": "b6bec8fff789bb1f63ae0e55f8bf030b6d36ac85ad2c4231a0f3055428603310",
+    "livecodebench": "0a6a142fbe2eee0bd04f66754d97c9fe90f66de366d4b4341b4300d8831368d3",
+    "arcc": "e3af3aca70229c4ac06e41c70b66ee29fd1d50bfce76c5218d63919b109b1892"
+  },
+  "sha256": "7e32697e97d1ed2f049594d8352a2e77d7dce6a3968162223460ebf727d73b8e",
+  "bytes": 1412239,
+  "deep_variant": "full",
+  "amp": "bf16",
+  "gpu": "NVIDIA L40S",
+  "gc_tokens": 2048,
+  "written_utc": "2026-11-20T07:07:36.968206+00:00"
+}

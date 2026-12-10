@@ -1,0 +1,4506 @@
+{
+  "output": {
+    "file": "e08_costs.npz",
+    "file_sha256": "ffe4882a8843a4133b6abee9d8b783e019ee37e6b1283b29986bcb0fad81720e",
+    "shape": [
+      12653,
+      20
+    ],
+    "cost_array_sha256": "b54a0263b80a96f2745d8147ef70a9de301f56200acd1409822b9a96bbd4cb12"
+  },
+  "files": [
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/aime/hybrid/DeepHermes-3-Llama-3-8B-Preview/aime-hybrid-DeepHermes-3-Llama-3-8B-Preview-20251005_080458.json",
+      "sha256": "32c100aa0a8c6c84dbf50f6dab986e0d4cd694ffc327acf2f32c0c49bf41181c",
+      "bytes": 1438566,
+      "candidates": [
+        "aime-hybrid-DeepHermes-3-Llama-3-8B-Preview-20251005_080458.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/aime/hybrid/DeepSeek-R1-0528-Qwen3-8B/aime-hybrid-DeepSeek-R1-0528-Qwen3-8B-20251004_144142.json",
+      "sha256": "4a417692986ff70c61cf93ba38b99762b35f659864ee1df69df548eebc18e588",
+      "bytes": 2676041,
+      "candidates": [
+        "aime-hybrid-DeepSeek-R1-0528-Qwen3-8B-20251004_144142.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/aime/hybrid/DeepSeek-R1-Distill-Qwen-7B/aime-hybrid-DeepSeek-R1-Distill-Qwen-7B-20250920_065352.json",
+      "sha256": "a402374808ced9f09344b7a630b42dc844edded070fc3065cbdb2e5bc0c408be",
+      "bytes": 1851687,
+      "candidates": [
+        "aime-hybrid-DeepSeek-R1-Distill-Qwen-7B-20250920_065352.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/aime/hybrid/Fin-R1/aime-hybrid-Fin-R1-20250915_151526.json",
+      "sha256": "fd25bd894fd74f40dbe3699127840db33acfd8053e792345ad88c2caf66eebbe",
+      "bytes": 501118,
+      "candidates": [
+        "aime-hybrid-Fin-R1-20250915_151526.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/aime/hybrid/GLM-Z1-9B-0414/aime-hybrid-GLM-Z1-9B-0414-20251006_160634.json",
+      "sha256": "b6355ad7a142663f7b926340bea037b21cf963765532fb69289cc17935961089",
+      "bytes": 1937946,
+      "candidates": [
+        "aime-hybrid-GLM-Z1-9B-0414-20251006_160634.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/aime/hybrid/Intern-S1-mini/aime-hybrid-Intern-S1-mini-20251011_062702.json",
+      "sha256": "112a6ad71d12707440a84ac45529711a1bcba0d2c8ad810e1f39bc58dcf209a2",
+      "bytes": 3241886,
+      "candidates": [
+        "aime-hybrid-Intern-S1-mini-20251011_062702.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/aime/hybrid/Llama-3.1-8B-Instruct/aime-hybrid-Llama-3.1-8B-Instruct-20250917_093956.json",
+      "sha256": "688b2ce55620aea19c39dc7b8b37cb578aa530cd93399bedda64d3c15a186a00",
+      "bytes": 786342,
+      "candidates": [
+        "aime-hybrid-Llama-3.1-8B-Instruct-20250917_093956.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/aime/hybrid/Llama-3.1-8B-UltraMedical/aime-hybrid-Llama-3.1-8B-UltraMedical-20250916_141252.json",
+      "sha256": "77695428d501795c36975b70bb6603efa60ec77bfd22e17b7ff5f87fd97c3e93",
+      "bytes": 338686,
+      "candidates": [
+        "aime-hybrid-Llama-3.1-8B-UltraMedical-20250916_141252.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/aime/hybrid/Llama-3.1-Nemotron-Nano-8B-v1/aime-hybrid-Llama-3.1-Nemotron-Nano-8B-v1-20250930_105924.json",
+      "sha256": "b82e0e5800c73952bc3f6b0602439350fd6a0fcad1e0c134cc2e5e20f0950b68",
+      "bytes": 1323240,
+      "candidates": [
+        "aime-hybrid-Llama-3.1-Nemotron-Nano-8B-v1-20250930_105924.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/aime/hybrid/MiMo-7B-RL-0530/aime-hybrid-MiMo-7B-RL-0530-20251008_150137.json",
+      "sha256": "146ab83147bc0e4fefa3fbf6a0446a2fc3fb522af8a49b065fd941c909186097",
+      "bytes": 470592,
+      "candidates": [
+        "aime-hybrid-MiMo-7B-RL-0530-20251008_150137.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/aime/hybrid/MiniCPM4.1-8B/aime-hybrid-MiniCPM4.1-8B-20251007_034321.json",
+      "sha256": "5c2d1399b1055f26a4f249f2fa30a426fbb863733d39d4830bd6f80891bc69e0",
+      "bytes": 2929604,
+      "candidates": [
+        "aime-hybrid-MiniCPM4.1-8B-20251007_034321.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/aime/hybrid/NVIDIA-Nemotron-Nano-9B-v2/aime-hybrid-NVIDIA-Nemotron-Nano-9B-v2-20251005_133053.json",
+      "sha256": "4ca83ee2fabded5975c0ed653535327f26d70803adfd1f4303842ac74b620e58",
+      "bytes": 2829116,
+      "candidates": [
+        "aime-hybrid-NVIDIA-Nemotron-Nano-9B-v2-20251005_133053.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/aime/hybrid/OpenThinker3-7B/aime-hybrid-OpenThinker3-7B-20251008_234702.json",
+      "sha256": "b91e15ffb1fb80b259af044286d07db81baecdbbfd63555c888685247cda5b65",
+      "bytes": 3760346,
+      "candidates": [
+        "aime-hybrid-OpenThinker3-7B-20251008_234702.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/aime/hybrid/Qwen2.5-Coder-7B-Instruct/aime-hybrid-Qwen2.5-Coder-7B-Instruct-20251012_032806.json",
+      "sha256": "5d60f1235c94d298c97e7b236ab51d72b3a01a1e9706ae375fcbd94a8cd22b11",
+      "bytes": 354425,
+      "candidates": [
+        "aime-hybrid-Qwen2.5-Coder-7B-Instruct-20251012_032806.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/aime/hybrid/Qwen3-8B/aime-hybrid-Qwen3-8B-20251004_134240.json",
+      "sha256": "a2280ed2d23e7d136cb3f8fda388f93569cbea310dd86278347f166d4e70f799",
+      "bytes": 2705314,
+      "candidates": [
+        "aime-hybrid-Qwen3-8B-20251004_134240.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/aime/hybrid/cogito-v1-preview-llama-8B/aime-hybrid-cogito-v1-preview-llama-8B-20251004_050149.json",
+      "sha256": "20f3674c3881061c37beb1dc3defbabced23a2eefeeff7a95cbaaf5c70ca1d03",
+      "bytes": 504303,
+      "candidates": [
+        "aime-hybrid-cogito-v1-preview-llama-8B-20251004_050149.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/aime/hybrid/gemma-2-9b-it/aime-hybrid-gemma-2-9b-it-20250916_123055.json",
+      "sha256": "f160699689def6e9f04cca6ec4413b3db6c78d13d9e1f28bc1e4baa4946d3e47",
+      "bytes": 166573,
+      "candidates": [
+        "aime-hybrid-gemma-2-9b-it-20250916_123055.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/aime/hybrid/glm-4-9b-chat/aime-hybrid-glm-4-9b-chat-20251003_150835.json",
+      "sha256": "70975b88ce86ba04a64463cbf62c25981a3576409a554b0485f76cacefd06340",
+      "bytes": 968987,
+      "candidates": [
+        "aime-hybrid-glm-4-9b-chat-20251003_150835.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/aime/hybrid/granite-3.3-8b-instruct/aime-hybrid-granite-3.3-8b-instruct-20251004_095625.json",
+      "sha256": "4ac2a943822fbb209407ba2b6b21d0d1b713c3643b5e69e244d814fa72929da3",
+      "bytes": 673204,
+      "candidates": [
+        "aime-hybrid-granite-3.3-8b-instruct-20251004_095625.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "aime",
+      "split": "hybrid",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/aime/hybrid/internlm3-8b-instruct/aime-hybrid-internlm3-8b-instruct-20251006_120557.json",
+      "sha256": "ef55c760c852c5ea97fdbda0cc7d1a91b5aa6c53ad8fe3fc8cbc6d412bc291a1",
+      "bytes": 695155,
+      "candidates": [
+        "aime-hybrid-internlm3-8b-instruct-20251006_120557.json"
+      ],
+      "ascending_index": true,
+      "matched": 60,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/arcc/test/DeepHermes-3-Llama-3-8B-Preview/arcc-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064036.json",
+      "sha256": "cf9034603469d5fe3744a565558b6200d74963595705c11461677008d56c256c",
+      "bytes": 2018309,
+      "candidates": [
+        "arcc-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064036.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/arcc/test/DeepSeek-R1-0528-Qwen3-8B/arcc-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064035.json",
+      "sha256": "923adb6fe5df42ef9da272795a8b098cc7361d26b21a6495205744fbd89faf6f",
+      "bytes": 7536016,
+      "candidates": [
+        "arcc-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064035.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/arcc/test/DeepSeek-R1-Distill-Qwen-7B/arcc-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064029.json",
+      "sha256": "c51ebe4e10893f8f4809ca5e39d0e8a1fbce55510ccb5d9a4ee1a9c2962a5f19",
+      "bytes": 11384611,
+      "candidates": [
+        "arcc-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064029.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/arcc/test/Fin-R1/arcc-test-Fin-R1-20251019_064009.json",
+      "sha256": "0de8d3ed6e4e33b0ca5469e6c7e1a0e85558fc6f24a6e156378f5874b30f9acb",
+      "bytes": 4920821,
+      "candidates": [
+        "arcc-test-Fin-R1-20251019_064009.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/arcc/test/GLM-Z1-9B-0414/arcc-test-GLM-Z1-9B-0414-20251019_064041.json",
+      "sha256": "e1e51eca0d1612cf08f83c6cf630c6f1f9fb2d4198ade459ee45c7b4ff68c7df",
+      "bytes": 5649954,
+      "candidates": [
+        "arcc-test-GLM-Z1-9B-0414-20251019_064041.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/arcc/test/Intern-S1-mini/arcc-test-Intern-S1-mini-20251019_064027.json",
+      "sha256": "93adec3e87f6c9cd2956f2feaa15e9fb583a0df3b35e72e0b98fc7415b2191a9",
+      "bytes": 13965102,
+      "candidates": [
+        "arcc-test-Intern-S1-mini-20251019_064027.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/arcc/test/Llama-3.1-8B-Instruct/arcc-test-Llama-3.1-8B-Instruct-20251019_064020.json",
+      "sha256": "8454416ce8373baf8e8f197c8f436eb5c3cda03e3bd09af6ba4feefc949ccdda",
+      "bytes": 2539542,
+      "candidates": [
+        "arcc-test-Llama-3.1-8B-Instruct-20251019_064020.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/arcc/test/Llama-3.1-8B-UltraMedical/arcc-test-Llama-3.1-8B-UltraMedical-20251019_064016.json",
+      "sha256": "93befb5b71b5163238787dcdcdd4c25f2c6cabe42e5952b83ac55bd4ac7415e6",
+      "bytes": 2892743,
+      "candidates": [
+        "arcc-test-Llama-3.1-8B-UltraMedical-20251019_064016.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/arcc/test/Llama-3.1-Nemotron-Nano-8B-v1/arcc-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064030.json",
+      "sha256": "310f5ba9f6eeab7b7328ddad916353bb98bfc84958176a6d746b1d99c89cacaf",
+      "bytes": 3688534,
+      "candidates": [
+        "arcc-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064030.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/arcc/test/MiMo-7B-RL-0530/arcc-test-MiMo-7B-RL-0530-20251019_064043.json",
+      "sha256": "ad9ced2c825de0ac0972c270bfa04c4763f1704c616c8b71409940d006394cb9",
+      "bytes": 8295932,
+      "candidates": [
+        "arcc-test-MiMo-7B-RL-0530-20251019_064043.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/arcc/test/MiniCPM4.1-8B/arcc-test-MiniCPM4.1-8B-20251019_064042.json",
+      "sha256": "4051e5ec419d27fecb5eb764b4fb031533446b9553df06f591ccc41bdbd661d1",
+      "bytes": 7246007,
+      "candidates": [
+        "arcc-test-MiniCPM4.1-8B-20251019_064042.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/arcc/test/NVIDIA-Nemotron-Nano-9B-v2/arcc-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064038.json",
+      "sha256": "dd2170aa7c79e8960bb421c0faa597419570d23a668f8c2e8589ab7fe0e148d6",
+      "bytes": 3829860,
+      "candidates": [
+        "arcc-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064038.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/arcc/test/OpenThinker3-7B/arcc-test-OpenThinker3-7B-20251019_064044.json",
+      "sha256": "7e849c920e700ae5f8e17e0870b99236c87c36dafcfa58ab78fa7f363b009a8b",
+      "bytes": 17557080,
+      "candidates": [
+        "arcc-test-OpenThinker3-7B-20251019_064044.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/arcc/test/Qwen2.5-Coder-7B-Instruct/arcc-test-Qwen2.5-Coder-7B-Instruct-20251019_064046.json",
+      "sha256": "3da94fafa62ef2687c27d61ae43ecc76a9b66993ac9e0fc34d9f72500bcc6da3",
+      "bytes": 2295640,
+      "candidates": [
+        "arcc-test-Qwen2.5-Coder-7B-Instruct-20251019_064046.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/arcc/test/Qwen3-8B/arcc-test-Qwen3-8B-20251019_064026.json",
+      "sha256": "cae6fc87a5ac6d58a9c27ef155b89be5dc154540066dd7438d69544b9365b9d1",
+      "bytes": 4749063,
+      "candidates": [
+        "arcc-test-Qwen3-8B-20251019_064026.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/arcc/test/cogito-v1-preview-llama-8B/arcc-test-cogito-v1-preview-llama-8B-20251019_064033.json",
+      "sha256": "f7b16914aef5af734d5138025fd2ee2e47fd764a478ae3132eb0ed53529bbd52",
+      "bytes": 1905129,
+      "candidates": [
+        "arcc-test-cogito-v1-preview-llama-8B-20251019_064033.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/arcc/test/gemma-2-9b-it/arcc-test-gemma-2-9b-it-20251019_064013.json",
+      "sha256": "8b13c9a86d4df3c8d362714310bccf715e0bffbb914b473b1b72b73941bd0604",
+      "bytes": 1598889,
+      "candidates": [
+        "arcc-test-gemma-2-9b-it-20251019_064013.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/arcc/test/glm-4-9b-chat/arcc-test-glm-4-9b-chat-20251019_064031.json",
+      "sha256": "dfe67854e84e014a499af9bb1acca02933990cbc98c52372f11e87386488eaf0",
+      "bytes": 2276453,
+      "candidates": [
+        "arcc-test-glm-4-9b-chat-20251019_064031.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/arcc/test/granite-3.3-8b-instruct/arcc-test-granite-3.3-8b-instruct-20251019_064034.json",
+      "sha256": "cfa2629f92216326023d91507096fd6a422ac17d8c910a8b6b05f71b233d3fba",
+      "bytes": 2106642,
+      "candidates": [
+        "arcc-test-granite-3.3-8b-instruct-20251019_064034.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "arcc",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/arcc/test/internlm3-8b-instruct/arcc-test-internlm3-8b-instruct-20251019_064039.json",
+      "sha256": "8cfaccaa0a6ee4117a6e32c2e167b859b58fd0afb441f80741c4c8df6281d84b",
+      "bytes": 2937948,
+      "candidates": [
+        "arcc-test-internlm3-8b-instruct-20251019_064039.json"
+      ],
+      "ascending_index": true,
+      "matched": 1172,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/bbh/test/DeepHermes-3-Llama-3-8B-Preview/bbh-test-DeepHermes-3-Llama-3-8B-Preview-20251005_081436.json",
+      "sha256": "b3b05bc001da6c8969845662bb76b31943bb7d8d58bc7e66262b3f34835b22ed",
+      "bytes": 3034057,
+      "candidates": [
+        "bbh-test-DeepHermes-3-Llama-3-8B-Preview-20251005_081436.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/bbh/test/DeepSeek-R1-0528-Qwen3-8B/bbh-test-DeepSeek-R1-0528-Qwen3-8B-20251004_152248.json",
+      "sha256": "172f15a978fffd7dad7a49957688adac2f5111ab93196158b03ed403c861d3f6",
+      "bytes": 12650243,
+      "candidates": [
+        "bbh-test-DeepSeek-R1-0528-Qwen3-8B-20251004_152248.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/bbh/test/DeepSeek-R1-Distill-Qwen-7B/bbh-test-DeepSeek-R1-Distill-Qwen-7B-20250920_073544.json",
+      "sha256": "e906bff05a8ef73e133d7fad073dffe455b41a7b15e11d5fdbfaa08e90248d70",
+      "bytes": 14260961,
+      "candidates": [
+        "bbh-test-DeepSeek-R1-Distill-Qwen-7B-20250920_073544.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/bbh/test/Fin-R1/bbh-test-Fin-R1-20250915_152243.json",
+      "sha256": "214140673aeba8fe03ea159d1f3ce2450b9cdc5e847853fee6ec93e1b52cd585",
+      "bytes": 8571884,
+      "candidates": [
+        "bbh-test-Fin-R1-20250915_152243.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/bbh/test/GLM-Z1-9B-0414/bbh-test-GLM-Z1-9B-0414-20251006_165126.json",
+      "sha256": "4c102be2bf46692c7184ea895222687f0eb6a6c31fb318fd0dd56a263df5fb5c",
+      "bytes": 9673266,
+      "candidates": [
+        "bbh-test-GLM-Z1-9B-0414-20251006_165126.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/bbh/test/Intern-S1-mini/bbh-test-Intern-S1-mini-20250922_083416.json",
+      "sha256": "ecf995e0b9c0c44edfc6cdda05584f4593a62aa623a9b43c78096ae3eda2b0ed",
+      "bytes": 9651871,
+      "candidates": [
+        "bbh-test-Intern-S1-mini-20250922_083416.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/bbh/test/Llama-3.1-8B-Instruct/bbh-test-Llama-3.1-8B-Instruct-20250917_094924.json",
+      "sha256": "bf0720950208449249c05ee6189f5011c70b3f0f6097c2143517880d444419f1",
+      "bytes": 5287359,
+      "candidates": [
+        "bbh-test-Llama-3.1-8B-Instruct-20250917_094924.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/bbh/test/Llama-3.1-8B-UltraMedical/bbh-test-Llama-3.1-8B-UltraMedical-20250916_142222.json",
+      "sha256": "d4ac9e8b85bd55b00e1e930f8a327b7077f4f4738352a911249d9966c0cf35ae",
+      "bytes": 4376526,
+      "candidates": [
+        "bbh-test-Llama-3.1-8B-UltraMedical-20250916_142222.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/bbh/test/Llama-3.1-Nemotron-Nano-8B-v1/bbh-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_111625.json",
+      "sha256": "2d1828c59319f2e60ebd9044b4f98fa593909ae624226b6c5e50e25403d6c77f",
+      "bytes": 8021341,
+      "candidates": [
+        "bbh-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_111625.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/bbh/test/MiMo-7B-RL-0530/bbh-test-MiMo-7B-RL-0530-20251008_153147.json",
+      "sha256": "cf7a1ebbf9cf6e003f6d594fbca789d0e36a714ecd485bf83e745ff086202edf",
+      "bytes": 9768708,
+      "candidates": [
+        "bbh-test-MiMo-7B-RL-0530-20251008_153147.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/bbh/test/MiniCPM4.1-8B/bbh-test-MiniCPM4.1-8B-20251007_044133.json",
+      "sha256": "6a0ea0b7709d69749b31489aa8c49f0bd68f6b79e11f0730373c97a100076132",
+      "bytes": 10623071,
+      "candidates": [
+        "bbh-test-MiniCPM4.1-8B-20251007_044133.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/bbh/test/NVIDIA-Nemotron-Nano-9B-v2/bbh-test-NVIDIA-Nemotron-Nano-9B-v2-20251005_141555.json",
+      "sha256": "192a8c78a2b48e2223c4be06e052b22c451246dca4144522c75b254cdbd6be8a",
+      "bytes": 6008916,
+      "candidates": [
+        "bbh-test-NVIDIA-Nemotron-Nano-9B-v2-20251005_141555.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/bbh/test/OpenThinker3-7B/bbh-test-OpenThinker3-7B-20251009_012507.json",
+      "sha256": "4aa76103f069836cd32d445246ef34ef5331a36867032bc83e7248f4ebbb88f9",
+      "bytes": 39179893,
+      "candidates": [
+        "bbh-test-OpenThinker3-7B-20251009_012507.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/bbh/test/Qwen2.5-Coder-7B-Instruct/bbh-test-Qwen2.5-Coder-7B-Instruct-20251012_034025.json",
+      "sha256": "88c7b65bb252ebe6ef49dfaaca094f4595b2dc80bc626cd70a02257dbbdbaa15",
+      "bytes": 6146140,
+      "candidates": [
+        "bbh-test-Qwen2.5-Coder-7B-Instruct-20251012_034025.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/bbh/test/Qwen3-8B/bbh-test-Qwen3-8B-20250919_071923.json",
+      "sha256": "7c798b1c2e8e87126c5583fb6a995c93bb687bf471dd3c50df01bc76d4f759ed",
+      "bytes": 8002640,
+      "candidates": [
+        "bbh-test-Qwen3-8B-20250919_071923.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/bbh/test/cogito-v1-preview-llama-8B/bbh-test-cogito-v1-preview-llama-8B-20251004_050508.json",
+      "sha256": "9fd442e4c9fd8f0fde8eb7e344c0f011fa20373543d341b10e28985d0d376e8b",
+      "bytes": 3371626,
+      "candidates": [
+        "bbh-test-cogito-v1-preview-llama-8B-20251004_050508.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/bbh/test/gemma-2-9b-it/bbh-test-gemma-2-9b-it-20250916_123538.json",
+      "sha256": "d2093758d8be5cee554da79fb7fda5cb7b9428f7ee3783b25efd5c4387db0044",
+      "bytes": 3055754,
+      "candidates": [
+        "bbh-test-gemma-2-9b-it-20250916_123538.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/bbh/test/glm-4-9b-chat/bbh-test-glm-4-9b-chat-20251003_152155.json",
+      "sha256": "fa54e181e44b52b124f1bc523e6c570f7554ade060bf048ef41482f5f0c50755",
+      "bytes": 3194739,
+      "candidates": [
+        "bbh-test-glm-4-9b-chat-20251003_152155.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/bbh/test/granite-3.3-8b-instruct/bbh-test-granite-3.3-8b-instruct-20251004_111151.json",
+      "sha256": "08868a61b087b5aca21a119de416eb6b083ae271baa16e0c759543ca936febb6",
+      "bytes": 4069371,
+      "candidates": [
+        "bbh-test-granite-3.3-8b-instruct-20251004_111151.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "bbh",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/bbh/test/internlm3-8b-instruct/bbh-test-internlm3-8b-instruct-20251006_122757.json",
+      "sha256": "9d5ea9edb7e069521c5aac00e4e932f607abbdb153e02559d5e2f66b424a6479",
+      "bytes": 5459547,
+      "candidates": [
+        "bbh-test-internlm3-8b-instruct-20251006_122757.json"
+      ],
+      "ascending_index": true,
+      "matched": 1080,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/emorynlp/test/DeepHermes-3-Llama-3-8B-Preview/emorynlp-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064057.json",
+      "sha256": "a48c679a5ceda96e579fd351f1056a559d951b8dc9c5a416c6c44c0af1d32832",
+      "bytes": 2567802,
+      "candidates": [
+        "emorynlp-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064057.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/emorynlp/test/DeepSeek-R1-0528-Qwen3-8B/emorynlp-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064056.json",
+      "sha256": "1601d7112ab8af58bd0c6bb2a9bd0f9f074b68b868407b6fd138359380744f74",
+      "bytes": 8165542,
+      "candidates": [
+        "emorynlp-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064056.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/emorynlp/test/DeepSeek-R1-Distill-Qwen-7B/emorynlp-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064052.json",
+      "sha256": "fb0c2dbc7afbda6e16edaf4cf087a5f83096bcb83cae07a7659c90349f53eefe",
+      "bytes": 6839580,
+      "candidates": [
+        "emorynlp-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064052.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/emorynlp/test/Fin-R1/emorynlp-test-Fin-R1-20251019_064047.json",
+      "sha256": "eb75cb7ccb2d8650cdee2eecf7ff98e81b308b9c4b627907bc513e181faea4b7",
+      "bytes": 4199666,
+      "candidates": [
+        "emorynlp-test-Fin-R1-20251019_064047.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/emorynlp/test/GLM-Z1-9B-0414/emorynlp-test-GLM-Z1-9B-0414-20251019_064100.json",
+      "sha256": "809b53a8d145c9d89239cf47cceb643f949b8f1f38cbb289e1e6a4dc6098e9cc",
+      "bytes": 4633848,
+      "candidates": [
+        "emorynlp-test-GLM-Z1-9B-0414-20251019_064100.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/emorynlp/test/Intern-S1-mini/emorynlp-test-Intern-S1-mini-20251019_064051.json",
+      "sha256": "f856ab439066e4b9b5459a61537c8a626d50e90b8f19c3191de9744e2efabeca",
+      "bytes": 5136925,
+      "candidates": [
+        "emorynlp-test-Intern-S1-mini-20251019_064051.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/emorynlp/test/Llama-3.1-8B-Instruct/emorynlp-test-Llama-3.1-8B-Instruct-20251019_064049.json",
+      "sha256": "e5974008d61ae07f9372069499edc84ee2cf24b77799ade4676af74df580eb3c",
+      "bytes": 3047542,
+      "candidates": [
+        "emorynlp-test-Llama-3.1-8B-Instruct-20251019_064049.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/emorynlp/test/Llama-3.1-8B-UltraMedical/emorynlp-test-Llama-3.1-8B-UltraMedical-20251019_064048.json",
+      "sha256": "79ee0550307311897cfd4ed94a372232b1610779e016bbc1eaa28b7ef6be1bea",
+      "bytes": 3654849,
+      "candidates": [
+        "emorynlp-test-Llama-3.1-8B-UltraMedical-20251019_064048.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/emorynlp/test/Llama-3.1-Nemotron-Nano-8B-v1/emorynlp-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064053.json",
+      "sha256": "f19f3d66a5de210186f1b55e60a7065aee73dd9c5dff115c27dfa6a68215f67d",
+      "bytes": 3697706,
+      "candidates": [
+        "emorynlp-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064053.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/emorynlp/test/MiMo-7B-RL-0530/emorynlp-test-MiMo-7B-RL-0530-20251019_064102.json",
+      "sha256": "dc59a8268ab4637a9507d20379383a1b0884f12cedd2168cbc35547ca5cd4c5a",
+      "bytes": 5982925,
+      "candidates": [
+        "emorynlp-test-MiMo-7B-RL-0530-20251019_064102.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/emorynlp/test/MiniCPM4.1-8B/emorynlp-test-MiniCPM4.1-8B-20251019_064101.json",
+      "sha256": "9ba1e6ba68fc29d8d8430cb752a537be641245216b56be7f41aad919728a3b26",
+      "bytes": 8972882,
+      "candidates": [
+        "emorynlp-test-MiniCPM4.1-8B-20251019_064101.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/emorynlp/test/NVIDIA-Nemotron-Nano-9B-v2/emorynlp-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064058.json",
+      "sha256": "a8bfefd877c3affe46764d32903d31373d715d13f707265270b740abc4b7389a",
+      "bytes": 4018279,
+      "candidates": [
+        "emorynlp-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064058.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/emorynlp/test/OpenThinker3-7B/emorynlp-test-OpenThinker3-7B-20251019_064103.json",
+      "sha256": "bdf3c904f6d425e1c996adf6d3675a6bed3e3b0579a5bc13c9afc990f03b926e",
+      "bytes": 18256647,
+      "candidates": [
+        "emorynlp-test-OpenThinker3-7B-20251019_064103.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/emorynlp/test/Qwen2.5-Coder-7B-Instruct/emorynlp-test-Qwen2.5-Coder-7B-Instruct-20251019_064104.json",
+      "sha256": "2d19cb9dc02cf767993d9898ae5fe3757192a3937c3ee0707d17d6f18e3cb8d2",
+      "bytes": 2901366,
+      "candidates": [
+        "emorynlp-test-Qwen2.5-Coder-7B-Instruct-20251019_064104.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/emorynlp/test/Qwen3-8B/emorynlp-test-Qwen3-8B-20251019_064050.json",
+      "sha256": "3aad8362b185e860930f7e3622dd226bfbc59b631b83962f6ed0539281c9e8c1",
+      "bytes": 5253692,
+      "candidates": [
+        "emorynlp-test-Qwen3-8B-20251019_064050.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/emorynlp/test/cogito-v1-preview-llama-8B/emorynlp-test-cogito-v1-preview-llama-8B-20251019_064055.json",
+      "sha256": "2012ea57aa984b680ae86815aa466c68006df6d36ca0e5ced0951ca323b0cde1",
+      "bytes": 2635272,
+      "candidates": [
+        "emorynlp-test-cogito-v1-preview-llama-8B-20251019_064055.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/emorynlp/test/gemma-2-9b-it/emorynlp-test-gemma-2-9b-it-20251019_064048.json",
+      "sha256": "4f4a27551f6f8497df881c9ef6fecd88b8b7e00703320b03a94b9b91482dc61f",
+      "bytes": 2388119,
+      "candidates": [
+        "emorynlp-test-gemma-2-9b-it-20251019_064048.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/emorynlp/test/glm-4-9b-chat/emorynlp-test-glm-4-9b-chat-20251019_064054.json",
+      "sha256": "00a7af4d4e79abe3e6f8f6daaf5787a9ebb97a408cc79cdc5f573afae1b6fd14",
+      "bytes": 2514042,
+      "candidates": [
+        "emorynlp-test-glm-4-9b-chat-20251019_064054.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/emorynlp/test/granite-3.3-8b-instruct/emorynlp-test-granite-3.3-8b-instruct-20251019_064055.json",
+      "sha256": "14b66bb7306da77f49bdca75deed30fcf3c681f08f6758b3796b99f13d0c02e0",
+      "bytes": 2315730,
+      "candidates": [
+        "emorynlp-test-granite-3.3-8b-instruct-20251019_064055.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "emorynlp",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/emorynlp/test/internlm3-8b-instruct/emorynlp-test-internlm3-8b-instruct-20251019_064059.json",
+      "sha256": "4c3a9929a09c0dda2817ebd0c72690f0a51d5ac04f3b77b1c457ef92846e1ab3",
+      "bytes": 3431733,
+      "candidates": [
+        "emorynlp-test-internlm3-8b-instruct-20251019_064059.json"
+      ],
+      "ascending_index": true,
+      "matched": 697,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/finqa/test/DeepHermes-3-Llama-3-8B-Preview/finqa-test-DeepHermes-3-Llama-3-8B-Preview-20251005_082436.json",
+      "sha256": "07e18c2b9aa89f91ed889080e6c15f9bf831084d09ef8d560c75e273c364b18c",
+      "bytes": 6615079,
+      "candidates": [
+        "finqa-test-DeepHermes-3-Llama-3-8B-Preview-20251005_082436.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/finqa/test/DeepSeek-R1-0528-Qwen3-8B/finqa-test-DeepSeek-R1-0528-Qwen3-8B-20251004_163738.json",
+      "sha256": "6d36cfe4c7793b788896e1c0b28ddb65dfdfbbaf2f8697ffd69e4c1887444199",
+      "bytes": 22891507,
+      "candidates": [
+        "finqa-test-DeepSeek-R1-0528-Qwen3-8B-20251004_163738.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/finqa/test/DeepSeek-R1-Distill-Qwen-7B/finqa-test-DeepSeek-R1-Distill-Qwen-7B-20250920_080354.json",
+      "sha256": "b28df67eb5c035927d80f23940de22c3a83c48ec3147f2ce71abab025b36ad98",
+      "bytes": 12446804,
+      "candidates": [
+        "finqa-test-DeepSeek-R1-Distill-Qwen-7B-20250920_080354.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/finqa/test/Fin-R1/finqa-test-Fin-R1-20251002_082756.json",
+      "sha256": "16b6046416264ab64aaaa6e890c53c852cd133bad9abd0d6c607ae2d69f938a9",
+      "bytes": 8636262,
+      "candidates": [
+        "finqa-test-Fin-R1-20251002_082756.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/finqa/test/GLM-Z1-9B-0414/finqa-test-GLM-Z1-9B-0414-20251006_173123.json",
+      "sha256": "2a5f40439e4fdfef226b5bcacbf30a55d5f2e4b4fa8f6efada4146043e90dcba",
+      "bytes": 12825967,
+      "candidates": [
+        "finqa-test-GLM-Z1-9B-0414-20251006_173123.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/finqa/test/Intern-S1-mini/finqa-test-Intern-S1-mini-20250922_095929.json",
+      "sha256": "7dd83546e6f0162c32c4e602cae0ad7d6fd1b635791b5fb8ca2472b8af2f47b7",
+      "bytes": 23043176,
+      "candidates": [
+        "finqa-test-Intern-S1-mini-20250922_095929.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/finqa/test/Llama-3.1-8B-Instruct/finqa-test-Llama-3.1-8B-Instruct-20250917_100146.json",
+      "sha256": "1b6f2e53ff64997ad9e4a67d95cd880288a6e2e926483955df298d49fcca0a5d",
+      "bytes": 9633118,
+      "candidates": [
+        "finqa-test-Llama-3.1-8B-Instruct-20250917_100146.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/finqa/test/Llama-3.1-8B-UltraMedical/finqa-test-Llama-3.1-8B-UltraMedical-20251011_050157.json",
+      "sha256": "4706a766f4b9312058e6b2b0290ff7747fa2a3384c179861d350ebc13d0459eb",
+      "bytes": 7535797,
+      "candidates": [
+        "finqa-test-Llama-3.1-8B-UltraMedical-20251011_050157.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/finqa/test/Llama-3.1-Nemotron-Nano-8B-v1/finqa-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_113326.json",
+      "sha256": "a99302281fd71377965db3b2893d77d59f28fad51487e0dfabc7d077e2068a40",
+      "bytes": 11721208,
+      "candidates": [
+        "finqa-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_113326.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/finqa/test/MiMo-7B-RL-0530/finqa-test-MiMo-7B-RL-0530-20251008_155809.json",
+      "sha256": "7579d8373caff256a156c450084e3e9f31a7838a084e04d0bd5d616c8f52de9c",
+      "bytes": 12262420,
+      "candidates": [
+        "finqa-test-MiMo-7B-RL-0530-20251008_155809.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/finqa/test/MiniCPM4.1-8B/finqa-test-MiniCPM4.1-8B-20251007_062914.json",
+      "sha256": "e4ef1a7661655f425491df1efc4537ef36d4db5169173aa7fe5fcda78d67e2c9",
+      "bytes": 19551612,
+      "candidates": [
+        "finqa-test-MiniCPM4.1-8B-20251007_062914.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/finqa/test/NVIDIA-Nemotron-Nano-9B-v2/finqa-test-NVIDIA-Nemotron-Nano-9B-v2-20251005_150038.json",
+      "sha256": "8f223d927b80e38293b6c94fc19deac7b283cd3dca13d53b386a7da720bbd9e5",
+      "bytes": 9168287,
+      "candidates": [
+        "finqa-test-NVIDIA-Nemotron-Nano-9B-v2-20251005_150038.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/finqa/test/OpenThinker3-7B/finqa-test-OpenThinker3-7B-20251009_031159.json",
+      "sha256": "2319b6d6804d816800653cd72cb225f78910f0beef7871f7925ea2ba9ded0226",
+      "bytes": 41002214,
+      "candidates": [
+        "finqa-test-OpenThinker3-7B-20251009_031159.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/finqa/test/Qwen2.5-Coder-7B-Instruct/finqa-test-Qwen2.5-Coder-7B-Instruct-20251012_034401.json",
+      "sha256": "848670e20f425acc815499b7b45cedd514b3a56e9e782f9000b62eb629e37157",
+      "bytes": 6413425,
+      "candidates": [
+        "finqa-test-Qwen2.5-Coder-7B-Instruct-20251012_034401.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/finqa/test/Qwen3-8B/finqa-test-Qwen3-8B-20250919_081013.json",
+      "sha256": "789fff081c04ca247c4e29988f27557a86f42af17573d69acb9203cb819e8e99",
+      "bytes": 18714283,
+      "candidates": [
+        "finqa-test-Qwen3-8B-20250919_081013.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/finqa/test/cogito-v1-preview-llama-8B/finqa-test-cogito-v1-preview-llama-8B-20251004_051414.json",
+      "sha256": "555c5bd55f0d8e8950c3f0fd8fde598e5c1c8f190700f19d6b95f0f5cf486d50",
+      "bytes": 6189375,
+      "candidates": [
+        "finqa-test-cogito-v1-preview-llama-8B-20251004_051414.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/finqa/test/gemma-2-9b-it/finqa-test-gemma-2-9b-it-20250916_124106.json",
+      "sha256": "e0f209f01409dfb29e6dce58bed16eb90fd03657a812af5ad18585d4c3b2ca34",
+      "bytes": 5987652,
+      "candidates": [
+        "finqa-test-gemma-2-9b-it-20250916_124106.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/finqa/test/glm-4-9b-chat/finqa-test-glm-4-9b-chat-20251003_153540.json",
+      "sha256": "a52c5712217b975ee07c84f7c0c348a0b6675ff72378e1197130d479b529f58b",
+      "bytes": 6571545,
+      "candidates": [
+        "finqa-test-glm-4-9b-chat-20251003_153540.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/finqa/test/granite-3.3-8b-instruct/finqa-test-granite-3.3-8b-instruct-20251004_111806.json",
+      "sha256": "7c3f3a9a81420a3ea0f166fb194537c54698e35de51e6835ffcf330b454fbe2f",
+      "bytes": 6533628,
+      "candidates": [
+        "finqa-test-granite-3.3-8b-instruct-20251004_111806.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "finqa",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/finqa/test/internlm3-8b-instruct/finqa-test-internlm3-8b-instruct-20251006_124423.json",
+      "sha256": "8f5bd1134abc6dd40a76a44e63e2fa3be6581811217313c4d23fabed769cbc52",
+      "bytes": 7170840,
+      "candidates": [
+        "finqa-test-internlm3-8b-instruct-20251006_124423.json"
+      ],
+      "ascending_index": true,
+      "matched": 1147,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/gpqa/test/DeepHermes-3-Llama-3-8B-Preview/gpqa-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064112.json",
+      "sha256": "5868a21a1c3ff5861bf48e11d6c2f5f7b87950520c8004e2951a109ef1d45380",
+      "bytes": 590407,
+      "candidates": [
+        "gpqa-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064112.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/gpqa/test/DeepSeek-R1-0528-Qwen3-8B/gpqa-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064111.json",
+      "sha256": "423627a756ca207c46b15c550b51d87006c77ebfc48cd9f6b298771ab654df7a",
+      "bytes": 6059014,
+      "candidates": [
+        "gpqa-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064111.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/gpqa/test/DeepSeek-R1-Distill-Qwen-7B/gpqa-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064108.json",
+      "sha256": "86681459c8c58636470245e73b87c4a5acfa001b26ef6741ee3bded900afa383",
+      "bytes": 11465018,
+      "candidates": [
+        "gpqa-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064108.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/gpqa/test/Fin-R1/gpqa-test-Fin-R1-20251019_064104.json",
+      "sha256": "d4ea53772faa2be815c29a6bc9552154c07759a089957d53f1e2c3cedb4c8920",
+      "bytes": 3305614,
+      "candidates": [
+        "gpqa-test-Fin-R1-20251019_064104.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/gpqa/test/GLM-Z1-9B-0414/gpqa-test-GLM-Z1-9B-0414-20251019_064113.json",
+      "sha256": "90ea4a6ecfb250709c39b918fb54b42609114f08067a5f7a56139672bd872fe2",
+      "bytes": 4590271,
+      "candidates": [
+        "gpqa-test-GLM-Z1-9B-0414-20251019_064113.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/gpqa/test/Intern-S1-mini/gpqa-test-Intern-S1-mini-20251019_064107.json",
+      "sha256": "f342927659d3249a8b24b5346845f7503feb461302b0e2f0497ad57e2fcebe87",
+      "bytes": 9342243,
+      "candidates": [
+        "gpqa-test-Intern-S1-mini-20251019_064107.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/gpqa/test/Llama-3.1-8B-Instruct/gpqa-test-Llama-3.1-8B-Instruct-20251019_064105.json",
+      "sha256": "a083259e5b4fce82d4f0fd023c0813170385e3492c03d497673a4e3cbdf063bf",
+      "bytes": 1690976,
+      "candidates": [
+        "gpqa-test-Llama-3.1-8B-Instruct-20251019_064105.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/gpqa/test/Llama-3.1-8B-UltraMedical/gpqa-test-Llama-3.1-8B-UltraMedical-20251019_064105.json",
+      "sha256": "4028ecc575c08dd86c294fdcb621bc81434e61ef5dbcd8935d002d285e2fd3ad",
+      "bytes": 1213169,
+      "candidates": [
+        "gpqa-test-Llama-3.1-8B-UltraMedical-20251019_064105.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/gpqa/test/Llama-3.1-Nemotron-Nano-8B-v1/gpqa-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064109.json",
+      "sha256": "43b0904214aa4fdff599d70b6d4b9f932858c8b161b47acfe5bf6b9bffb2fce6",
+      "bytes": 3368861,
+      "candidates": [
+        "gpqa-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064109.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/gpqa/test/MiMo-7B-RL-0530/gpqa-test-MiMo-7B-RL-0530-20251019_064114.json",
+      "sha256": "64445de83e48c867c8f2e0050d7bf6ccfcc5eaf53a5d22dd0963780dd23ab3bd",
+      "bytes": 1762860,
+      "candidates": [
+        "gpqa-test-MiMo-7B-RL-0530-20251019_064114.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/gpqa/test/MiniCPM4.1-8B/gpqa-test-MiniCPM4.1-8B-20251019_064114.json",
+      "sha256": "38f8fa5321e70630280139a2c3800277bcbe7ec7f906a42acc54eb378180a0b9",
+      "bytes": 9213268,
+      "candidates": [
+        "gpqa-test-MiniCPM4.1-8B-20251019_064114.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/gpqa/test/NVIDIA-Nemotron-Nano-9B-v2/gpqa-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064112.json",
+      "sha256": "2362740b2acba1fcc3a971b55b0b9437f5b53d819f1a413a7277fe5e070fd7c2",
+      "bytes": 5648766,
+      "candidates": [
+        "gpqa-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064112.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/gpqa/test/OpenThinker3-7B/gpqa-test-OpenThinker3-7B-20251019_064115.json",
+      "sha256": "9b1dc1277fbda3a60ca791b34e4789c1803f921929c85f14501dd5a78c431374",
+      "bytes": 8609999,
+      "candidates": [
+        "gpqa-test-OpenThinker3-7B-20251019_064115.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/gpqa/test/Qwen2.5-Coder-7B-Instruct/gpqa-test-Qwen2.5-Coder-7B-Instruct-20251019_064115.json",
+      "sha256": "57bb40c3b58da9d1cfaf4baae055a4ffb501a51de6ad4f3a54d024c025a29e27",
+      "bytes": 725893,
+      "candidates": [
+        "gpqa-test-Qwen2.5-Coder-7B-Instruct-20251019_064115.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/gpqa/test/Qwen3-8B/gpqa-test-Qwen3-8B-20251019_064106.json",
+      "sha256": "87c8f9226fa944eecbb4ae6335b593dfc3837606b5b58b5a37df5cddda711207",
+      "bytes": 5820040,
+      "candidates": [
+        "gpqa-test-Qwen3-8B-20251019_064106.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/gpqa/test/cogito-v1-preview-llama-8B/gpqa-test-cogito-v1-preview-llama-8B-20251019_064111.json",
+      "sha256": "33e832e23b4a414e7bbb84d4ee988406ee11fef60fbd9980292bc5003886bf40",
+      "bytes": 509556,
+      "candidates": [
+        "gpqa-test-cogito-v1-preview-llama-8B-20251019_064111.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/gpqa/test/gemma-2-9b-it/gpqa-test-gemma-2-9b-it-20251019_064104.json",
+      "sha256": "0a0272caf71c6da2a122cf3f8bfabd7fed139b38abf1c1406647126f6bb981dd",
+      "bytes": 543382,
+      "candidates": [
+        "gpqa-test-gemma-2-9b-it-20251019_064104.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/gpqa/test/glm-4-9b-chat/gpqa-test-glm-4-9b-chat-20251019_064110.json",
+      "sha256": "eaf6c002d374b3f5b8eba6f405f80b17d1d781b9f394f142647e6b695bf96e0d",
+      "bytes": 1495100,
+      "candidates": [
+        "gpqa-test-glm-4-9b-chat-20251019_064110.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/gpqa/test/granite-3.3-8b-instruct/gpqa-test-granite-3.3-8b-instruct-20251019_064111.json",
+      "sha256": "656a099071dc4feaf1880137c1efd09645dd29c874fd522fa91978d013532cfa",
+      "bytes": 1029809,
+      "candidates": [
+        "gpqa-test-granite-3.3-8b-instruct-20251019_064111.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "gpqa",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/gpqa/test/internlm3-8b-instruct/gpqa-test-internlm3-8b-instruct-20251019_064113.json",
+      "sha256": "acf6b9cc67baf08c1d9f2ef6ba06ed5f46ca62dab47099e4a51c7b84c10d34f3",
+      "bytes": 1616883,
+      "candidates": [
+        "gpqa-test-internlm3-8b-instruct-20251019_064113.json"
+      ],
+      "ascending_index": true,
+      "matched": 198,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/humaneval/test/DeepHermes-3-Llama-3-8B-Preview/humaneval-test-DeepHermes-3-Llama-3-8B-Preview-20251005_084230.json",
+      "sha256": "71f360bb49dcc3f46ad03feb903cbf3cbe37183ef54d8ee0c7b35b0d8c125af0",
+      "bytes": 1476814,
+      "candidates": [
+        "humaneval-test-DeepHermes-3-Llama-3-8B-Preview-20251005_084230.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/humaneval/test/DeepSeek-R1-0528-Qwen3-8B/humaneval-test-DeepSeek-R1-0528-Qwen3-8B-20251004_171835.json",
+      "sha256": "9cf53a81e32e503db1b77d1ad50b8836e2660e7263117a16653c830477ac0240",
+      "bytes": 4257921,
+      "candidates": [
+        "humaneval-test-DeepSeek-R1-0528-Qwen3-8B-20251004_171835.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/humaneval/test/DeepSeek-R1-Distill-Qwen-7B/humaneval-test-DeepSeek-R1-Distill-Qwen-7B-20250920_084305.json",
+      "sha256": "34eb80eefeef46ab16b0f2290b896a00816a508110264de8a03686a0548b2fd0",
+      "bytes": 3750746,
+      "candidates": [
+        "humaneval-test-DeepSeek-R1-Distill-Qwen-7B-20250920_084305.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/humaneval/test/Fin-R1/humaneval-test-Fin-R1-20250916_093853.json",
+      "sha256": "95c4a77ba6fe997ad1dbfd16461fcd8f8027a8d37530e1d67e043e8c347e24e8",
+      "bytes": 994703,
+      "candidates": [
+        "humaneval-test-Fin-R1-20250916_093853.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/humaneval/test/GLM-Z1-9B-0414/humaneval-test-GLM-Z1-9B-0414-20251006_180551.json",
+      "sha256": "766a5260cdc771036700cb0bebc78d6013fd52b0a6924766ebf586f9b730a198",
+      "bytes": 4486640,
+      "candidates": [
+        "humaneval-test-GLM-Z1-9B-0414-20251006_180551.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/humaneval/test/Intern-S1-mini/humaneval-test-Intern-S1-mini-20251011_074142.json",
+      "sha256": "ee55d92fb569e6055cd01ac29b1dc50e45310fea43d7c051499eb63dca9c56d2",
+      "bytes": 10255991,
+      "candidates": [
+        "humaneval-test-Intern-S1-mini-20251011_074142.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/humaneval/test/Llama-3.1-8B-Instruct/humaneval-test-Llama-3.1-8B-Instruct-20250917_101228.json",
+      "sha256": "2abdceaa3a675c107b6c810298f71062fe6626053401f6fc90774eee407871be",
+      "bytes": 786912,
+      "candidates": [
+        "humaneval-test-Llama-3.1-8B-Instruct-20250917_101228.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/humaneval/test/Llama-3.1-8B-UltraMedical/humaneval-test-Llama-3.1-8B-UltraMedical-20250916_144234.json",
+      "sha256": "a1e9bd39ce44d28ee9186cbb87cfa04c2d1f3b2eede6aeae4c5661d45b0d0622",
+      "bytes": 867817,
+      "candidates": [
+        "humaneval-test-Llama-3.1-8B-UltraMedical-20250916_144234.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/humaneval/test/Llama-3.1-Nemotron-Nano-8B-v1/humaneval-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_114505.json",
+      "sha256": "f6070d1015ef3f7acb0a2eca17e804594670ca5f85c9c78dfce89058ab464291",
+      "bytes": 2179813,
+      "candidates": [
+        "humaneval-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_114505.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/humaneval/test/MiMo-7B-RL-0530/humaneval-test-MiMo-7B-RL-0530-20251008_160551.json",
+      "sha256": "ba88eb0daee6532fdd13684ff91c0db845fac939b5fcf6cfb095f1fe9423c7bc",
+      "bytes": 1681734,
+      "candidates": [
+        "humaneval-test-MiMo-7B-RL-0530-20251008_160551.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/humaneval/test/MiniCPM4.1-8B/humaneval-test-MiniCPM4.1-8B-20251007_075116.json",
+      "sha256": "a1d06f6a39d84ce8d54d9607fb16e4888cc32d0e167473a30b78a50f0e327cbe",
+      "bytes": 5029202,
+      "candidates": [
+        "humaneval-test-MiniCPM4.1-8B-20251007_075116.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/humaneval/test/NVIDIA-Nemotron-Nano-9B-v2/humaneval-test-NVIDIA-Nemotron-Nano-9B-v2-20251005_170139.json",
+      "sha256": "a425edf87178e4de79a61efc0e70fd348a1975d855ba60869dcf6638118040f9",
+      "bytes": 2833052,
+      "candidates": [
+        "humaneval-test-NVIDIA-Nemotron-Nano-9B-v2-20251005_170139.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/humaneval/test/OpenThinker3-7B/humaneval-test-OpenThinker3-7B-20251009_034653.json",
+      "sha256": "090cd93e4b913468b4d593917be4bbc8b4449b4ff8fbbecbf76ce9b75e124047",
+      "bytes": 5754597,
+      "candidates": [
+        "humaneval-test-OpenThinker3-7B-20251009_034653.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/humaneval/test/Qwen2.5-Coder-7B-Instruct/humaneval-test-Qwen2.5-Coder-7B-Instruct-20251012_034614.json",
+      "sha256": "ea116d6ed681bbf8d600300c87f6ec02d679f5172c0a41ebf57e26ac7ccc4dc7",
+      "bytes": 750438,
+      "candidates": [
+        "humaneval-test-Qwen2.5-Coder-7B-Instruct-20251012_034614.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/humaneval/test/Qwen3-8B/humaneval-test-Qwen3-8B-20250919_090408.json",
+      "sha256": "d660d36edd8d088c93f8d0367a1808f4cd80d2a8a50fc220be562ddc25a6e32a",
+      "bytes": 3485364,
+      "candidates": [
+        "humaneval-test-Qwen3-8B-20250919_090408.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/humaneval/test/cogito-v1-preview-llama-8B/humaneval-test-cogito-v1-preview-llama-8B-20251004_052357.json",
+      "sha256": "7789fd0023c5badd00b2a8300ba193b0d9456dd52b9846a0d9b4faae042d526c",
+      "bytes": 936261,
+      "candidates": [
+        "humaneval-test-cogito-v1-preview-llama-8B-20251004_052357.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/humaneval/test/gemma-2-9b-it/humaneval-test-gemma-2-9b-it-20250916_124728.json",
+      "sha256": "4c89131ba06a830138ec93a9ad94c9906d4d2fec97ac22d20da3526a1094910e",
+      "bytes": 925614,
+      "candidates": [
+        "humaneval-test-gemma-2-9b-it-20250916_124728.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/humaneval/test/glm-4-9b-chat/humaneval-test-glm-4-9b-chat-20251003_155902.json",
+      "sha256": "c96074f89bfbd6ad5b3f115046a26ba6629f3447362c56eff0b39d51692f24af",
+      "bytes": 812350,
+      "candidates": [
+        "humaneval-test-glm-4-9b-chat-20251003_155902.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/humaneval/test/granite-3.3-8b-instruct/humaneval-test-granite-3.3-8b-instruct-20251004_113325.json",
+      "sha256": "a01e3fc40c4ff275a8b9990b33ba7d0c8821f38f7bd9bc10cfbed5d1ccbfa9db",
+      "bytes": 677953,
+      "candidates": [
+        "humaneval-test-granite-3.3-8b-instruct-20251004_113325.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "humaneval",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/humaneval/test/internlm3-8b-instruct/humaneval-test-internlm3-8b-instruct-20251006_130848.json",
+      "sha256": "c0376a7392cc68b74d1aba28c3c39a03ecccf89a8653ecbc67fe396d461a6f69",
+      "bytes": 762530,
+      "candidates": [
+        "humaneval-test-internlm3-8b-instruct-20251006_130848.json"
+      ],
+      "ascending_index": true,
+      "matched": 164,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/kandk/test/DeepHermes-3-Llama-3-8B-Preview/kandk-test-DeepHermes-3-Llama-3-8B-Preview-20251005_090608.json",
+      "sha256": "d2b9ec075a0a32aed999ea9adee99fbdfe199352ba137cf9f77ffc5050894192",
+      "bytes": 15891844,
+      "candidates": [
+        "kandk-test-DeepHermes-3-Llama-3-8B-Preview-20251005_090608.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/kandk/test/DeepSeek-R1-0528-Qwen3-8B/kandk-test-DeepSeek-R1-0528-Qwen3-8B-20251004_174853.json",
+      "sha256": "5c7357f7ce068d634682fea2b28aa82f042f6dcd2f15c72d8ac7d21153f5486e",
+      "bytes": 12352676,
+      "candidates": [
+        "kandk-test-DeepSeek-R1-0528-Qwen3-8B-20251004_174853.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/kandk/test/DeepSeek-R1-Distill-Qwen-7B/kandk-test-DeepSeek-R1-Distill-Qwen-7B-20250920_091518.json",
+      "sha256": "2bd5b1e34d050d751cd115d06cc1f2123c97040801cf5aadb87022fab2ae0b58",
+      "bytes": 26368310,
+      "candidates": [
+        "kandk-test-DeepSeek-R1-Distill-Qwen-7B-20250920_091518.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/kandk/test/Fin-R1/kandk-test-Fin-R1-20250915_153817.json",
+      "sha256": "940b92cec29569cd16b1f8313e7166d401dcd9d5ead8ff8516714437d390d7a4",
+      "bytes": 7969023,
+      "candidates": [
+        "kandk-test-Fin-R1-20250915_153817.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/kandk/test/GLM-Z1-9B-0414/kandk-test-GLM-Z1-9B-0414-20251006_183314.json",
+      "sha256": "70fbfe1b380a8158d897aadc1766556650deacd73c8e80cfab2c96357673c5ae",
+      "bytes": 9797713,
+      "candidates": [
+        "kandk-test-GLM-Z1-9B-0414-20251006_183314.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/kandk/test/Intern-S1-mini/kandk-test-Intern-S1-mini-20250922_133039.json",
+      "sha256": "a299fdcf94b203dd9bece0bd370311c78c05f52b8505a83b14806df19849372c",
+      "bytes": 15359696,
+      "candidates": [
+        "kandk-test-Intern-S1-mini-20250922_133039.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/kandk/test/Llama-3.1-8B-Instruct/kandk-test-Llama-3.1-8B-Instruct-20250917_102136.json",
+      "sha256": "3d62dda28298cb8b9f2416ea9dbc1aad1097d01ce7bce0675161425812a613b3",
+      "bytes": 8409944,
+      "candidates": [
+        "kandk-test-Llama-3.1-8B-Instruct-20250917_102136.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/kandk/test/Llama-3.1-8B-UltraMedical/kandk-test-Llama-3.1-8B-UltraMedical-20250916_144651.json",
+      "sha256": "e52839c410ff49516b9be70fbe777a20540eedb31ffc90753a48f43addc962e2",
+      "bytes": 3893264,
+      "candidates": [
+        "kandk-test-Llama-3.1-8B-UltraMedical-20250916_144651.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/kandk/test/Llama-3.1-Nemotron-Nano-8B-v1/kandk-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_120558.json",
+      "sha256": "bfdc17a4917cd839206a9a0336987bd06c2a14db333723143b34472f603523f8",
+      "bytes": 15778599,
+      "candidates": [
+        "kandk-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_120558.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/kandk/test/MiMo-7B-RL-0530/kandk-test-MiMo-7B-RL-0530-20251008_161755.json",
+      "sha256": "7ec0b595ef527821098b2d35254ca3ccf63a576e9eb34c99613e00c67f35552c",
+      "bytes": 11762276,
+      "candidates": [
+        "kandk-test-MiMo-7B-RL-0530-20251008_161755.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/kandk/test/MiniCPM4.1-8B/kandk-test-MiniCPM4.1-8B-20251007_092039.json",
+      "sha256": "247fd8282fec681687b5c9553ceb9da09e737eccd5fccffa7838ed8cdfa94ee4",
+      "bytes": 19170389,
+      "candidates": [
+        "kandk-test-MiniCPM4.1-8B-20251007_092039.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/kandk/test/NVIDIA-Nemotron-Nano-9B-v2/kandk-test-NVIDIA-Nemotron-Nano-9B-v2-20251005_180526.json",
+      "sha256": "eaa5b4c32660121e8c22fbe9d123f62a76a92421301bb43141e8a943ea7deb98",
+      "bytes": 11886428,
+      "candidates": [
+        "kandk-test-NVIDIA-Nemotron-Nano-9B-v2-20251005_180526.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/kandk/test/OpenThinker3-7B/kandk-test-OpenThinker3-7B-20251009_050214.json",
+      "sha256": "c3125906a29d1aeedb9b1059fc1519b2f07481fee5339c00f559ad83d3220741",
+      "bytes": 46020307,
+      "candidates": [
+        "kandk-test-OpenThinker3-7B-20251009_050214.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/kandk/test/Qwen2.5-Coder-7B-Instruct/kandk-test-Qwen2.5-Coder-7B-Instruct-20251012_035318.json",
+      "sha256": "c05992d78b4a1f0190ce79b07dc314f6295aadfabb8ca6cffa6069d91191c4aa",
+      "bytes": 3710347,
+      "candidates": [
+        "kandk-test-Qwen2.5-Coder-7B-Instruct-20251012_035318.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/kandk/test/Qwen3-8B/kandk-test-Qwen3-8B-20250919_092921.json",
+      "sha256": "7e31d857dbfd08232eef27f87528eee57a79281b76106d338868d87107875771",
+      "bytes": 9787935,
+      "candidates": [
+        "kandk-test-Qwen3-8B-20250919_092921.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/kandk/test/cogito-v1-preview-llama-8B/kandk-test-cogito-v1-preview-llama-8B-20251004_052609.json",
+      "sha256": "84732fedac2720015e08a9fb69c895b8635f0cc65eb324f697fa073f045524ef",
+      "bytes": 2476887,
+      "candidates": [
+        "kandk-test-cogito-v1-preview-llama-8B-20251004_052609.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/kandk/test/gemma-2-9b-it/kandk-test-gemma-2-9b-it-20250916_125410.json",
+      "sha256": "9bdd41c96ff0d1c253b96571db96b09e309d4d4d60eb5f5a83ea0a3408d3d055",
+      "bytes": 2664452,
+      "candidates": [
+        "kandk-test-gemma-2-9b-it-20250916_125410.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/kandk/test/glm-4-9b-chat/kandk-test-glm-4-9b-chat-20251003_161419.json",
+      "sha256": "d1d5e4829ae106623d876718b03aa743ab6b54ae7173a1abca5815763eb6a577",
+      "bytes": 7435021,
+      "candidates": [
+        "kandk-test-glm-4-9b-chat-20251003_161419.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/kandk/test/granite-3.3-8b-instruct/kandk-test-granite-3.3-8b-instruct-20251004_114033.json",
+      "sha256": "cd397164f3cf939eece00c88694a78160abf99f22b4acb46d4dedc6a6af97929",
+      "bytes": 3409114,
+      "candidates": [
+        "kandk-test-granite-3.3-8b-instruct-20251004_114033.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "kandk",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/kandk/test/internlm3-8b-instruct/kandk-test-internlm3-8b-instruct-20251006_132343.json",
+      "sha256": "f95a22d57f13d90a44fae463475f6c24d49b76f4347014fe0b8184fddc55ad24",
+      "bytes": 4110944,
+      "candidates": [
+        "kandk-test-internlm3-8b-instruct-20251006_132343.json"
+      ],
+      "ascending_index": true,
+      "matched": 700,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/korbench/test/DeepHermes-3-Llama-3-8B-Preview/korbench-test-DeepHermes-3-Llama-3-8B-Preview-20251005_091632.json",
+      "sha256": "2fe99d4c40a89a2d7359542bca3a3f2d9f11141024de7ed2c7158db8ef4a141b",
+      "bytes": 7164236,
+      "candidates": [
+        "korbench-test-DeepHermes-3-Llama-3-8B-Preview-20251005_091632.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/korbench/test/DeepSeek-R1-0528-Qwen3-8B/korbench-test-DeepSeek-R1-0528-Qwen3-8B-20251004_184641.json",
+      "sha256": "a7ba687f1c5d407787e189362e985c7518800643df42d6fc162474079c421015",
+      "bytes": 22620782,
+      "candidates": [
+        "korbench-test-DeepSeek-R1-0528-Qwen3-8B-20251004_184641.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/korbench/test/DeepSeek-R1-Distill-Qwen-7B/korbench-test-DeepSeek-R1-Distill-Qwen-7B-20250920_100454.json",
+      "sha256": "db588f7badc364f0a6efdc3dbede4749d464493a711fa7d8375ccb3069e13ca9",
+      "bytes": 25463411,
+      "candidates": [
+        "korbench-test-DeepSeek-R1-Distill-Qwen-7B-20250920_100454.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/korbench/test/Fin-R1/korbench-test-Fin-R1-20250915_154508.json",
+      "sha256": "b2b1e107b05aecfb862ffe6dafd7a75b414db2cd95f425d1062f5054ea69c675",
+      "bytes": 14315816,
+      "candidates": [
+        "korbench-test-Fin-R1-20250915_154508.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/korbench/test/GLM-Z1-9B-0414/korbench-test-GLM-Z1-9B-0414-20251006_193334.json",
+      "sha256": "831b414fad8743b83f6b3b9a0a495cc8a922d64c9c6f488a50b231e15760f09e",
+      "bytes": 22182425,
+      "candidates": [
+        "korbench-test-GLM-Z1-9B-0414-20251006_193334.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/korbench/test/Intern-S1-mini/korbench-test-Intern-S1-mini-20250923_025655.json",
+      "sha256": "9e5c2ecb536eacc7261456581e536b06e1334036ec12a1f0a70ef2442acef42f",
+      "bytes": 29714757,
+      "candidates": [
+        "korbench-test-Intern-S1-mini-20250923_025655.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/korbench/test/Llama-3.1-8B-Instruct/korbench-test-Llama-3.1-8B-Instruct-20250917_103351.json",
+      "sha256": "6601779241f4bc006728e1bd5c7169f091a8f1711e7c41db3609221e19f4c1b2",
+      "bytes": 10339689,
+      "candidates": [
+        "korbench-test-Llama-3.1-8B-Instruct-20250917_103351.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/korbench/test/Llama-3.1-8B-UltraMedical/korbench-test-Llama-3.1-8B-UltraMedical-20251011_051802.json",
+      "sha256": "27811d5b6b847363bfa1386b9ebfb240c961fd75e5a78527493a830c9b4f2fab",
+      "bytes": 11354460,
+      "candidates": [
+        "korbench-test-Llama-3.1-8B-UltraMedical-20251011_051802.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/korbench/test/Llama-3.1-Nemotron-Nano-8B-v1/korbench-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_121813.json",
+      "sha256": "7fb7e98cc4e2279e18a26bbd96db973cbd7af66062636c9cc9e2f0a88dd247c8",
+      "bytes": 10520857,
+      "candidates": [
+        "korbench-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_121813.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/korbench/test/MiMo-7B-RL-0530/korbench-test-MiMo-7B-RL-0530-20251008_163535.json",
+      "sha256": "282befbff4f49c59f5d65bbd51d356586664ef7845458e51d1a6b660e8bb6cf2",
+      "bytes": 12763337,
+      "candidates": [
+        "korbench-test-MiMo-7B-RL-0530-20251008_163535.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/korbench/test/MiniCPM4.1-8B/korbench-test-MiniCPM4.1-8B-20251007_112834.json",
+      "sha256": "75753e274959ddff55cec0c6bb11341e4747be7061fb4bba3f0a3c2222240569",
+      "bytes": 29906753,
+      "candidates": [
+        "korbench-test-MiniCPM4.1-8B-20251007_112834.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/korbench/test/NVIDIA-Nemotron-Nano-9B-v2/korbench-test-NVIDIA-Nemotron-Nano-9B-v2-20251006_053458.json",
+      "sha256": "acefe94686844f08783c264d7f210e88ddfe38dce41d917590cbb3ab6642cff0",
+      "bytes": 21551889,
+      "candidates": [
+        "korbench-test-NVIDIA-Nemotron-Nano-9B-v2-20251006_053458.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/korbench/test/OpenThinker3-7B/korbench-test-OpenThinker3-7B-20251009_065300.json",
+      "sha256": "34be5f96d5272e391782c6aeb95a552796f6bf6d3457909c1683630403102c0e",
+      "bytes": 57364345,
+      "candidates": [
+        "korbench-test-OpenThinker3-7B-20251009_065300.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/korbench/test/Qwen2.5-Coder-7B-Instruct/korbench-test-Qwen2.5-Coder-7B-Instruct-20251012_040053.json",
+      "sha256": "2eb295747f3dff3bce1a82106bade63639109aa1a0d5b0b311bceb5988b46d37",
+      "bytes": 5743175,
+      "candidates": [
+        "korbench-test-Qwen2.5-Coder-7B-Instruct-20251012_040053.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/korbench/test/Qwen3-8B/korbench-test-Qwen3-8B-20250919_102827.json",
+      "sha256": "9b33c8544187731a32d11ea871cdf26966dfeda8de38a27cd605356d72c25bf6",
+      "bytes": 23207739,
+      "candidates": [
+        "korbench-test-Qwen3-8B-20250919_102827.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/korbench/test/cogito-v1-preview-llama-8B/korbench-test-cogito-v1-preview-llama-8B-20251004_060027.json",
+      "sha256": "1e94f57e7df0504e2a85d3ced460a8e7d90800d7aa41bdeb0399cea847448b34",
+      "bytes": 15606795,
+      "candidates": [
+        "korbench-test-cogito-v1-preview-llama-8B-20251004_060027.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/korbench/test/gemma-2-9b-it/korbench-test-gemma-2-9b-it-20250916_125836.json",
+      "sha256": "012f88c3441b954720cc0b9994de28fd42e982029d47adf4cdcb9114a55735dc",
+      "bytes": 5729470,
+      "candidates": [
+        "korbench-test-gemma-2-9b-it-20250916_125836.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/korbench/test/glm-4-9b-chat/korbench-test-glm-4-9b-chat-20251004_030254.json",
+      "sha256": "ce873cfe49c2ffecc2e7c28856b4a3229bd4b834d39eefb885af87fe3357809c",
+      "bytes": 8172055,
+      "candidates": [
+        "korbench-test-glm-4-9b-chat-20251004_030254.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/korbench/test/granite-3.3-8b-instruct/korbench-test-granite-3.3-8b-instruct-20251005_061224.json",
+      "sha256": "74781b370595709fe56df400c74d61946334ee00abc9f06ee635c561b10c7578",
+      "bytes": 44563230,
+      "candidates": [
+        "korbench-test-granite-3.3-8b-instruct-20251005_061224.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "korbench",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/korbench/test/internlm3-8b-instruct/korbench-test-internlm3-8b-instruct-20251006_135225.json",
+      "sha256": "52281e1a022bfb13fe51d8f82034d18dc4c6c09652a212fcf0557318dd7000c2",
+      "bytes": 10474005,
+      "candidates": [
+        "korbench-test-internlm3-8b-instruct-20251006_135225.json"
+      ],
+      "ascending_index": true,
+      "matched": 1250,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/livecodebench/test/DeepHermes-3-Llama-3-8B-Preview/livecodebench-test-DeepHermes-3-Llama-3-8B-Preview-20251005_093708.json",
+      "sha256": "115bd61d7c2e51ae7e2dd7337779d9f2483fe7f7486563262ae80e73d68f7abc",
+      "bytes": 6149123,
+      "candidates": [
+        "livecodebench-test-DeepHermes-3-Llama-3-8B-Preview-20251005_093708.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/livecodebench/test/DeepSeek-R1-0528-Qwen3-8B/livecodebench-test-DeepSeek-R1-0528-Qwen3-8B-20251004_220338.json",
+      "sha256": "4c87329c0fadc89d0e22a3097b2c695a8606c0b92fb5e813addc46028fbe3afc",
+      "bytes": 67302970,
+      "candidates": [
+        "livecodebench-test-DeepSeek-R1-0528-Qwen3-8B-20251004_220338.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/livecodebench/test/DeepSeek-R1-Distill-Qwen-7B/livecodebench-test-DeepSeek-R1-Distill-Qwen-7B-20251003_123505.json",
+      "sha256": "16258ad20a290c56453c63b562454103623924175d6a6a08ff4cc9c85a776814",
+      "bytes": 72603575,
+      "candidates": [
+        "livecodebench-test-DeepSeek-R1-Distill-Qwen-7B-20251003_123505.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/livecodebench/test/Fin-R1/livecodebench-test-Fin-R1-20251002_085319.json",
+      "sha256": "f3e92c9c0de2e74a44679cd775dad4444b08620415ab6b6dc5e283b59e15060e",
+      "bytes": 15345779,
+      "candidates": [
+        "livecodebench-test-Fin-R1-20251002_085319.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/livecodebench/test/GLM-Z1-9B-0414/livecodebench-test-GLM-Z1-9B-0414-20251006_213832.json",
+      "sha256": "2e7b0ba4d6b027ded0ad73e42244cf279d3198977d3fbc07fefbc41da4da6eda",
+      "bytes": 46635691,
+      "candidates": [
+        "livecodebench-test-GLM-Z1-9B-0414-20251006_213832.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/livecodebench/test/Intern-S1-mini/livecodebench-test-Intern-S1-mini-20251003_085101.json",
+      "sha256": "010fa1d7e40425a9b57b1ba0e8bae0e4f1ac80cab3e43ed5cc9d670256ea059c",
+      "bytes": 111884207,
+      "candidates": [
+        "livecodebench-test-Intern-S1-mini-20251003_085101.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/livecodebench/test/Llama-3.1-8B-Instruct/livecodebench-test-Llama-3.1-8B-Instruct-20251002_125048.json",
+      "sha256": "272f21b0e688a7323518193836e17dc9835b4395586f71ab1847c3ae96d3b327",
+      "bytes": 6221578,
+      "candidates": [
+        "livecodebench-test-Llama-3.1-8B-Instruct-20251002_125048.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/livecodebench/test/Llama-3.1-8B-UltraMedical/livecodebench-test-Llama-3.1-8B-UltraMedical-20251002_114115.json",
+      "sha256": "a506b7137282677bb4b626a8577ea779320c70d8489155a8feac0d946fc4c566",
+      "bytes": 6337366,
+      "candidates": [
+        "livecodebench-test-Llama-3.1-8B-UltraMedical-20251002_114115.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/livecodebench/test/Llama-3.1-Nemotron-Nano-8B-v1/livecodebench-test-Llama-3.1-Nemotron-Nano-8B-v1-20251003_140607.json",
+      "sha256": "6733ad5ed22244b7a4f7661a64875bf84e5d5be51f5e451a8e88f33063c380e1",
+      "bytes": 25219944,
+      "candidates": [
+        "livecodebench-test-Llama-3.1-Nemotron-Nano-8B-v1-20251003_140607.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/livecodebench/test/MiMo-7B-RL-0530/livecodebench-test-MiMo-7B-RL-0530-20251008_165948.json",
+      "sha256": "4f744aa56912c1cb3fc34f021002c6de1c589d57640b65ccf368f6e858a9a5c5",
+      "bytes": 12100880,
+      "candidates": [
+        "livecodebench-test-MiMo-7B-RL-0530-20251008_165948.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/livecodebench/test/MiniCPM4.1-8B/livecodebench-test-MiniCPM4.1-8B-20251007_154649.json",
+      "sha256": "bf8f1a71c0c86c79782bda28bbff5f8ad872e031a596ef882d3bda58ff7e52ef",
+      "bytes": 59078446,
+      "candidates": [
+        "livecodebench-test-MiniCPM4.1-8B-20251007_154649.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/livecodebench/test/NVIDIA-Nemotron-Nano-9B-v2/livecodebench-test-NVIDIA-Nemotron-Nano-9B-v2-20251011_220427.json",
+      "sha256": "447dd4a0e467eec271b53e4b484eb7fd662f7f2e9d7fc9e0f9b21e12aa22538e",
+      "bytes": 60673244,
+      "candidates": [
+        "livecodebench-test-NVIDIA-Nemotron-Nano-9B-v2-20251011_220427.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/livecodebench/test/OpenThinker3-7B/livecodebench-test-OpenThinker3-7B-20251009_090318.json",
+      "sha256": "cf011cc1e88484deafde6b1af03dd5d30dfb9d22675708a86789f43324c0d729",
+      "bytes": 77785242,
+      "candidates": [
+        "livecodebench-test-OpenThinker3-7B-20251009_090318.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/livecodebench/test/Qwen2.5-Coder-7B-Instruct/livecodebench-test-Qwen2.5-Coder-7B-Instruct-20251012_041011.json",
+      "sha256": "afa0b2d70d3daa419bd27a1868402f4ce51d0e3285ed1a4d406f5e3bde520409",
+      "bytes": 5954165,
+      "candidates": [
+        "livecodebench-test-Qwen2.5-Coder-7B-Instruct-20251012_041011.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/livecodebench/test/Qwen3-8B/livecodebench-test-Qwen3-8B-20251002_155958.json",
+      "sha256": "ff871d9818d7ac2cfdf91113bee648534f2908b0dda33da15c3f1c24805258eb",
+      "bytes": 54225958,
+      "candidates": [
+        "livecodebench-test-Qwen3-8B-20251002_155958.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/livecodebench/test/cogito-v1-preview-llama-8B/livecodebench-test-cogito-v1-preview-llama-8B-20251004_062214.json",
+      "sha256": "23e38b8f7394ae651ff3fd01df7deff50333f27a0c0649ea540c547d22acb0cd",
+      "bytes": 7912820,
+      "candidates": [
+        "livecodebench-test-cogito-v1-preview-llama-8B-20251004_062214.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/livecodebench/test/gemma-2-9b-it/livecodebench-test-gemma-2-9b-it-20251002_093236.json",
+      "sha256": "784549bf707eee3fa29747c29d7e3ed1511bf6b004f0858a7cd6d7bb47e4234a",
+      "bytes": 5541753,
+      "candidates": [
+        "livecodebench-test-gemma-2-9b-it-20251002_093236.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/livecodebench/test/glm-4-9b-chat/livecodebench-test-glm-4-9b-chat-20251004_031845.json",
+      "sha256": "a7cfa872f6aff59ca9c980ddb83414b9c91a1c4f687365ddf6c2e39351935df9",
+      "bytes": 6132143,
+      "candidates": [
+        "livecodebench-test-glm-4-9b-chat-20251004_031845.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/livecodebench/test/granite-3.3-8b-instruct/livecodebench-test-granite-3.3-8b-instruct-20251005_062602.json",
+      "sha256": "c3ba80f59c9c9c398fcd86e17d01cd58c182fd84e591d75a8169cda38d37330b",
+      "bytes": 5736433,
+      "candidates": [
+        "livecodebench-test-granite-3.3-8b-instruct-20251005_062602.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "livecodebench",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/livecodebench/test/internlm3-8b-instruct/livecodebench-test-internlm3-8b-instruct-20251006_141255.json",
+      "sha256": "fbc3ed8758588529e647fb4021491a45c226258058d27cd9c1bd721288795e8e",
+      "bytes": 6783498,
+      "candidates": [
+        "livecodebench-test-internlm3-8b-instruct-20251006_141255.json"
+      ],
+      "ascending_index": true,
+      "matched": 1055,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/math500/test/DeepHermes-3-Llama-3-8B-Preview/math500-test-DeepHermes-3-Llama-3-8B-Preview-20251005_100853.json",
+      "sha256": "d9adedaecf21f6ab1cdde70ee3d8ccf066436f82f03cec5b4d1b9e3ff4da8edb",
+      "bytes": 4206087,
+      "candidates": [
+        "math500-test-DeepHermes-3-Llama-3-8B-Preview-20251005_100853.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/math500/test/DeepSeek-R1-0528-Qwen3-8B/math500-test-DeepSeek-R1-0528-Qwen3-8B-20251004_225205.json",
+      "sha256": "597a655e964c7aceda5771c5dff1c717d5ed23fdbd83126036e3380665639b55",
+      "bytes": 7185933,
+      "candidates": [
+        "math500-test-DeepSeek-R1-0528-Qwen3-8B-20251004_225205.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/math500/test/DeepSeek-R1-Distill-Qwen-7B/math500-test-DeepSeek-R1-Distill-Qwen-7B-20250920_104305.json",
+      "sha256": "bc8110cd7f3e2f70eeeb21f8f813b187bdaebc7fa25fb308b83812d31d23f861",
+      "bytes": 4696979,
+      "candidates": [
+        "math500-test-DeepSeek-R1-Distill-Qwen-7B-20250920_104305.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/math500/test/Fin-R1/math500-test-Fin-R1-20250915_233558.json",
+      "sha256": "5ea9de00f9c3cc94d93254e2b9f365d9ac399e5a2eb1fad5da92b92ed53e1b0e",
+      "bytes": 1944877,
+      "candidates": [
+        "math500-test-Fin-R1-20250915_233558.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/math500/test/GLM-Z1-9B-0414/math500-test-GLM-Z1-9B-0414-20251006_221047.json",
+      "sha256": "4529c6bb7065bfa8be7a5e06d970f2fcaa9b07343298a3f267f614cc109077f0",
+      "bytes": 4026468,
+      "candidates": [
+        "math500-test-GLM-Z1-9B-0414-20251006_221047.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/math500/test/Intern-S1-mini/math500-test-Intern-S1-mini-20250923_050040.json",
+      "sha256": "1502ea005afe4223c32a302b4fef9fbffd50d30592dedc2b978c8c3d5415ca2f",
+      "bytes": 8826998,
+      "candidates": [
+        "math500-test-Intern-S1-mini-20250923_050040.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/math500/test/Llama-3.1-8B-Instruct/math500-test-Llama-3.1-8B-Instruct-20250917_104843.json",
+      "sha256": "af878501d7b60f87e74398de74b39784ae02274c8bc30917965fd858b8d37d83",
+      "bytes": 2923965,
+      "candidates": [
+        "math500-test-Llama-3.1-8B-Instruct-20250917_104843.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/math500/test/Llama-3.1-8B-UltraMedical/math500-test-Llama-3.1-8B-UltraMedical-20250916_234025.json",
+      "sha256": "9b1ce130863a13f6a97494d9e96e2d712d6c6465c9bf065bd361f2c867b883a9",
+      "bytes": 1715238,
+      "candidates": [
+        "math500-test-Llama-3.1-8B-UltraMedical-20250916_234025.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/math500/test/Llama-3.1-Nemotron-Nano-8B-v1/math500-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_124510.json",
+      "sha256": "af6c22288a0b1d9fc7b10bf64d53afac88b0b8a0a8a2ef1e167556d54403b68e",
+      "bytes": 4501033,
+      "candidates": [
+        "math500-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_124510.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/math500/test/MiMo-7B-RL-0530/math500-test-MiMo-7B-RL-0530-20251008_171049.json",
+      "sha256": "3789cf0169239703aeb6ec02b1bbc45342bcd6fdd35094cc1d3f98d1cbf9bc37",
+      "bytes": 3261891,
+      "candidates": [
+        "math500-test-MiMo-7B-RL-0530-20251008_171049.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/math500/test/MiniCPM4.1-8B/math500-test-MiniCPM4.1-8B-20251007_173208.json",
+      "sha256": "9bff6c9d1e803e1275dbb6bf16df5fdb93ba45c500794841ccc7dc15a09ae1f3",
+      "bytes": 7746034,
+      "candidates": [
+        "math500-test-MiniCPM4.1-8B-20251007_173208.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/math500/test/NVIDIA-Nemotron-Nano-9B-v2/math500-test-NVIDIA-Nemotron-Nano-9B-v2-20251010_085519.json",
+      "sha256": "90b9a17a701f0fa9be77c9f8896b0ab732768c0953bd12f59298b4a2f89ffa12",
+      "bytes": 5127168,
+      "candidates": [
+        "math500-test-NVIDIA-Nemotron-Nano-9B-v2-20251010_085519.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/math500/test/OpenThinker3-7B/math500-test-OpenThinker3-7B-20251009_095701.json",
+      "sha256": "2d61c76b4a7ffd44fcf78ff1f9ef68c0418b93e86641e569617bdfa7634665ec",
+      "bytes": 15155378,
+      "candidates": [
+        "math500-test-OpenThinker3-7B-20251009_095701.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/math500/test/Qwen2.5-Coder-7B-Instruct/math500-test-Qwen2.5-Coder-7B-Instruct-20251012_042701.json",
+      "sha256": "4edc1952b38367961b0d5c8989032de2d77e80d3571bbaa782b5538d9a31259b",
+      "bytes": 1454381,
+      "candidates": [
+        "math500-test-Qwen2.5-Coder-7B-Instruct-20251012_042701.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/math500/test/Qwen3-8B/math500-test-Qwen3-8B-20250919_115621.json",
+      "sha256": "5246ed4bc7d76793035658942173bdab65c1a445af3a3ee7cb3a4945d26a4a0e",
+      "bytes": 7705773,
+      "candidates": [
+        "math500-test-Qwen3-8B-20250919_115621.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/math500/test/cogito-v1-preview-llama-8B/math500-test-cogito-v1-preview-llama-8B-20251004_064324.json",
+      "sha256": "abc8a3e4d49da1357f787273092bf0629de8a30a1e4d3074ab3a4a976f487bad",
+      "bytes": 2316210,
+      "candidates": [
+        "math500-test-cogito-v1-preview-llama-8B-20251004_064324.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/math500/test/gemma-2-9b-it/math500-test-gemma-2-9b-it-20250916_130920.json",
+      "sha256": "0e0b5677bbbff0c094eb3e2afa16742bc347e35bac01f1a3f2672fa927f84a49",
+      "bytes": 979677,
+      "candidates": [
+        "math500-test-gemma-2-9b-it-20250916_130920.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/math500/test/glm-4-9b-chat/math500-test-glm-4-9b-chat-20251004_034519.json",
+      "sha256": "03e11bdbe1ae0d150919aca3a147625543b2b34796e079c49bad3b3bd244aaf7",
+      "bytes": 3417193,
+      "candidates": [
+        "math500-test-glm-4-9b-chat-20251004_034519.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/math500/test/granite-3.3-8b-instruct/math500-test-granite-3.3-8b-instruct-20251005_064958.json",
+      "sha256": "796bf822e66877a831224ebd011f92eab5727c5db225a854d6b66ad95f3e621c",
+      "bytes": 1618046,
+      "candidates": [
+        "math500-test-granite-3.3-8b-instruct-20251005_064958.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "math500",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/math500/test/internlm3-8b-instruct/math500-test-internlm3-8b-instruct-20251006_144219.json",
+      "sha256": "3164f09912253dd71f657f739690030f305fa98edbe4cc4f08779053ba3dd2f4",
+      "bytes": 2939925,
+      "candidates": [
+        "math500-test-internlm3-8b-instruct-20251006_144219.json"
+      ],
+      "ascending_index": true,
+      "matched": 500,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/mathbench/test/DeepHermes-3-Llama-3-8B-Preview/mathbench-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064119.json",
+      "sha256": "14d7ca898086c366ac2d1c994ef86c0ffc21b9f7ab0be19b015a365539ffb160",
+      "bytes": 1331423,
+      "candidates": [
+        "mathbench-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064119.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/mathbench/test/DeepSeek-R1-0528-Qwen3-8B/mathbench-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064119.json",
+      "sha256": "840760ea4336e5b3541a1513957a34d9354a7d4d9d6f544b933813f48b63a1da",
+      "bytes": 2367749,
+      "candidates": [
+        "mathbench-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064119.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/mathbench/test/DeepSeek-R1-Distill-Qwen-7B/mathbench-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064117.json",
+      "sha256": "ec3d1d37332e95a390c11ad84caf2f696fd8677ca98c99157225f86d13796c01",
+      "bytes": 1895171,
+      "candidates": [
+        "mathbench-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064117.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/mathbench/test/Fin-R1/mathbench-test-Fin-R1-20251019_064115.json",
+      "sha256": "e4a629ff63d9e603f47b3f374ce6063b7598e94990f37d6360ece7fe87598e7a",
+      "bytes": 1181634,
+      "candidates": [
+        "mathbench-test-Fin-R1-20251019_064115.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/mathbench/test/GLM-Z1-9B-0414/mathbench-test-GLM-Z1-9B-0414-20251019_064121.json",
+      "sha256": "41c98399cfbf93b4bf550986bb14667c2edb4b17c7e2e68be8e1d9cc2638bc3a",
+      "bytes": 1576802,
+      "candidates": [
+        "mathbench-test-GLM-Z1-9B-0414-20251019_064121.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/mathbench/test/Intern-S1-mini/mathbench-test-Intern-S1-mini-20251019_064117.json",
+      "sha256": "fc165cf3f4915621e5355c7590935434f063a4eeab53bf66df86014e48e1a8ad",
+      "bytes": 6869311,
+      "candidates": [
+        "mathbench-test-Intern-S1-mini-20251019_064117.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/mathbench/test/Llama-3.1-8B-Instruct/mathbench-test-Llama-3.1-8B-Instruct-20251019_064116.json",
+      "sha256": "dcbe34bdaa86b301afc25fa945b77980d4905f73ee54b35d40a33102f001371c",
+      "bytes": 1341788,
+      "candidates": [
+        "mathbench-test-Llama-3.1-8B-Instruct-20251019_064116.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/mathbench/test/Llama-3.1-8B-UltraMedical/mathbench-test-Llama-3.1-8B-UltraMedical-20251019_064116.json",
+      "sha256": "10fece54c0b5e67db087bfe5b24e26aed2361900b5c6bfa28c8effe0eb156c87",
+      "bytes": 620667,
+      "candidates": [
+        "mathbench-test-Llama-3.1-8B-UltraMedical-20251019_064116.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/mathbench/test/Llama-3.1-Nemotron-Nano-8B-v1/mathbench-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064118.json",
+      "sha256": "4371f5855af7ca1aa8d39ed17d3ff37fcdd56e7d7f56018c8822095e10eab3c6",
+      "bytes": 949164,
+      "candidates": [
+        "mathbench-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064118.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/mathbench/test/MiMo-7B-RL-0530/mathbench-test-MiMo-7B-RL-0530-20251019_064123.json",
+      "sha256": "bb0f672d873a3061aebdd11b962c2db1c4624d63d4566f013b1428781b9174e3",
+      "bytes": 1085215,
+      "candidates": [
+        "mathbench-test-MiMo-7B-RL-0530-20251019_064123.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/mathbench/test/MiniCPM4.1-8B/mathbench-test-MiniCPM4.1-8B-20251019_064122.json",
+      "sha256": "e882d0262efabdac3c0ac39d1c8474e0208c5f5d31455f81902b2ee9bb2950b6",
+      "bytes": 2724537,
+      "candidates": [
+        "mathbench-test-MiniCPM4.1-8B-20251019_064122.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/mathbench/test/NVIDIA-Nemotron-Nano-9B-v2/mathbench-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064119.json",
+      "sha256": "db0475dabb9473d47b472a59a520678c27dabad4024a59de9e4935f4e3efd2cb",
+      "bytes": 1556883,
+      "candidates": [
+        "mathbench-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064119.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/mathbench/test/OpenThinker3-7B/mathbench-test-OpenThinker3-7B-20251019_064123.json",
+      "sha256": "a4532f6b486fd1c2117f6edf741cd95d14f867aaf24dab9b7f8b9dfb46e8635e",
+      "bytes": 5545778,
+      "candidates": [
+        "mathbench-test-OpenThinker3-7B-20251019_064123.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/mathbench/test/Qwen2.5-Coder-7B-Instruct/mathbench-test-Qwen2.5-Coder-7B-Instruct-20251019_064124.json",
+      "sha256": "bc18b5ae0192f76e89de50b703e25fa6a25acf43725101bb5d6682d81b1fd4f2",
+      "bytes": 516750,
+      "candidates": [
+        "mathbench-test-Qwen2.5-Coder-7B-Instruct-20251019_064124.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/mathbench/test/Qwen3-8B/mathbench-test-Qwen3-8B-20251019_064117.json",
+      "sha256": "56f4a96db7dc69223cb933ad4a3cb9ffdc0ba43ddb06d14c51b5c868287eee54",
+      "bytes": 2048918,
+      "candidates": [
+        "mathbench-test-Qwen3-8B-20251019_064117.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/mathbench/test/cogito-v1-preview-llama-8B/mathbench-test-cogito-v1-preview-llama-8B-20251019_064118.json",
+      "sha256": "bda065997e71f2e813a5b886d94e00a075abd3fd92d4c425be949133f900adcd",
+      "bytes": 328292,
+      "candidates": [
+        "mathbench-test-cogito-v1-preview-llama-8B-20251019_064118.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/mathbench/test/gemma-2-9b-it/mathbench-test-gemma-2-9b-it-20251019_064116.json",
+      "sha256": "4e9b76e351f643d96b5c668ecbdf2957e349006dbf9839f55832830c7d8d34d3",
+      "bytes": 303102,
+      "candidates": [
+        "mathbench-test-gemma-2-9b-it-20251019_064116.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/mathbench/test/glm-4-9b-chat/mathbench-test-glm-4-9b-chat-20251019_064118.json",
+      "sha256": "460c8dace906fde959c4ae4818995ddb5d7fe7c0697955e7d2fff16f5f7edb36",
+      "bytes": 1737969,
+      "candidates": [
+        "mathbench-test-glm-4-9b-chat-20251019_064118.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/mathbench/test/granite-3.3-8b-instruct/mathbench-test-granite-3.3-8b-instruct-20251019_064119.json",
+      "sha256": "04669d18c2f9f3d3228c7c10d70f77cc11865621ffa837632239c39f06fb0ddc",
+      "bytes": 798878,
+      "candidates": [
+        "mathbench-test-granite-3.3-8b-instruct-20251019_064119.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mathbench",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/mathbench/test/internlm3-8b-instruct/mathbench-test-internlm3-8b-instruct-20251019_064120.json",
+      "sha256": "0b7ddff28f432784717c59586c1be9ea51fa206863e566d46a441d05fda941a6",
+      "bytes": 907314,
+      "candidates": [
+        "mathbench-test-internlm3-8b-instruct-20251019_064120.json"
+      ],
+      "ascending_index": true,
+      "matched": 150,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/mbpp/test/DeepHermes-3-Llama-3-8B-Preview/mbpp-test-DeepHermes-3-Llama-3-8B-Preview-20251005_103136.json",
+      "sha256": "57d404201db4fa6d76edce1ba031d692021be4ff07ae7a9ef8facb7202a4a385",
+      "bytes": 1547892,
+      "candidates": [
+        "mbpp-test-DeepHermes-3-Llama-3-8B-Preview-20251005_103136.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/mbpp/test/DeepSeek-R1-0528-Qwen3-8B/mbpp-test-DeepSeek-R1-0528-Qwen3-8B-20251004_235947.json",
+      "sha256": "3d8e6559ee5ec4feebdbaf23c6cab1ea9434c3b557e37111e3ac296c8ca46f6b",
+      "bytes": 17021470,
+      "candidates": [
+        "mbpp-test-DeepSeek-R1-0528-Qwen3-8B-20251004_235947.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/mbpp/test/DeepSeek-R1-Distill-Qwen-7B/mbpp-test-DeepSeek-R1-Distill-Qwen-7B-20250920_132403.json",
+      "sha256": "09b9293d4ce3da439b3edf6b8a21ed1c5c2eeaa1420be119fb1a76d4f591898d",
+      "bytes": 19833505,
+      "candidates": [
+        "mbpp-test-DeepSeek-R1-Distill-Qwen-7B-20250920_132403.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/mbpp/test/Fin-R1/mbpp-test-Fin-R1-20250916_115938.json",
+      "sha256": "3ef0f91d637d5e78d95a56f86ca389247731aa81df1718ae76b18adc7cdf9d9c",
+      "bytes": 4139117,
+      "candidates": [
+        "mbpp-test-Fin-R1-20250916_115938.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/mbpp/test/GLM-Z1-9B-0414/mbpp-test-GLM-Z1-9B-0414-20251006_234626.json",
+      "sha256": "1b912496944b857f01fe343b6f692eded03706b3f4227ee4030115c32388c937",
+      "bytes": 29960413,
+      "candidates": [
+        "mbpp-test-GLM-Z1-9B-0414-20251006_234626.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/mbpp/test/Intern-S1-mini/mbpp-test-Intern-S1-mini-20250923_084852.json",
+      "sha256": "456b9949b3769353a22b5a0d729c27aefd31b0c9627db5dfaf830e34543cc0d6",
+      "bytes": 66635713,
+      "candidates": [
+        "mbpp-test-Intern-S1-mini-20250923_084852.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/mbpp/test/Llama-3.1-8B-Instruct/mbpp-test-Llama-3.1-8B-Instruct-20250917_110632.json",
+      "sha256": "16cbd064341237ee7c3e3c4e1915228823ed466c82c69c92254e49d052fcebc3",
+      "bytes": 3347148,
+      "candidates": [
+        "mbpp-test-Llama-3.1-8B-Instruct-20250917_110632.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/mbpp/test/Llama-3.1-8B-UltraMedical/mbpp-test-Llama-3.1-8B-UltraMedical-20251011_053021.json",
+      "sha256": "3a2b22badbba04332c475c34d3e03b3797638361a460bcbcbe44aca5d7304b7e",
+      "bytes": 3275676,
+      "candidates": [
+        "mbpp-test-Llama-3.1-8B-UltraMedical-20251011_053021.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/mbpp/test/Llama-3.1-Nemotron-Nano-8B-v1/mbpp-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_131353.json",
+      "sha256": "5a70161be5279881d5031081d327d72b06e51e1259878e0fbc8333a31c5d1c14",
+      "bytes": 11705607,
+      "candidates": [
+        "mbpp-test-Llama-3.1-Nemotron-Nano-8B-v1-20250930_131353.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/mbpp/test/MiMo-7B-RL-0530/mbpp-test-MiMo-7B-RL-0530-20251008_173325.json",
+      "sha256": "21ac10bccd7458fdef13a9f5489a13b3a2624f22c0e8bdced840a9e09d91e277",
+      "bytes": 8126317,
+      "candidates": [
+        "mbpp-test-MiMo-7B-RL-0530-20251008_173325.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/mbpp/test/MiniCPM4.1-8B/mbpp-test-MiniCPM4.1-8B-20251008_122817.json",
+      "sha256": "89770ba92a360daa81e32aae5010f96ef9f4e961026c691581ee91680d2962f7",
+      "bytes": 18402882,
+      "candidates": [
+        "mbpp-test-MiniCPM4.1-8B-20251008_122817.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/mbpp/test/NVIDIA-Nemotron-Nano-9B-v2/mbpp-test-NVIDIA-Nemotron-Nano-9B-v2-20251010_130619.json",
+      "sha256": "bf610241a79c3c2e0d4778a03565705533f99d655c855ff3290acdfdbd28e204",
+      "bytes": 18360419,
+      "candidates": [
+        "mbpp-test-NVIDIA-Nemotron-Nano-9B-v2-20251010_130619.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/mbpp/test/OpenThinker3-7B/mbpp-test-OpenThinker3-7B-20251009_111444.json",
+      "sha256": "2a640116a021b19070cef3a74ed5ced5d3c457eefd8ddc452ff7a47471670af0",
+      "bytes": 31490743,
+      "candidates": [
+        "mbpp-test-OpenThinker3-7B-20251009_111444.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/mbpp/test/Qwen2.5-Coder-7B-Instruct/mbpp-test-Qwen2.5-Coder-7B-Instruct-20251012_043950.json",
+      "sha256": "e80e9a5a4b83602d9731f3d6cc5de7395688f7e1e8070bdce243d9cbbabb11ed",
+      "bytes": 2583506,
+      "candidates": [
+        "mbpp-test-Qwen2.5-Coder-7B-Instruct-20251012_043950.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/mbpp/test/Qwen3-8B/mbpp-test-Qwen3-8B-20250919_132029.json",
+      "sha256": "f47f9a07c8dac457ff4ab4d6f00628ac642a73c7ca657c06ac275e2e83d44da4",
+      "bytes": 23006804,
+      "candidates": [
+        "mbpp-test-Qwen3-8B-20250919_132029.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/mbpp/test/cogito-v1-preview-llama-8B/mbpp-test-cogito-v1-preview-llama-8B-20251004_071056.json",
+      "sha256": "5ba27011593ba6997de1dc17519eb7d75011c4fee45b8a68556e31f6b0af9bd6",
+      "bytes": 3242131,
+      "candidates": [
+        "mbpp-test-cogito-v1-preview-llama-8B-20251004_071056.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/mbpp/test/gemma-2-9b-it/mbpp-test-gemma-2-9b-it-20250916_132535.json",
+      "sha256": "b8c940dfc65f88b3019ef4e378296db882f89173d5e0b20a65b73a11ec30af6f",
+      "bytes": 3283175,
+      "candidates": [
+        "mbpp-test-gemma-2-9b-it-20250916_132535.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/mbpp/test/glm-4-9b-chat/mbpp-test-glm-4-9b-chat-20251004_040903.json",
+      "sha256": "df4c89be7228e26d660b7eab04a2f58bbcc888effe9988c3417fa576588746fe",
+      "bytes": 2579810,
+      "candidates": [
+        "mbpp-test-glm-4-9b-chat-20251004_040903.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/mbpp/test/granite-3.3-8b-instruct/mbpp-test-granite-3.3-8b-instruct-20251005_071328.json",
+      "sha256": "296df5c0cb1d1ba814dbc5311fe3951371e012f82ca316ee76201d3e2d91c1b9",
+      "bytes": 2366598,
+      "candidates": [
+        "mbpp-test-granite-3.3-8b-instruct-20251005_071328.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mbpp",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/mbpp/test/internlm3-8b-instruct/mbpp-test-internlm3-8b-instruct-20251006_151307.json",
+      "sha256": "6bfa20e22821700f16d5997d6159622869fee043674c8d19a00adaf0650261e0",
+      "bytes": 1584077,
+      "candidates": [
+        "mbpp-test-internlm3-8b-instruct-20251006_151307.json"
+      ],
+      "ascending_index": true,
+      "matched": 974,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/medqa/test/DeepHermes-3-Llama-3-8B-Preview/medqa-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064143.json",
+      "sha256": "85c856895f805ce721bfe57a9c253a390003edb6498ce102eba298f9b758b84a",
+      "bytes": 4402303,
+      "candidates": [
+        "medqa-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064143.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/medqa/test/DeepSeek-R1-0528-Qwen3-8B/medqa-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064141.json",
+      "sha256": "6ad14d6a267fcf05213186e1013ed521bb7b5bf011a18b3ba777e140b21b80ad",
+      "bytes": 14804310,
+      "candidates": [
+        "medqa-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064141.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/medqa/test/DeepSeek-R1-Distill-Qwen-7B/medqa-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064134.json",
+      "sha256": "14d0f396a436d75187859f36ee8adab56baf83f52b6e82f12f4f6186698d3e37",
+      "bytes": 29323924,
+      "candidates": [
+        "medqa-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064134.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/medqa/test/Fin-R1/medqa-test-Fin-R1-20251019_064125.json",
+      "sha256": "5bb8debeb3b3bc35e955164bd6503e77eaa47e5c2f8de58b1c3f453665c3d9af",
+      "bytes": 8624460,
+      "candidates": [
+        "medqa-test-Fin-R1-20251019_064125.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/medqa/test/GLM-Z1-9B-0414/medqa-test-GLM-Z1-9B-0414-20251019_064147.json",
+      "sha256": "b3adb8ef11087d12c48ae447a3be1f7aed6eb762e8caad60e2141ea22f0d4faa",
+      "bytes": 13631038,
+      "candidates": [
+        "medqa-test-GLM-Z1-9B-0414-20251019_064147.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/medqa/test/Intern-S1-mini/medqa-test-Intern-S1-mini-20251019_064133.json",
+      "sha256": "8e4069db3e4140aca4c4099a96863ea8bfd97b5c95e91b3ef424205b936172bc",
+      "bytes": 48050287,
+      "candidates": [
+        "medqa-test-Intern-S1-mini-20251019_064133.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/medqa/test/Llama-3.1-8B-Instruct/medqa-test-Llama-3.1-8B-Instruct-20251019_064129.json",
+      "sha256": "67be7606dae0139978bdfe6b07aa76df3f61445f3ca61fb388df819c11d11b0d",
+      "bytes": 5748344,
+      "candidates": [
+        "medqa-test-Llama-3.1-8B-Instruct-20251019_064129.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/medqa/test/Llama-3.1-8B-UltraMedical/medqa-test-Llama-3.1-8B-UltraMedical-20251019_064128.json",
+      "sha256": "1a3ba6f6a82b8d1a09e5c04ae390ce033a2fd3574dbbe1823dae37ea3939f295",
+      "bytes": 5384244,
+      "candidates": [
+        "medqa-test-Llama-3.1-8B-UltraMedical-20251019_064128.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/medqa/test/Llama-3.1-Nemotron-Nano-8B-v1/medqa-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064136.json",
+      "sha256": "30f966373c11caa96ec7d4dd37b55bc8dc0ed1292352d1e8afa383521dc3a222",
+      "bytes": 8174359,
+      "candidates": [
+        "medqa-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064136.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/medqa/test/MiMo-7B-RL-0530/medqa-test-MiMo-7B-RL-0530-20251019_064149.json",
+      "sha256": "37c84dce20713a150fbbfb4d2fa83d8902d8c3f89944569c3d36ac5f168b78b7",
+      "bytes": 12773528,
+      "candidates": [
+        "medqa-test-MiMo-7B-RL-0530-20251019_064149.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/medqa/test/MiniCPM4.1-8B/medqa-test-MiniCPM4.1-8B-20251019_064148.json",
+      "sha256": "8839596e15aa07271dfa9609ef54f6a9f5a5d993bac5914150282678658f8d46",
+      "bytes": 17063201,
+      "candidates": [
+        "medqa-test-MiniCPM4.1-8B-20251019_064148.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/medqa/test/NVIDIA-Nemotron-Nano-9B-v2/medqa-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064144.json",
+      "sha256": "77070fb30c299e3a578a4e1da7c4e5d8e3223b4b244248ba72525ded87bb30a4",
+      "bytes": 10100681,
+      "candidates": [
+        "medqa-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064144.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/medqa/test/OpenThinker3-7B/medqa-test-OpenThinker3-7B-20251019_064151.json",
+      "sha256": "8a9fd4dc8890bb31c14daad9eb5d948ada305743a23d1672eae1007af588f327",
+      "bytes": 28132180,
+      "candidates": [
+        "medqa-test-OpenThinker3-7B-20251019_064151.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/medqa/test/Qwen2.5-Coder-7B-Instruct/medqa-test-Qwen2.5-Coder-7B-Instruct-20251019_064152.json",
+      "sha256": "4155bc03adac90d7503042ce5b5dfe7344e4ed45446eec1c34c25726b7dd1f27",
+      "bytes": 4822552,
+      "candidates": [
+        "medqa-test-Qwen2.5-Coder-7B-Instruct-20251019_064152.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/medqa/test/Qwen3-8B/medqa-test-Qwen3-8B-20251019_064130.json",
+      "sha256": "7ef0e8ebdde416cc257740facb7874aa40a6a6d2ed5a3850ee8c3177748ec795",
+      "bytes": 11760860,
+      "candidates": [
+        "medqa-test-Qwen3-8B-20251019_064130.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/medqa/test/cogito-v1-preview-llama-8B/medqa-test-cogito-v1-preview-llama-8B-20251019_064139.json",
+      "sha256": "c974b0914fa2c815eff28c4aa65fa4ea0674de53405fe06d531de661f4bf0b70",
+      "bytes": 3938331,
+      "candidates": [
+        "medqa-test-cogito-v1-preview-llama-8B-20251019_064139.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/medqa/test/gemma-2-9b-it/medqa-test-gemma-2-9b-it-20251019_064126.json",
+      "sha256": "354c31fd39d54dad7045bae691be344e25c32038bc1c3f834878c1f4355cc862",
+      "bytes": 3990065,
+      "candidates": [
+        "medqa-test-gemma-2-9b-it-20251019_064126.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/medqa/test/glm-4-9b-chat/medqa-test-glm-4-9b-chat-20251019_064137.json",
+      "sha256": "624ac8d06935099ba50a74d0162d1b6003aa6a0de04111c32495683c8f4bc6a5",
+      "bytes": 4747304,
+      "candidates": [
+        "medqa-test-glm-4-9b-chat-20251019_064137.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/medqa/test/granite-3.3-8b-instruct/medqa-test-granite-3.3-8b-instruct-20251019_064140.json",
+      "sha256": "a7f06e949feac22291c3d7e9568cdd9a538bd10c00a13448c5ea3d9a23f10168",
+      "bytes": 4684888,
+      "candidates": [
+        "medqa-test-granite-3.3-8b-instruct-20251019_064140.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "medqa",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/medqa/test/internlm3-8b-instruct/medqa-test-internlm3-8b-instruct-20251019_064145.json",
+      "sha256": "cee9047ac6ce35304fc65351ab10f6861ed219cd57c92e443adccf7c418f5c37",
+      "bytes": 5878544,
+      "candidates": [
+        "medqa-test-internlm3-8b-instruct-20251019_064145.json"
+      ],
+      "ascending_index": true,
+      "matched": 1273,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/meld/test/DeepHermes-3-Llama-3-8B-Preview/meld-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064229.json",
+      "sha256": "191e196aba91c88ebbdd955f4c1f81e0e8a8adcac2d22546e9e083978d7ac405",
+      "bytes": 3668111,
+      "candidates": [
+        "meld-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064229.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/meld/test/DeepSeek-R1-0528-Qwen3-8B/meld-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064225.json",
+      "sha256": "461d5dd6dc0baae430e09c2c1cb3f016e6397fe9bde7e35b5310f8709d38f5dd",
+      "bytes": 13017392,
+      "candidates": [
+        "meld-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064225.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/meld/test/DeepSeek-R1-Distill-Qwen-7B/meld-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064202.json",
+      "sha256": "5d4ac01e02e950983be26b8e914fcf502954ecb1cc439837b22400cfa761ac92",
+      "bytes": 12029873,
+      "candidates": [
+        "meld-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064202.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/meld/test/Fin-R1/meld-test-Fin-R1-20251019_064154.json",
+      "sha256": "45c92ae0e2c2dc6fa8dca66a5c6e940df8eee27ee065020a1461c1c6beb420ea",
+      "bytes": 7007786,
+      "candidates": [
+        "meld-test-Fin-R1-20251019_064154.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/meld/test/GLM-Z1-9B-0414/meld-test-GLM-Z1-9B-0414-20251019_064234.json",
+      "sha256": "2973ecf9279172c294d9e3f997c4aec59530eadf1343f438e20cd127903611e0",
+      "bytes": 7117152,
+      "candidates": [
+        "meld-test-GLM-Z1-9B-0414-20251019_064234.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/meld/test/Intern-S1-mini/meld-test-Intern-S1-mini-20251019_064201.json",
+      "sha256": "8ed2201431ca0d2fd7a1693b372adee2d464826f8634f8137b80fa196ea265e6",
+      "bytes": 9673610,
+      "candidates": [
+        "meld-test-Intern-S1-mini-20251019_064201.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/meld/test/Llama-3.1-8B-Instruct/meld-test-Llama-3.1-8B-Instruct-20251019_064158.json",
+      "sha256": "3ce2685064343d35e5bf21e7da2b42730923acd7162c019f9a3d55c4acdeea12",
+      "bytes": 4700130,
+      "candidates": [
+        "meld-test-Llama-3.1-8B-Instruct-20251019_064158.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/meld/test/Llama-3.1-8B-UltraMedical/meld-test-Llama-3.1-8B-UltraMedical-20251019_064157.json",
+      "sha256": "028ed6c66f5051990149f5b5ae2d56704874447092a66a58fa9b97bb38738b41",
+      "bytes": 5535774,
+      "candidates": [
+        "meld-test-Llama-3.1-8B-UltraMedical-20251019_064157.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/meld/test/Llama-3.1-Nemotron-Nano-8B-v1/meld-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064204.json",
+      "sha256": "f32054eb4b96bb5b3612ec5e56276534ca41b9e33d5b03cc4c0ba96e311cc276",
+      "bytes": 6140911,
+      "candidates": [
+        "meld-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064204.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/meld/test/MiMo-7B-RL-0530/meld-test-MiMo-7B-RL-0530-20251019_064237.json",
+      "sha256": "8fac1b56136e97320519ea437a4b9302647ac69e381a1ad57d0514418e772456",
+      "bytes": 9338602,
+      "candidates": [
+        "meld-test-MiMo-7B-RL-0530-20251019_064237.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/meld/test/MiniCPM4.1-8B/meld-test-MiniCPM4.1-8B-20251019_064235.json",
+      "sha256": "43f0354d3408731869d7cea6cd0c2dda603b279612f2c29731d52c15990db2b9",
+      "bytes": 14714131,
+      "candidates": [
+        "meld-test-MiniCPM4.1-8B-20251019_064235.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/meld/test/NVIDIA-Nemotron-Nano-9B-v2/meld-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064231.json",
+      "sha256": "4b63f9c0484214e991a2359edd17f4ca9b82f8b6336fd9d00b5b9875e222e43c",
+      "bytes": 6238295,
+      "candidates": [
+        "meld-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064231.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/meld/test/OpenThinker3-7B/meld-test-OpenThinker3-7B-20251019_064238.json",
+      "sha256": "b2982b8936f5316d3e37f7c5b169a3db2d0129709db0890ff9052d3213ed4317",
+      "bytes": 30318083,
+      "candidates": [
+        "meld-test-OpenThinker3-7B-20251019_064238.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/meld/test/Qwen2.5-Coder-7B-Instruct/meld-test-Qwen2.5-Coder-7B-Instruct-20251019_064240.json",
+      "sha256": "afe054146278afea456f2177397e889146f812c62dadef1c2f87717f1fefb8c1",
+      "bytes": 4142836,
+      "candidates": [
+        "meld-test-Qwen2.5-Coder-7B-Instruct-20251019_064240.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/meld/test/Qwen3-8B/meld-test-Qwen3-8B-20251019_064159.json",
+      "sha256": "10908aa0947d59343cf8f9bdbe24578a1a2739e5b5cf9615b3fc7a02db7bc246",
+      "bytes": 8450588,
+      "candidates": [
+        "meld-test-Qwen3-8B-20251019_064159.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/meld/test/cogito-v1-preview-llama-8B/meld-test-cogito-v1-preview-llama-8B-20251019_064213.json",
+      "sha256": "297909ab244fd922b4e4dd19ae04523cc8075124f9f2bc25de3421f66c8f67ac",
+      "bytes": 3730753,
+      "candidates": [
+        "meld-test-cogito-v1-preview-llama-8B-20251019_064213.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/meld/test/gemma-2-9b-it/meld-test-gemma-2-9b-it-20251019_064155.json",
+      "sha256": "e550cb23d7edbee2ee58ee2613cd10d380f2cfa94af45499494e86dbc09c5869",
+      "bytes": 3386088,
+      "candidates": [
+        "meld-test-gemma-2-9b-it-20251019_064155.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/meld/test/glm-4-9b-chat/meld-test-glm-4-9b-chat-20251019_064209.json",
+      "sha256": "6354e44ce549a9224ef86d7a4e45809320956a87ff238ab1a0512a4f3d4da981",
+      "bytes": 3586745,
+      "candidates": [
+        "meld-test-glm-4-9b-chat-20251019_064209.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/meld/test/granite-3.3-8b-instruct/meld-test-granite-3.3-8b-instruct-20251019_064219.json",
+      "sha256": "1521a8e97fcd6e0fa705e9fb7155453e648549b2c2c444c101f93d6e3c051c00",
+      "bytes": 3133844,
+      "candidates": [
+        "meld-test-granite-3.3-8b-instruct-20251019_064219.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "meld",
+      "split": "test",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/meld/test/internlm3-8b-instruct/meld-test-internlm3-8b-instruct-20251019_064232.json",
+      "sha256": "a663d51bd2cb5f95246b99d266ab8d673557c5d07af36d4a51e8f2afe6975728",
+      "bytes": 5093965,
+      "candidates": [
+        "meld-test-internlm3-8b-instruct-20251019_064232.json"
+      ],
+      "ascending_index": true,
+      "matched": 1232,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "DeepHermes-3-Llama-3-8B-Preview",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/DeepHermes-3-Llama-3-8B-Preview/mmlupro-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064257.json",
+      "sha256": "f627578fdf2555e2889faf5a16a8e2117897fa8c16f2c25403b7e6268f320499",
+      "bytes": 4120674,
+      "candidates": [
+        "mmlupro-test-DeepHermes-3-Llama-3-8B-Preview-20251019_064257.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "DeepSeek-R1-0528-Qwen3-8B",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/DeepSeek-R1-0528-Qwen3-8B/mmlupro-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064256.json",
+      "sha256": "e85ed2d240be89474416240344fe4c425546b6895de2f5ac92e25332550e147c",
+      "bytes": 15206800,
+      "candidates": [
+        "mmlupro-test-DeepSeek-R1-0528-Qwen3-8B-20251019_064256.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "DeepSeek-R1-Distill-Qwen-7B",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/DeepSeek-R1-Distill-Qwen-7B/mmlupro-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064249.json",
+      "sha256": "f5e35a0062573a04553967cc66fea4a266319398ead34bee6cceca05fae42cff",
+      "bytes": 21160150,
+      "candidates": [
+        "mmlupro-test-DeepSeek-R1-Distill-Qwen-7B-20251019_064249.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "Fin-R1",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/Fin-R1/mmlupro-test-Fin-R1-20251019_064241.json",
+      "sha256": "b1742d3f10b9428a6d07d87a067e391b079c76d1c3518692afe42c9fed3f1dfb",
+      "bytes": 9106040,
+      "candidates": [
+        "mmlupro-test-Fin-R1-20251019_064241.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "GLM-Z1-9B-0414",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/GLM-Z1-9B-0414/mmlupro-test-GLM-Z1-9B-0414-20251019_064300.json",
+      "sha256": "1f039f2144c62ee6e2826989bf089c9a9a6365206c58895e8d8573dff94509cf",
+      "bytes": 14477818,
+      "candidates": [
+        "mmlupro-test-GLM-Z1-9B-0414-20251019_064300.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "Intern-S1-mini",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/Intern-S1-mini/mmlupro-test-Intern-S1-mini-20251019_064248.json",
+      "sha256": "8fcc250637dcd6a240f11ae945258e42c4612c6c66cf1a2347a931794ec9cc6b",
+      "bytes": 46612984,
+      "candidates": [
+        "mmlupro-test-Intern-S1-mini-20251019_064248.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "Llama-3.1-8B-Instruct",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/Llama-3.1-8B-Instruct/mmlupro-test-Llama-3.1-8B-Instruct-20251019_064244.json",
+      "sha256": "6d13dbf339b0c3b741a54c17435f76410dc91aac9fc08e9b8fbef0583d3ac2f5",
+      "bytes": 5831151,
+      "candidates": [
+        "mmlupro-test-Llama-3.1-8B-Instruct-20251019_064244.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "Llama-3.1-8B-UltraMedical",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/Llama-3.1-8B-UltraMedical/mmlupro-test-Llama-3.1-8B-UltraMedical-20251019_064243.json",
+      "sha256": "77bba28c511b286ffef7f7bcb32c00ac72d06f2dbd86108458e831b29504a2c7",
+      "bytes": 4165583,
+      "candidates": [
+        "mmlupro-test-Llama-3.1-8B-UltraMedical-20251019_064243.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "Llama-3.1-Nemotron-Nano-8B-v1",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/Llama-3.1-Nemotron-Nano-8B-v1/mmlupro-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064251.json",
+      "sha256": "03fc42a1b63cb303e6ac497ac8c912e772fe8a95f9ac6665ef7e25ce08ebea53",
+      "bytes": 8236236,
+      "candidates": [
+        "mmlupro-test-Llama-3.1-Nemotron-Nano-8B-v1-20251019_064251.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "MiMo-7B-RL-0530",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/MiMo-7B-RL-0530/mmlupro-test-MiMo-7B-RL-0530-20251019_064303.json",
+      "sha256": "b944e7b1a28344c23590e35479648dc820da80e942cfeb886a8e60bb95c852f4",
+      "bytes": 8666361,
+      "candidates": [
+        "mmlupro-test-MiMo-7B-RL-0530-20251019_064303.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "MiniCPM4.1-8B",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/MiniCPM4.1-8B/mmlupro-test-MiniCPM4.1-8B-20251019_064302.json",
+      "sha256": "4a3a95d2d8293cd5fa8075418875b02e1a6fa9b7126d8ce83bf6ce2278d61ed7",
+      "bytes": 16260630,
+      "candidates": [
+        "mmlupro-test-MiniCPM4.1-8B-20251019_064302.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "NVIDIA-Nemotron-Nano-9B-v2",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/NVIDIA-Nemotron-Nano-9B-v2/mmlupro-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064258.json",
+      "sha256": "b76f272a51201c8b724fc0ea4ea452a104c37ba347f85fec3e933188a071b0e7",
+      "bytes": 11482804,
+      "candidates": [
+        "mmlupro-test-NVIDIA-Nemotron-Nano-9B-v2-20251019_064258.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "OpenThinker3-7B",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/OpenThinker3-7B/mmlupro-test-OpenThinker3-7B-20251019_064305.json",
+      "sha256": "18601d4dbc2ed0639832b44635496375dcfa41ef7d040ca4ed0eba97b2eca14a",
+      "bytes": 35094160,
+      "candidates": [
+        "mmlupro-test-OpenThinker3-7B-20251019_064305.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "Qwen2.5-Coder-7B-Instruct",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/Qwen2.5-Coder-7B-Instruct/mmlupro-test-Qwen2.5-Coder-7B-Instruct-20251019_064306.json",
+      "sha256": "079bd3dc7f929e64ce3c943abb941f1f95b6ee2d8c9195062e2c2aa91a27b4bc",
+      "bytes": 3321611,
+      "candidates": [
+        "mmlupro-test-Qwen2.5-Coder-7B-Instruct-20251019_064306.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "Qwen3-8B",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/Qwen3-8B/mmlupro-test-Qwen3-8B-20251019_064245.json",
+      "sha256": "c7a4219859615ffefef13ff8894ee85abea4e0a032b9129a6bac42b2880a6056",
+      "bytes": 14257091,
+      "candidates": [
+        "mmlupro-test-Qwen3-8B-20251019_064245.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "cogito-v1-preview-llama-8B",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/cogito-v1-preview-llama-8B/mmlupro-test-cogito-v1-preview-llama-8B-20251019_064253.json",
+      "sha256": "680e257da0ddf16a2f6c98ab2970c38bfcd8e1a49f08f4afa126ce8bcdbb80da",
+      "bytes": 2656386,
+      "candidates": [
+        "mmlupro-test-cogito-v1-preview-llama-8B-20251019_064253.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "gemma-2-9b-it",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/gemma-2-9b-it/mmlupro-test-gemma-2-9b-it-20251019_064242.json",
+      "sha256": "5a33f25ace28bef5b8f310c10083cd8fce0a31f3ce921179f6b999570f10b873",
+      "bytes": 2262284,
+      "candidates": [
+        "mmlupro-test-gemma-2-9b-it-20251019_064242.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "glm-4-9b-chat",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/glm-4-9b-chat/mmlupro-test-glm-4-9b-chat-20251019_064252.json",
+      "sha256": "109b59b3cdd048f96424609da1b99c941cf442e81a2c112e40cab56801b78fae",
+      "bytes": 5895097,
+      "candidates": [
+        "mmlupro-test-glm-4-9b-chat-20251019_064252.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "granite-3.3-8b-instruct",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/granite-3.3-8b-instruct/mmlupro-test-granite-3.3-8b-instruct-20251019_064254.json",
+      "sha256": "4de60a285a6935dcf1c54497c9cee6c6eb2731e63192d1077697782570ead40e",
+      "bytes": 3468249,
+      "candidates": [
+        "mmlupro-test-granite-3.3-8b-instruct-20251019_064254.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    },
+    {
+      "dataset": "mmlupro",
+      "split": "test_1000",
+      "model": "internlm3-8b-instruct",
+      "path": "data/llmrouterbench/bench/mmlupro/test_1000/internlm3-8b-instruct/mmlupro-test-internlm3-8b-instruct-20251019_064259.json",
+      "sha256": "f20e9b7606fa1e7ffe91e311146ecb9edd27ef2e08916c73d6b491f80c9dbe2e",
+      "bytes": 4897000,
+      "candidates": [
+        "mmlupro-test-internlm3-8b-instruct-20251019_064259.json"
+      ],
+      "ascending_index": true,
+      "matched": 1001,
+      "score_mismatch": 0
+    }
+  ],
+  "inputs": "724f578edb64b3b9d61447b287595ba7584b4b916ea8dd624b867c6c1e7f34e0",
+  "git": {
+    "commit": "780e0e0aa5298af251ed36495360e83cd0c0a9e8",
+    "dirty": false,
+    "dirty_scope": "tracked files only, captured at start; untracked paths are listed separately",
+    "tracked_changes": [],
+    "untracked": [
+      "thesis/experiments/08_baseline_routers/results/run_info_texts.json",
+      "thesis/experiments/08_baseline_routers/results/texts_manifest.json"
+    ]
+  },
+  "written_utc": "2026-11-24T21:23:35.937726+00:00",
+  "rule": "per (dataset, split, model): the latest non-demo result file by filename timestamp (benchmark BaselineDataLoader); every score equals the E07 outcome matrix; records in ascending index order in every file"
+}

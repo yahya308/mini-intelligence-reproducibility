@@ -1,0 +1,55 @@
+[smoke] 12653 rows from bench, GPU NVIDIA GeForce RTX 4070 Laptop GPU, amp bf16
+<LOCAL_WORKSPACE>\adaptive-llm-routing\.venv\Lib\site-packages\laya\agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[frozen] extracting view 423 for 160 rows
+[frozen] extracting view full for 160 rows
+[F423] 42: epoch 9, val BCE 0.6594, threshold always_fallback, vs E06-A: not comparable
+[Ffull] 42: epoch 9, val BCE 0.6594, threshold always_fallback
+[F423] wrote probs_F423.npz: 4,139 bytes
+[Ffull] wrote probs_Ffull.npz: 4,139 bytes
+<LOCAL_WORKSPACE>\adaptive-llm-routing\.venv\Lib\site-packages\laya\agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[lr] full lr 1e-05: fit 96, validation 32
+Traceback (most recent call last):
+  File "<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\07_deep_finetune_long_context\run.py", line 771, in <module>
+    main()
+  File "<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\07_deep_finetune_long_context\run.py", line 756, in main
+    return stage_smoke(args)
+           ^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\07_deep_finetune_long_context\run.py", line 686, in stage_smoke
+    selection = stage_lr(env, paths, max_epochs=1, grid=LR_GRIDS[args.deep])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\07_deep_finetune_long_context\run.py", line 444, in stage_lr
+    chosen, results = run_lr_selection(full_labels, part, train_one, grid)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\07_deep_finetune_long_context\run.py", line 394, in run_lr_selection
+    results = {float(lr): train_one(float(lr), fit, valid, masked, allowed) for lr in grid}
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\07_deep_finetune_long_context\run.py", line 430, in train_one
+    result, val_logits = train_deep(router, data, fit, valid, settings, batch_seed=part["seed"], log=log)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\07_deep_finetune_long_context\deep_train.py", line 242, in train_deep
+    scaler.step(optimizer)
+  File "<LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\torch\amp\grad_scaler.py", line 400, in step
+    return optimizer.step(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\torch\optim\lr_scheduler.py", line 166, in wrapper
+    return func.__get__(opt, opt.__class__)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\torch\optim\optimizer.py", line 549, in wrapper
+    out = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\torch\optim\optimizer.py", line 79, in _use_grad
+    ret = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\torch\optim\adam.py", line 248, in step
+    adam(
+  File "<LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\torch\optim\optimizer.py", line 157, in maybe_fallback
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\torch\optim\adam.py", line 970, in adam
+    func(
+  File "<LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\torch\optim\adam.py", line 544, in _single_tensor_adam
+    denom = (exp_avg_sq.sqrt() / bias_correction2_sqrt).add_(eps)
+             ~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 198.00 MiB. GPU 0 has a total capacity of 8.00 GiB of which 136.25 MiB is free. Process 14812 has 17179869184.00 GiB memory in use. Process 2976 has 17179869184.00 GiB memory in use. Process 27748 has 17179869184.00 GiB memory in use. Process 29464 has 17179869184.00 GiB memory in use. Process 11816 has 17179869184.00 GiB memory in use. Process 17928 has 17179869184.00 GiB memory in use. Process 4488 has 17179869184.00 GiB memory in use. Process 17004 has 17179869184.00 GiB memory in use. Process 26524 has 17179869184.00 GiB memory in use. Process 10844 has 17179869184.00 GiB memory in use. Process 17520 has 17179869184.00 GiB memory in use. Process 9956 has 17179869184.00 GiB memory in use. Process 16188 has 17179869184.00 GiB memory in use. Process 740 has 17179869184.00 GiB memory in use. Process 17932 has 17179869184.00 GiB memory in use. Process 21668 has 17179869184.00 GiB memory in use. Process 2200 has 17179869184.00 GiB memory in use. Process 28192 has 17179869184.00 GiB memory in use. Process 23120 has 17179869184.00 GiB memory in use. Process 22188 has 17179869184.00 GiB memory in use. Process 30308 has 17179869184.00 GiB memory in use. Process 24744 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 6.76 GiB allowed; Of the allocated memory 6.14 GiB is allocated by PyTorch, and 453.10 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

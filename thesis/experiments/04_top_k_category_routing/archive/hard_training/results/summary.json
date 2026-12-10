@@ -1,0 +1,797 @@
+{
+  "protocol": {
+    "benchmark": "LLMRouterBench performance",
+    "queries": 11481,
+    "datasets": [
+      "aime",
+      "bbh",
+      "emorynlp",
+      "finqa",
+      "gpqa",
+      "humaneval",
+      "kandk",
+      "korbench",
+      "livecodebench",
+      "math500",
+      "mathbench",
+      "mbpp",
+      "medqa",
+      "meld",
+      "mmlupro"
+    ],
+    "models": [
+      "DeepHermes-3-Llama-3-8B-Preview",
+      "DeepSeek-R1-0528-Qwen3-8B",
+      "DeepSeek-R1-Distill-Qwen-7B",
+      "Fin-R1",
+      "GLM-Z1-9B-0414",
+      "Intern-S1-mini",
+      "Llama-3.1-8B-Instruct",
+      "Llama-3.1-8B-UltraMedical",
+      "Llama-3.1-Nemotron-Nano-8B-v1",
+      "MiMo-7B-RL-0530",
+      "MiniCPM4.1-8B",
+      "NVIDIA-Nemotron-Nano-9B-v2",
+      "OpenThinker3-7B",
+      "Qwen2.5-Coder-7B-Instruct",
+      "Qwen3-8B",
+      "cogito-v1-preview-llama-8B",
+      "gemma-2-9b-it",
+      "glm-4-9b-chat",
+      "granite-3.3-8b-instruct",
+      "internlm3-8b-instruct"
+    ],
+    "categories": [
+      "math",
+      "code",
+      "medical",
+      "finance",
+      "science",
+      "logic",
+      "emotion",
+      "general"
+    ],
+    "split": "split_by_dataset_then_prompt",
+    "train_ratio": 0.7,
+    "split_seeds": [
+      42,
+      999,
+      2024,
+      2025,
+      3407
+    ],
+    "option_orders": [
+      [
+        "math",
+        "code",
+        "medical",
+        "finance",
+        "science",
+        "logic",
+        "emotion",
+        "general"
+      ],
+      [
+        "finance",
+        "emotion",
+        "code",
+        "logic",
+        "general",
+        "math",
+        "science",
+        "medical"
+      ],
+      [
+        "logic",
+        "finance",
+        "science",
+        "code",
+        "medical",
+        "emotion",
+        "general",
+        "math"
+      ]
+    ],
+    "top_k": {
+      "E04-A": 1,
+      "E04-B": 3,
+      "E04-C": 5
+    },
+    "bootstrap_samples": 2000,
+    "e03_verified_test_seed_query_pairs": 17247
+  },
+  "test_split_mean_over_seeds": {
+    "E04-A": {
+      "sample_avg_mean": 0.6768906987001598,
+      "sample_avg_std": 0.007675810768385944,
+      "dataset_avg_mean": 0.6846508430301007
+    },
+    "E04-B": {
+      "sample_avg_mean": 0.6745719421932704,
+      "sample_avg_std": 0.009018052090990155,
+      "dataset_avg_mean": 0.6855401784010511
+    },
+    "E04-C": {
+      "sample_avg_mean": 0.6744559273293386,
+      "sample_avg_std": 0.008320484444931999,
+      "dataset_avg_mean": 0.6858992295209813
+    },
+    "e03_1_hard": {
+      "sample_avg_mean": 0.6768906987001598,
+      "sample_avg_std": 0.007675810768385944,
+      "dataset_avg_mean": 0.6846508430301007
+    },
+    "e03_123_soft_gated": {
+      "sample_avg_mean": 0.673953276508751,
+      "sample_avg_std": 0.00733904826989413,
+      "dataset_avg_mean": 0.6851106752290366
+    }
+  },
+  "test_split_per_seed": {
+    "42": {
+      "train_queries": 8031,
+      "test_queries": 3450,
+      "E04-A": {
+        "sample_avg": 0.6772946859903382,
+        "dataset_avg": 0.6723764029567493
+      },
+      "E04-B": {
+        "sample_avg": 0.6720772946859904,
+        "dataset_avg": 0.6709124055640412
+      },
+      "E04-C": {
+        "sample_avg": 0.6717874396135266,
+        "dataset_avg": 0.6716117458133936
+      },
+      "e03_1_hard": {
+        "sample_avg": 0.6772946859903382,
+        "dataset_avg": 0.6723764029567493
+      },
+      "e03_123_soft_gated": {
+        "sample_avg": 0.6700483091787439,
+        "dataset_avg": 0.6698319503784502
+      }
+    },
+    "999": {
+      "train_queries": 8031,
+      "test_queries": 3450,
+      "E04-A": {
+        "sample_avg": 0.6671497584541063,
+        "dataset_avg": 0.6791331439229658
+      },
+      "E04-B": {
+        "sample_avg": 0.6614492753623188,
+        "dataset_avg": 0.6814148041645623
+      },
+      "E04-C": {
+        "sample_avg": 0.6625120772946861,
+        "dataset_avg": 0.6828381077853393
+      },
+      "e03_1_hard": {
+        "sample_avg": 0.6671497584541063,
+        "dataset_avg": 0.6791331439229658
+      },
+      "e03_123_soft_gated": {
+        "sample_avg": 0.6654106280193236,
+        "dataset_avg": 0.6859826614922263
+      }
+    },
+    "2024": {
+      "train_queries": 8031,
+      "test_queries": 3450,
+      "E04-A": {
+        "sample_avg": 0.6797101449275362,
+        "dataset_avg": 0.6826649327454931
+      },
+      "E04-B": {
+        "sample_avg": 0.6785507246376812,
+        "dataset_avg": 0.6859038143234133
+      },
+      "E04-C": {
+        "sample_avg": 0.6784541062801932,
+        "dataset_avg": 0.6861243630889907
+      },
+      "e03_1_hard": {
+        "sample_avg": 0.6797101449275362,
+        "dataset_avg": 0.6826649327454931
+      },
+      "e03_123_soft_gated": {
+        "sample_avg": 0.6773913043478261,
+        "dataset_avg": 0.684493418575073
+      }
+    },
+    "2025": {
+      "train_queries": 8033,
+      "test_queries": 3448,
+      "E04-A": {
+        "sample_avg": 0.6709203402938902,
+        "dataset_avg": 0.6927220849926898
+      },
+      "E04-B": {
+        "sample_avg": 0.6718870843000773,
+        "dataset_avg": 0.6873480556859393
+      },
+      "E04-C": {
+        "sample_avg": 0.6718870843000773,
+        "dataset_avg": 0.6892655190758685
+      },
+      "e03_1_hard": {
+        "sample_avg": 0.6709203402938902,
+        "dataset_avg": 0.6927220849926898
+      },
+      "e03_123_soft_gated": {
+        "sample_avg": 0.6704369682907967,
+        "dataset_avg": 0.6882699971586858
+      }
+    },
+    "3407": {
+      "train_queries": 8032,
+      "test_queries": 3449,
+      "E04-A": {
+        "sample_avg": 0.6893785638349279,
+        "dataset_avg": 0.6963576505326057
+      },
+      "E04-B": {
+        "sample_avg": 0.6888953319802842,
+        "dataset_avg": 0.7021218122672986
+      },
+      "E04-C": {
+        "sample_avg": 0.68763892915821,
+        "dataset_avg": 0.6996564118413138
+      },
+      "e03_1_hard": {
+        "sample_avg": 0.6893785638349279,
+        "dataset_avg": 0.6963576505326057
+      },
+      "e03_123_soft_gated": {
+        "sample_avg": 0.6864791727070648,
+        "dataset_avg": 0.6969753485407476
+      }
+    }
+  },
+  "comparisons_paired_bootstrap": {
+    "E04-A_minus_e03_1_hard": {
+      "mean_over_seeds": 0.0,
+      "seeds_ci_above_zero": 0,
+      "seeds_ci_below_zero": 0,
+      "per_seed": {
+        "42": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "999": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "2024": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "2025": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "3407": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "E04-A_minus_e03_123_soft_gated": {
+      "mean_over_seeds": 0.0029374221914087372,
+      "seeds_ci_above_zero": 0,
+      "seeds_ci_below_zero": 0,
+      "per_seed": {
+        "42": {
+          "mean": 0.007246376811594202,
+          "ci95": [
+            -0.0006763285024154596,
+            0.014685990338164248
+          ]
+        },
+        "999": {
+          "mean": 0.0017391304347826088,
+          "ci95": [
+            -0.006379227053140096,
+            0.00995169082125604
+          ]
+        },
+        "2024": {
+          "mean": 0.002318840579710145,
+          "ci95": [
+            -0.003091787439613526,
+            0.007055555555555543
+          ]
+        },
+        "2025": {
+          "mean": 0.0004833720030935791,
+          "ci95": [
+            -0.00628383604021655,
+            0.007443928847641144
+          ]
+        },
+        "3407": {
+          "mean": 0.0028993911278631496,
+          "ci95": [
+            -0.0031917463999226827,
+            0.008893882284720196
+          ]
+        }
+      }
+    },
+    "E04-B_minus_e03_1_hard": {
+      "mean_over_seeds": -0.0023187565068894076,
+      "seeds_ci_above_zero": 0,
+      "seeds_ci_below_zero": 0,
+      "per_seed": {
+        "42": {
+          "mean": -0.005217391304347827,
+          "ci95": [
+            -0.011306763285024155,
+            0.0010628019323671498
+          ]
+        },
+        "999": {
+          "mean": -0.00570048309178744,
+          "ci95": [
+            -0.011884057971014493,
+            0.00038888888888887586
+          ]
+        },
+        "2024": {
+          "mean": -0.001159420289855073,
+          "ci95": [
+            -0.005893719806763286,
+            0.003864734299516909
+          ]
+        },
+        "2025": {
+          "mean": 0.0009667440061871626,
+          "ci95": [
+            -0.0042536736272235105,
+            0.005993812838360402
+          ]
+        },
+        "3407": {
+          "mean": -0.00048323185464385794,
+          "ci95": [
+            -0.005607905673141974,
+            0.004641441963854244
+          ]
+        }
+      }
+    },
+    "E04-B_minus_e03_123_soft_gated": {
+      "mean_over_seeds": 0.0006186656845193298,
+      "seeds_ci_above_zero": 0,
+      "seeds_ci_below_zero": 0,
+      "per_seed": {
+        "42": {
+          "mean": 0.0020289855072463765,
+          "ci95": [
+            -0.0019323671497584545,
+            0.005893719806763286
+          ]
+        },
+        "999": {
+          "mean": -0.003961352657004832,
+          "ci95": [
+            -0.009468599033816425,
+            0.0013526570048309177
+          ]
+        },
+        "2024": {
+          "mean": 0.0011594202898550724,
+          "ci95": [
+            -0.0009661835748792272,
+            0.003188405797101449
+          ]
+        },
+        "2025": {
+          "mean": 0.0014501160092807415,
+          "ci95": [
+            -0.003289346481051818,
+            0.00628383604021655
+          ]
+        },
+        "3407": {
+          "mean": 0.0024161592732192907,
+          "ci95": [
+            -0.0021286363197061953,
+            0.006958538706871557
+          ]
+        }
+      }
+    },
+    "E04-C_minus_e03_1_hard": {
+      "mean_over_seeds": -0.0024347713708211213,
+      "seeds_ci_above_zero": 0,
+      "seeds_ci_below_zero": 0,
+      "per_seed": {
+        "42": {
+          "mean": -0.005507246376811595,
+          "ci95": [
+            -0.011594202898550725,
+            0.0009685990338164118
+          ]
+        },
+        "999": {
+          "mean": -0.00463768115942029,
+          "ci95": [
+            -0.010823671497584541,
+            0.0015483091787439486
+          ]
+        },
+        "2024": {
+          "mean": -0.0012560386473429953,
+          "ci95": [
+            -0.00608695652173913,
+            0.0038671497584540936
+          ]
+        },
+        "2025": {
+          "mean": 0.0009667440061871626,
+          "ci95": [
+            -0.004350348027842226,
+            0.006090487238979119
+          ]
+        },
+        "3407": {
+          "mean": -0.0017396346767178893,
+          "ci95": [
+            -0.007055185077800328,
+            0.00357591572436455
+          ]
+        }
+      }
+    },
+    "E04-C_minus_e03_123_soft_gated": {
+      "mean_over_seeds": 0.0005026508205876155,
+      "seeds_ci_above_zero": 0,
+      "seeds_ci_below_zero": 0,
+      "per_seed": {
+        "42": {
+          "mean": 0.0017391304347826081,
+          "ci95": [
+            -0.0018357487922705318,
+            0.0055072463768115944
+          ]
+        },
+        "999": {
+          "mean": -0.002898550724637682,
+          "ci95": [
+            -0.00821256038647343,
+            0.0022222222222222222
+          ]
+        },
+        "2024": {
+          "mean": 0.0010628019323671498,
+          "ci95": [
+            -0.0010628019323671494,
+            0.0029951690821256034
+          ]
+        },
+        "2025": {
+          "mean": 0.0014501160092807424,
+          "ci95": [
+            -0.003286929621036349,
+            0.005993812838360402
+          ]
+        },
+        "3407": {
+          "mean": 0.0011597564511452597,
+          "ci95": [
+            -0.003285976611578235,
+            0.005412196772011211
+          ]
+        }
+      }
+    },
+    "E04-C_minus_E04-B": {
+      "mean_over_seeds": -0.00011601486393171441,
+      "seeds_ci_above_zero": 0,
+      "seeds_ci_below_zero": 0,
+      "per_seed": {
+        "42": {
+          "mean": -0.0002898550724637681,
+          "ci95": [
+            -0.0014492753623188406,
+            0.0007753623188405666
+          ]
+        },
+        "999": {
+          "mean": 0.0010628019323671498,
+          "ci95": [
+            -9.661835748792262e-05,
+            0.0022222222222222227
+          ]
+        },
+        "2024": {
+          "mean": -9.661835748792274e-05,
+          "ci95": [
+            -0.001256038647342995,
+            0.0010628019323671498
+          ]
+        },
+        "2025": {
+          "mean": 1.287961745504822e-19,
+          "ci95": [
+            -0.001353441608662026,
+            0.0013534416086620263
+          ]
+        },
+        "3407": {
+          "mean": -0.001256402822074031,
+          "ci95": [
+            -0.002706098386005605,
+            9.906253020197797e-05
+          ]
+        }
+      }
+    }
+  },
+  "model_selection": {
+    "decisions_per_method": 51741,
+    "E04-A": {
+      "DeepHermes-3-Llama-3-8B-Preview": {
+        "count": 0,
+        "share": 0.0
+      },
+      "DeepSeek-R1-0528-Qwen3-8B": {
+        "count": 7154,
+        "share": 0.1382655920836474
+      },
+      "DeepSeek-R1-Distill-Qwen-7B": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Fin-R1": {
+        "count": 0,
+        "share": 0.0
+      },
+      "GLM-Z1-9B-0414": {
+        "count": 9834,
+        "share": 0.19006203977503333
+      },
+      "Intern-S1-mini": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Llama-3.1-8B-Instruct": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Llama-3.1-8B-UltraMedical": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Llama-3.1-Nemotron-Nano-8B-v1": {
+        "count": 0,
+        "share": 0.0
+      },
+      "MiMo-7B-RL-0530": {
+        "count": 0,
+        "share": 0.0
+      },
+      "MiniCPM4.1-8B": {
+        "count": 0,
+        "share": 0.0
+      },
+      "NVIDIA-Nemotron-Nano-9B-v2": {
+        "count": 2489,
+        "share": 0.04810498444173866
+      },
+      "OpenThinker3-7B": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Qwen2.5-Coder-7B-Instruct": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Qwen3-8B": {
+        "count": 23761,
+        "share": 0.4592296244757542
+      },
+      "cogito-v1-preview-llama-8B": {
+        "count": 0,
+        "share": 0.0
+      },
+      "gemma-2-9b-it": {
+        "count": 565,
+        "share": 0.010919773487176513
+      },
+      "glm-4-9b-chat": {
+        "count": 7938,
+        "share": 0.15341798573664986
+      },
+      "granite-3.3-8b-instruct": {
+        "count": 0,
+        "share": 0.0
+      },
+      "internlm3-8b-instruct": {
+        "count": 0,
+        "share": 0.0
+      }
+    },
+    "E04-B": {
+      "DeepHermes-3-Llama-3-8B-Preview": {
+        "count": 0,
+        "share": 0.0
+      },
+      "DeepSeek-R1-0528-Qwen3-8B": {
+        "count": 7408,
+        "share": 0.14317465839469667
+      },
+      "DeepSeek-R1-Distill-Qwen-7B": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Fin-R1": {
+        "count": 0,
+        "share": 0.0
+      },
+      "GLM-Z1-9B-0414": {
+        "count": 4713,
+        "share": 0.09108830521250072
+      },
+      "Intern-S1-mini": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Llama-3.1-8B-Instruct": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Llama-3.1-8B-UltraMedical": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Llama-3.1-Nemotron-Nano-8B-v1": {
+        "count": 0,
+        "share": 0.0
+      },
+      "MiMo-7B-RL-0530": {
+        "count": 0,
+        "share": 0.0
+      },
+      "MiniCPM4.1-8B": {
+        "count": 0,
+        "share": 0.0
+      },
+      "NVIDIA-Nemotron-Nano-9B-v2": {
+        "count": 1934,
+        "share": 0.03737848128176881
+      },
+      "OpenThinker3-7B": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Qwen2.5-Coder-7B-Instruct": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Qwen3-8B": {
+        "count": 32746,
+        "share": 0.6328830134709418
+      },
+      "cogito-v1-preview-llama-8B": {
+        "count": 101,
+        "share": 0.001952030304787306
+      },
+      "gemma-2-9b-it": {
+        "count": 61,
+        "share": 0.00117894899596065
+      },
+      "glm-4-9b-chat": {
+        "count": 4778,
+        "share": 0.09234456233934404
+      },
+      "granite-3.3-8b-instruct": {
+        "count": 0,
+        "share": 0.0
+      },
+      "internlm3-8b-instruct": {
+        "count": 0,
+        "share": 0.0
+      }
+    },
+    "E04-C": {
+      "DeepHermes-3-Llama-3-8B-Preview": {
+        "count": 0,
+        "share": 0.0
+      },
+      "DeepSeek-R1-0528-Qwen3-8B": {
+        "count": 7109,
+        "share": 0.1373958756112174
+      },
+      "DeepSeek-R1-Distill-Qwen-7B": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Fin-R1": {
+        "count": 0,
+        "share": 0.0
+      },
+      "GLM-Z1-9B-0414": {
+        "count": 4765,
+        "share": 0.09209331091397538
+      },
+      "Intern-S1-mini": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Llama-3.1-8B-Instruct": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Llama-3.1-8B-UltraMedical": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Llama-3.1-Nemotron-Nano-8B-v1": {
+        "count": 0,
+        "share": 0.0
+      },
+      "MiMo-7B-RL-0530": {
+        "count": 0,
+        "share": 0.0
+      },
+      "MiniCPM4.1-8B": {
+        "count": 0,
+        "share": 0.0
+      },
+      "NVIDIA-Nemotron-Nano-9B-v2": {
+        "count": 1663,
+        "share": 0.03214085541446822
+      },
+      "OpenThinker3-7B": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Qwen2.5-Coder-7B-Instruct": {
+        "count": 0,
+        "share": 0.0
+      },
+      "Qwen3-8B": {
+        "count": 33479,
+        "share": 0.6470497284551903
+      },
+      "cogito-v1-preview-llama-8B": {
+        "count": 105,
+        "share": 0.0020293384356699718
+      },
+      "gemma-2-9b-it": {
+        "count": 77,
+        "share": 0.0014881815194913125
+      },
+      "glm-4-9b-chat": {
+        "count": 4543,
+        "share": 0.08780270964998743
+      },
+      "granite-3.3-8b-instruct": {
+        "count": 0,
+        "share": 0.0
+      },
+      "internlm3-8b-instruct": {
+        "count": 0,
+        "share": 0.0
+      }
+    }
+  }
+}

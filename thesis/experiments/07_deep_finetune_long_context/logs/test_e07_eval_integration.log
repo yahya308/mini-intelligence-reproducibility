@@ -1,0 +1,7 @@
+test_refuses_to_mix_gpu_precision_or_variant (__main__.ConsistencyGuardTests.test_refuses_to_mix_gpu_precision_or_variant) ... ok
+test_e06_outputs_through_e07_scoring_reproduce_e06 (__main__.EvaluationIntegrationTest.test_e06_outputs_through_e07_scoring_reproduce_e06) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 36.279s
+
+OK

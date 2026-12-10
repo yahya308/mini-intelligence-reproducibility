@@ -1,0 +1,22 @@
+{
+  "router": "graphrouter",
+  "epochs": 300,
+  "label": "42",
+  "arrays_identical": {
+    "history": true,
+    "test_rows": true,
+    "choice_peak": true,
+    "choice_last": true
+  },
+  "all_identical": true,
+  "states": [
+    "a49455036d91ea28588898c77f3d5597fa6585bfc701d691f2ca3d1664f40a7e",
+    "a49455036d91ea28588898c77f3d5597fa6585bfc701d691f2ca3d1664f40a7e"
+  ],
+  "seconds": 295.7995855449999,
+  "gpu": "NVIDIA L4",
+  "device": "cuda",
+  "git_commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef",
+  "written_utc": "2026-12-04T18:13:09.502331+00:00",
+  "replaces": "the seed-42 repeat run of the replication arm (De\u011fi\u015fiklik 1, cut 1)"
+}

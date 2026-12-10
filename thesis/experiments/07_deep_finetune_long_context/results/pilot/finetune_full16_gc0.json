@@ -1,0 +1,117 @@
+{
+  "args": {
+    "mode": "full16",
+    "gc": 0,
+    "lengths": "512",
+    "n": 480,
+    "logical": 16,
+    "maxb": 32,
+    "max_tokens": 65536,
+    "caps": "auto,2048,4096,8192",
+    "gc_tokens": 2048,
+    "base_bf16": 0,
+    "tag": ""
+  },
+  "memory": {
+    "free_at_start_gib": 6.90234375,
+    "total_gib": 7.99560546875,
+    "allocator_cap_gib": 6.755859375
+  },
+  "trainable_encoder": 394781696,
+  "trainable_head": 135828,
+  "trainable_total": 394917524,
+  "realistic_sample_n": 481,
+  "realistic_sample_by_dataset": {
+    "aime": 3,
+    "bbh": 45,
+    "emorynlp": 29,
+    "finqa": 48,
+    "gpqa": 8,
+    "humaneval": 7,
+    "kandk": 30,
+    "korbench": 53,
+    "livecodebench": 44,
+    "math500": 21,
+    "mathbench": 6,
+    "mbpp": 40,
+    "medqa": 53,
+    "meld": 52,
+    "mmlupro": 42
+  },
+  "worst_case": [
+    {
+      "L": 512,
+      "B": 1,
+      "ok": true,
+      "peak_alloc_gib": 2.99904203414917,
+      "peak_reserved_gib": 3.578125,
+      "step_s": 0.1055873999139294,
+      "samples_per_s": 9.47082701927654,
+      "tokens_per_s": 4849.063433869588,
+      "loss": 0.7108980417251587
+    },
+    {
+      "L": 512,
+      "B": 2,
+      "ok": true,
+      "peak_alloc_gib": 3.539283275604248,
+      "peak_reserved_gib": 3.91796875,
+      "step_s": 0.13672730000689626,
+      "samples_per_s": 14.627656655979631,
+      "tokens_per_s": 7489.360207861571,
+      "loss": 0.7013761401176453
+    },
+    {
+      "L": 512,
+      "B": 4,
+      "ok": true,
+      "peak_alloc_gib": 4.7668375968933105,
+      "peak_reserved_gib": 5.2109375,
+      "step_s": 0.23229960002936423,
+      "samples_per_s": 17.219142863329825,
+      "tokens_per_s": 8816.20114602487,
+      "loss": 0.6974384188652039
+    },
+    {
+      "L": 512,
+      "B": 8,
+      "ok": false,
+      "error": "OOM"
+    }
+  ],
+  "realistic": [
+    {
+      "L": 512,
+      "token_cap": 2048,
+      "auto_cap": 2048,
+      "logical": 16,
+      "n": 481,
+      "seconds": 17.285556800081395,
+      "samples_per_s": 27.826699802793456,
+      "micro_batches": 88,
+      "optimizer_steps": 31,
+      "mean_len": 318.5904365904366,
+      "padding_overhead": 0.008920530924942272,
+      "peak_alloc_gib": 5.523827075958252,
+      "peak_reserved_gib": 6.212890625,
+      "loss_first": 0.6995316341519355,
+      "loss_last": 0.6977322742342948,
+      "finite": true,
+      "est_epoch_6825_s": 245.26803567683058,
+      "eval_seconds": 5.749827499967068,
+      "eval_samples_per_s": 83.6546835540292
+    },
+    {
+      "L": 512,
+      "token_cap": 4096,
+      "ok": false,
+      "error": "OOM"
+    },
+    {
+      "L": 512,
+      "token_cap": 8192,
+      "ok": false,
+      "error": "OOM"
+    }
+  ]
+}

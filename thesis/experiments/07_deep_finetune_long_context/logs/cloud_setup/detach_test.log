@@ -1,0 +1,16 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-4H8WwhffbpsflEkesnGMlA
+✓ Created objects.
+├── ✓ Uploaded <LOCAL_APPDATA>\Temp\e07_modal\modal_e07.py
+├── ✓ Created Function download_model.
+├── ✓ Created Function run_stage.
+├── ✓ Created Function plan_remote.
+└── ✓ Created Function bench_gpu.
+plan smoke on L4, out /runs/l4_full_bf16_gc2048
+launching smoke on L4
+[smoke] 12653 rows from export, GPU NVIDIA L4, amp bf16
+/usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[frozen] extracting view 423 for 160 rows
+[frozen] extracting view full for 160 rows

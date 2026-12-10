@@ -1,0 +1,61 @@
+{
+  "method": "fair_graphrouter",
+  "label": "2025",
+  "run_hash": "031bedff3bd92737177ad33f622c42eb8b9c303eea41670e1117a8994c4df2c6",
+  "config": {
+    "arm": "fair",
+    "router": "graphrouter",
+    "task_mode": "task",
+    "overrides": {
+      "train_epoch": 10000
+    },
+    "base_config_sha256": "924acacfafd4227f2e1de450a51671aeb74755bb18658e5ec401157a744b6de1",
+    "split": {
+      "train": "34d92d5141e09d71520ed7d454b306c650ee18d9fba611a6939198bf476fb7ca",
+      "test": "d55572f438a1204cc843b86d05c124e12f21be09171c77676b45014e8304c141",
+      "fit": "a6685895f66581a68acf726335e0a5832a576d8e536959f7c3d7dea3a4f16d7b",
+      "valid": "1e34e444c726f7544ac879a33ad2d61be7775241adde6cbd3465a5c464b6d861"
+    }
+  },
+  "config_used": {
+    "llm_description_path": "data/LLM_Descriptions.json",
+    "llm_embedding_path": "data/llm_description_embedding.pkl",
+    "saved_router_data_path": "data/router_data.csv",
+    "query_response_length": 512,
+    "seed": 1881,
+    "wandb_key": "",
+    "model_path": "/runs/out/real_136d2d8/.cache/work/fair_graphrouter/2025/best_model.pth",
+    "train_epoch": 10000,
+    "scenario": "Performance First",
+    "llm_num": 20,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "train_mask_rate": 0.5,
+    "batch_size": 32,
+    "split_ratio": [
+      0.7,
+      0.0,
+      0.3
+    ],
+    "embedding_dim": 8,
+    "edge_dim": 3
+  },
+  "seconds": 4122.598031949,
+  "selection": {
+    "epoch": 446,
+    "valid_sample_avg": 0.713216957605985,
+    "valid_dataset_avg": 0.7048274047885007,
+    "rule": "graph_nn.py's own criterion (mean score of the picked model) on validation"
+  },
+  "history_sha256": "8f3e8f5f6cc060f968bb0feea522b12b53c6aee52397f2b843b586fe2f3ee82b",
+  "best_state_sha256": "071affc3bdeaf45fcd1f6b1433095283432c9a018fc6260fedcd03320833555d",
+  "queries": 11481,
+  "gpu": "NVIDIA L4",
+  "costs_sha256": "ffe4882a8843a4133b6abee9d8b783e019ee37e6b1283b29986bcb0fad81720e",
+  "cost_normalization": "min-max per task over fit rows",
+  "outputs": ".cache/runs/fair_graphrouter/2025.npz",
+  "outputs_sha256": "af8f2c723de30a21ca6b382d69da311f2d891a4abaa770ddb934618184d9f6f5",
+  "written_utc": "2026-12-04T18:41:07.207513+00:00",
+  "git_commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef",
+  "git_dirty": false
+}

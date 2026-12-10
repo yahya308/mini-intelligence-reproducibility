@@ -1,0 +1,29 @@
+LLMRouterBench yukleniyor...
+[32m2026-11-07 16:15:40.569[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36m__init__[0m:[36m74[0m - [1mInitialized BaselineDataLoader with results_dir=<LOCAL_WORKSPACE>\adaptive-llm-routing\data\llmrouterbench\bench[0m
+[32m2026-11-07 16:15:40.648[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36m_find_result_files[0m:[36m183[0m - [1mFound 700 total result files[0m
+[32m2026-11-07 16:16:15.581[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36m_find_result_files[0m:[36m188[0m - [1mAfter config filtering (skip_demo, datasets, models, splits): 300 files[0m
+[32m2026-11-07 16:16:15.581[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36m_find_result_files[0m:[36m190[0m - [1m  ├─ Skipped 400 files (demo results or excluded by config)[0m
+[32m2026-11-07 16:16:26.420[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36m_find_result_files[0m:[36m211[0m - [1mAfter deduplication (keep latest per dataset/split/model): 300 unique combinations[0m
+[32m2026-11-07 16:16:26.420[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36m_find_result_files[0m:[36m214[0m - [1m  └─ Final: 300 unique dataset/split/model combinations to load[0m
+[32m2026-11-07 16:16:26.421[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36mload_records_iter[0m:[36m231[0m - [1mStarting iteration over 300 result files[0m
+[32m2026-11-07 16:16:41.232[0m | [1mINFO    [0m | [36mbaselines.data_loader[0m:[36mload_records_iter[0m:[36m278[0m - [1mFinished iteration: 229620 total records[0m
+Sorgu: 11481 | Dataset: 15
+Laya fast path yukleniyor...
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 1666.39it/s]
+<LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\laya\agent.py:928: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+2026-11-07 16:16:54  [TileLang:tilelang.language.eager.builder:WARNING] (tl_kernels.py:114): Immutable value `v` is re-bound; use T.alloc_var to create a mutable variable.
+2026-11-07 16:16:54  [TileLang:tilelang.language.eager.builder:WARNING] (tl_kernels.py:114): Immutable value `v` is re-bound; use T.alloc_var to create a mutable variable.
+2026-11-07 16:16:54  [TileLang:tilelang.language.eager.builder:WARNING] (tl_kernels.py:42): Immutable value `v` is re-bound; use T.alloc_var to create a mutable variable.
+2026-11-07 16:16:54  [TileLang:tilelang.language.eager.builder:WARNING] (tl_kernels.py:42): Immutable value `v` is re-bound; use T.alloc_var to create a mutable variable.
+2026-11-07 16:16:55  [TileLang:tilelang.language.eager.builder:WARNING] (tl_kernels.py:42): Immutable value `v` is re-bound; use T.alloc_var to create a mutable variable.
+2026-11-07 16:16:55  [TileLang:tilelang.language.eager.builder:WARNING] (tl_kernels.py:42): Immutable value `v` is re-bound; use T.alloc_var to create a mutable variable.
+[E03] warmup: 1000 sorgu
+[E03 sira 0] olcum: 11481 sorgu
+[E03 sira 0] 151.7 s | 13.22 ms/sorgu | peak VRAM 2.50 GB
+[E03 sira 1] olcum: 11481 sorgu
+[E03 sira 1] 159.4 s | 13.89 ms/sorgu | peak VRAM 2.46 GB
+[E03 sira 2] olcum: 11481 sorgu
+[E03 sira 2] 158.4 s | 13.80 ms/sorgu | peak VRAM 2.46 GB
+Kaydedildi: thesis\experiments\03_benchmark_informed\artifacts\e03_laya_types.csv
+Kaydedildi: thesis\experiments\03_benchmark_informed\results\run_info.json

@@ -1,0 +1,5 @@
+commit fe76c2e218c600b895e3a518aa6b42c3762e3470 (docs(e07): record the hardware and deep-arm decision before any real run)
+42 files, 4,621,100 bytes raw; 93 objects needed, 70 already on volume 'e07-src', 23 to upload (56,560 bytes packed)
+untracked input thesis/experiments/07_deep_finetune_long_context/inputs/e07_inputs.json.xz: 1,937,924 bytes, to upload
+uploaded /packs/pack-37a37fb276584064ab2b240067dd502906370c2f.pack and /commits/fe76c2e218c600b895e3a518aa6b42c3762e3470.json
+launch with: --commit fe76c2e218c600b895e3a518aa6b42c3762e3470

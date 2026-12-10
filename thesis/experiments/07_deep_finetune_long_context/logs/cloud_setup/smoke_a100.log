@@ -1,0 +1,511 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-vDrEnJSgmoshka8G4r7SWX
+Building image im-rLrkSUThr5siyj1VXzJD2N
+
+=> Step 0: FROM base
+
+=> Step 1: RUN printf '%s\n' 'aiohappyeyeballs==2.7.1' 'aiohttp==3.14.3' 'aiosignal==1.4.0' 'annotated-doc==0.0.5' 'annotated-types==0.8.0' 'anyio==4.15.1' 'attrs==26.1.0' 'certifi==2026.7.22' 'cffi==2.1.1' 'charset-normalizer==3.5.1' 'click==8.5.0' 'cloudpickle==3.1.2' 'cryptography==50.0.2' 'filelock==4.0.4' 'frozenlist==1.8.0' 'fsspec==2026.6.0' 'h11==0.16.0' 'hf-xet==1.6.0' 'httpcore==1.0.9' 'httpx==0.28.1' 'huggingface_hub==1.33.0' 'idna==3.20' 'Jinja2==3.1.6' 'joblib==1.6.0' 'markdown-it-py==4.2.0' 'MarkupSafe==3.0.3' 'mdurl==0.1.2' 'mpmath==1.3.0' 'multidict==6.9.1' 'narwhals==2.26.0' 'networkx==3.7' 'numpy==2.5.3' 'packaging==26.3' 'pandas==2.2.3' 'propcache==0.5.4' 'psutil==7.2.2' 'pycparser==3.12' 'pydantic==2.13.5' 'pydantic_core==2.46.5' 'Pygments==2.21.0' 'python-dateutil==2.9.0.post0' 'pytz==2026.4' 'PyYAML==6.0.3' 'regex==2026.9.10' 'requests==2.34.2' 'rich==15.0.0' 'safetensors==0.8.0' 'scikit-learn==1.9.1' 'scipy==1.18.1' 'shellingham==1.5.4' 'six==1.17.0' 'sniffio==1.3.1' 'sympy==1.14.0' 'threadpoolctl==3.7.0' 'tokenizers==0.23.2' 'tqdm==4.70.1' 'transformers==5.17.0' 'typer==0.27.2' 'typing-inspection==0.4.4' 'typing_extensions==4.16.0' 'tzdata==2026.4' 'urllib3==2.8.0' 'vegaml==0.16.5' 'xxhash==4.0.1' 'yarl==1.25.1' 'zipp==4.1.0' > /root/constraints.txt
+Saving image...
+Image saved, took 612.78ms
+
+Built image im-rLrkSUThr5siyj1VXzJD2N in 1.51s
+
+
+Building image im-tT4ESREf96adkLIXiDp75n
+
+=> Step 0: FROM base
+
+=> Step 1: RUN python -m pip install torch==2.14.0+cu130 --index-url https://download.pytorch.org/whl/cu130 --extra-index-url https://pypi.org/simple -c /root/constraints.txt
+Looking in indexes: https://download.pytorch.org/whl/cu130, https://pypi.org/simple
+Collecting torch==2.14.0+cu130
+  Downloading torch-2.14.0%2Bcu130-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (37 kB)
+Collecting filelock (from torch==2.14.0+cu130)
+  Downloading filelock-4.0.4-py3-none-any.whl.metadata (2.0 kB)
+Collecting typing-extensions>=4.10.0 (from torch==2.14.0+cu130)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting setuptools>=77.0.3 (from torch==2.14.0+cu130)
+  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting sympy>=1.13.3 (from torch==2.14.0+cu130)
+  Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx>=2.5.1 (from torch==2.14.0+cu130)
+  Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Collecting jinja2 (from torch==2.14.0+cu130)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec>=0.8.5 (from torch==2.14.0+cu130)
+  Downloading fsspec-2026.6.0-py3-none-any.whl.metadata (10 kB)
+Collecting cuda-toolkit==13.0.3 (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0+cu130)
+  Downloading cuda_toolkit-13.0.3.0-py2.py3-none-any.whl.metadata (17 kB)
+Collecting cuda-bindings<14,>=13.0.3 (from torch==2.14.0+cu130)
+  Downloading cuda_bindings-13.5.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (2.5 kB)
+Collecting nvidia-cudnn-cu13==9.24.0.43 (from torch==2.14.0+cu130)
+  Downloading nvidia_cudnn_cu13-9.24.0.43-py3-none-manylinux_2_27_x86_64.whl.metadata (1.9 kB)
+Collecting nvidia-cusparselt-cu13==0.8.1 (from torch==2.14.0+cu130)
+  Downloading nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_x86_64.whl.metadata (12 kB)
+Collecting nvidia-nccl-cu13==2.30.7 (from torch==2.14.0+cu130)
+  Downloading nvidia_nccl_cu13-2.30.7-py3-none-manylinux_2_18_x86_64.whl.metadata (2.1 kB)
+Collecting nvidia-nvshmem-cu13==3.4.5 (from torch==2.14.0+cu130)
+  Downloading nvidia_nvshmem_cu13-3.4.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.1 kB)
+Collecting triton~=3.8.0 (from torch==2.14.0+cu130)
+  Downloading triton-3.8.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (978 bytes)
+Collecting nvidia-cublas==13.1.1.3.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0+cu130)
+  Downloading nvidia_cublas-13.1.1.3-py3-none-manylinux_2_27_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cuda-nvrtc==13.0.88.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0+cu130)
+  Downloading nvidia_cuda_nvrtc-13.0.88-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cuda-runtime==13.0.96.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0+cu130)
+  Downloading nvidia_cuda_runtime-13.0.96-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cufft==12.0.0.61.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0+cu130)
+  Downloading nvidia_cufft-12.0.0.61-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-nvjitlink<14,>=13.0.88 (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0+cu130)
+  Downloading nvidia_nvjitlink-13.5.37-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cufile==1.15.1.6.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0+cu130)
+  Downloading nvidia_cufile-1.15.1.6-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cuda-cupti==13.0.85.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0+cu130)
+  Downloading nvidia_cuda_cupti-13.0.85-py3-none-manylinux_2_25_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-curand==10.4.0.35.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0+cu130)
+  Downloading nvidia_curand-10.4.0.35-py3-none-manylinux_2_27_x86_64.whl.metadata (1.7 kB)
+Collecting nvidia-cusolver==12.0.4.66.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0+cu130)
+  Downloading nvidia_cusolver-12.0.4.66-py3-none-manylinux_2_27_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-cusparse==12.6.3.3.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0+cu130)
+  Downloading nvidia_cusparse-12.6.3.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (1.8 kB)
+Collecting nvidia-nvtx==13.0.85.* (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0+cu130)
+  Downloading nvidia_nvtx-13.0.85-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl.metadata (1.8 kB)
+Collecting cuda-pathfinder>=1.4.2 (from cuda-bindings<14,>=13.0.3->torch==2.14.0+cu130)
+  Downloading cuda_pathfinder-1.9.1-py3-none-any.whl.metadata (1.9 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch==2.14.0+cu130)
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch==2.14.0+cu130)
+  Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Downloading torch-2.14.0%2Bcu130-cp312-cp312-manylinux_2_28_x86_64.whl (554.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 554.6/554.6 MB 165.5 MB/s  0:00:03
+Downloading cuda_toolkit-13.0.3.0-py2.py3-none-any.whl (2.5 kB)
+Downloading nvidia_cudnn_cu13-9.24.0.43-py3-none-manylinux_2_27_x86_64.whl (553.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 553.1/553.1 MB 156.5 MB/s  0:00:03
+Downloading nvidia_cusparselt_cu13-0.8.1-py3-none-manylinux2014_x86_64.whl (170.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 170.1/170.1 MB 45.6 MB/s  0:00:03
+Downloading nvidia_nccl_cu13-2.30.7-py3-none-manylinux_2_18_x86_64.whl (216.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 216.0/216.0 MB 73.4 MB/s  0:00:02
+Downloading nvidia_nvshmem_cu13-3.4.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (60.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 60.4/60.4 MB 123.7 MB/s  0:00:00
+Downloading cuda_bindings-13.5.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (8.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.4/8.4 MB 233.6 MB/s  0:00:00
+Downloading nvidia_cublas-13.1.1.3-py3-none-manylinux_2_27_x86_64.whl (423.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 423.1/423.1 MB 162.6 MB/s  0:00:02
+Downloading nvidia_cuda_cupti-13.0.85-py3-none-manylinux_2_25_x86_64.whl (10.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.7/10.7 MB 147.6 MB/s  0:00:00
+Downloading nvidia_cuda_nvrtc-13.0.88-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (90.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 90.2/90.2 MB 58.5 MB/s  0:00:01
+Downloading nvidia_cuda_runtime-13.0.96-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 151.9 MB/s  0:00:00
+Downloading nvidia_cufft-12.0.0.61-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (214.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 214.1/214.1 MB 95.3 MB/s  0:00:02
+Downloading nvidia_cufile-1.15.1.6-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 202.3 MB/s  0:00:00
+Downloading nvidia_curand-10.4.0.35-py3-none-manylinux_2_27_x86_64.whl (59.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.5/59.5 MB 42.1 MB/s  0:00:01
+Downloading nvidia_cusolver-12.0.4.66-py3-none-manylinux_2_27_x86_64.whl (200.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 200.9/200.9 MB 149.6 MB/s  0:00:01
+Downloading nvidia_cusparse-12.6.3.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (145.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 145.9/145.9 MB 163.9 MB/s  0:00:00
+Downloading nvidia_nvjitlink-13.5.37-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (46.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 46.6/46.6 MB 182.4 MB/s  0:00:00
+Downloading nvidia_nvtx-13.0.85-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl (148 kB)
+Downloading triton-3.8.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (248.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 248.0/248.0 MB 33.2 MB/s  0:00:07
+Downloading cuda_pathfinder-1.9.1-py3-none-any.whl (63 kB)
+Downloading fsspec-2026.6.0-py3-none-any.whl (203 kB)
+Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 172.0 MB/s  0:00:00
+Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 231.7 MB/s  0:00:00
+Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 149.8 MB/s  0:00:00
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 218.0 MB/s  0:00:00
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading filelock-4.0.4-py3-none-any.whl (108 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Installing collected packages: nvidia-cusparselt-cu13, mpmath, cuda-toolkit, typing-extensions, triton, sympy, setuptools, nvidia-nvtx, nvidia-nvshmem-cu13, nvidia-nvjitlink, nvidia-nccl-cu13, nvidia-curand, nvidia-cufile, nvidia-cuda-runtime, nvidia-cuda-nvrtc, nvidia-cuda-cupti, networkx, MarkupSafe, fsspec, filelock, cuda-pathfinder, nvidia-cusparse, nvidia-cufft, nvidia-cublas, jinja2, cuda-bindings, nvidia-cusolver, nvidia-cudnn-cu13, torch
+
+Successfully installed MarkupSafe-3.0.3 cuda-bindings-13.5.0 cuda-pathfinder-1.9.1 cuda-toolkit-13.0.3.0 filelock-4.0.4 fsspec-2026.6.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 nvidia-cublas-13.1.1.3 nvidia-cuda-cupti-13.0.85 nvidia-cuda-nvrtc-13.0.88 nvidia-cuda-runtime-13.0.96 nvidia-cudnn-cu13-9.24.0.43 nvidia-cufft-12.0.0.61 nvidia-cufile-1.15.1.6 nvidia-curand-10.4.0.35 nvidia-cusolver-12.0.4.66 nvidia-cusparse-12.6.3.3 nvidia-cusparselt-cu13-0.8.1 nvidia-nccl-cu13-2.30.7 nvidia-nvjitlink-13.5.37 nvidia-nvshmem-cu13-3.4.5 nvidia-nvtx-13.0.85 setuptools-84.2.1 sympy-1.14.0 torch-2.14.0+cu130 triton-3.8.0 typing-extensions-4.16.0
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Saving image...
+Image saved, took 3.26s
+
+Built image im-tT4ESREf96adkLIXiDp75n in 88.57s
+
+
+Building image im-1zF8C3dKokQ46tpilxePPQ
+
+=> Step 0: FROM base
+
+=> Step 1: RUN python -m pip install PyYAML==6.0.3 cryptography==50.0.2 huggingface_hub==1.33.0 'laya @ git+https://github.com/NandhaKishorM/laya.git@d1282e791d71e92f24f816ff3836e4fd1c2ded4a' numpy==2.5.3 pandas==2.2.3 safetensors==0.8.0 scikit-learn==1.9.1 scipy==1.18.1 tokenizers==0.23.2 torch==2.14.0 transformers==5.17.0 vegaml==0.16.5 -c /root/constraints.txt
+Looking in indexes: http://pypi-mirror.modal.local:5555/simple
+Collecting laya @ git+https://github.com/NandhaKishorM/laya.git@d1282e791d71e92f24f816ff3836e4fd1c2ded4a
+  Cloning https://github.com/NandhaKishorM/laya.git (to revision d1282e791d71e92f24f816ff3836e4fd1c2ded4a) to ./tmp/pip-install-bq70lejk/laya_7a0cdb5d314645f4ba0a2db54a7a0444
+  Running command git clone --filter=blob:none --quiet https://github.com/NandhaKishorM/laya.git /tmp/pip-install-bq70lejk/laya_7a0cdb5d314645f4ba0a2db54a7a0444
+  Running command git rev-parse -q --verify 'd1282e791d71e92f24f816ff3836e4fd1c2ded4a^{commit}'
+  d1282e791d71e92f24f816ff3836e4fd1c2ded4a
+  Running command git checkout -q d1282e791d71e92f24f816ff3836e4fd1c2ded4a
+  Resolved https://github.com/NandhaKishorM/laya.git to commit d1282e791d71e92f24f816ff3836e4fd1c2ded4a
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting PyYAML==6.0.3
+  Downloading pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+Collecting cryptography==50.0.2
+  Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl.metadata (4.4 kB)
+Collecting huggingface_hub==1.33.0
+  Downloading huggingface_hub-1.33.0-py3-none-any.whl.metadata (16 kB)
+Collecting numpy==2.5.3
+  Downloading numpy-2.5.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting pandas==2.2.3
+  Downloading pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (89 kB)
+Collecting safetensors==0.8.0
+  Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+Collecting scikit-learn==1.9.1
+  Downloading scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+Collecting scipy==1.18.1
+  Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting tokenizers==0.23.2
+  Downloading tokenizers-0.23.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.8 kB)
+Requirement already satisfied: torch==2.14.0 in ./usr/local/lib/python3.12/site-packages (2.14.0+cu130)
+Collecting transformers==5.17.0
+  Downloading transformers-5.17.0-py3-none-any.whl.metadata (32 kB)
+Collecting vegaml==0.16.5
+  Downloading vegaml-0.16.5-py3-none-any.whl.metadata (43 kB)
+Collecting cffi>=2.0.0 (from cryptography==50.0.2)
+  Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+Collecting click<9.0.0,>=8.4.2 (from huggingface_hub==1.33.0)
+  Downloading click-8.5.0-py3-none-any.whl.metadata (2.6 kB)
+Requirement already satisfied: filelock>=3.10.0 in ./usr/local/lib/python3.12/site-packages (from huggingface_hub==1.33.0) (4.0.4)
+Requirement already satisfied: fsspec>=2023.5.0 in ./usr/local/lib/python3.12/site-packages (from huggingface_hub==1.33.0) (2026.6.0)
+Collecting hf-xet<2.0.0,>=1.6.0 (from huggingface_hub==1.33.0)
+  Downloading hf_xet-1.6.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+Collecting httpx<1,>=0.23.0 (from huggingface_hub==1.33.0)
+  Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: packaging>=20.9 in ./usr/local/lib/python3.12/site-packages (from huggingface_hub==1.33.0) (26.3)
+Collecting tqdm>=4.42.1 (from huggingface_hub==1.33.0)
+  Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Requirement already satisfied: typing-extensions>=4.1.0 in ./usr/local/lib/python3.12/site-packages (from huggingface_hub==1.33.0) (4.16.0)
+Collecting python-dateutil>=2.8.2 (from pandas==2.2.3)
+  Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting pytz>=2020.1 (from pandas==2.2.3)
+  Downloading pytz-2026.4-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas==2.2.3)
+  Downloading tzdata-2026.4-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting joblib>=1.4.0 (from scikit-learn==1.9.1)
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting narwhals>=2.0.1 (from scikit-learn==1.9.1)
+  Downloading narwhals-2.26.0-py3-none-any.whl.metadata (15 kB)
+Collecting threadpoolctl>=3.5.0 (from scikit-learn==1.9.1)
+  Downloading threadpoolctl-3.7.0-py3-none-any.whl.metadata (24 kB)
+Requirement already satisfied: setuptools>=77.0.3 in ./usr/local/lib/python3.12/site-packages (from torch==2.14.0) (84.2.1)
+Requirement already satisfied: sympy>=1.13.3 in ./usr/local/lib/python3.12/site-packages (from torch==2.14.0) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in ./usr/local/lib/python3.12/site-packages (from torch==2.14.0) (3.7)
+Requirement already satisfied: jinja2 in ./usr/local/lib/python3.12/site-packages (from torch==2.14.0) (3.1.6)
+Requirement already satisfied: cuda-toolkit==13.0.3 in ./usr/local/lib/python3.12/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0) (13.0.3.0)
+Requirement already satisfied: cuda-bindings<14,>=13.0.3 in ./usr/local/lib/python3.12/site-packages (from torch==2.14.0) (13.5.0)
+Requirement already satisfied: nvidia-cudnn-cu13==9.24.0.43 in ./usr/local/lib/python3.12/site-packages (from torch==2.14.0) (9.24.0.43)
+Requirement already satisfied: nvidia-cusparselt-cu13==0.8.1 in ./usr/local/lib/python3.12/site-packages (from torch==2.14.0) (0.8.1)
+Requirement already satisfied: nvidia-nccl-cu13==2.30.7 in ./usr/local/lib/python3.12/site-packages (from torch==2.14.0) (2.30.7)
+Requirement already satisfied: nvidia-nvshmem-cu13==3.4.5 in ./usr/local/lib/python3.12/site-packages (from torch==2.14.0) (3.4.5)
+Requirement already satisfied: triton~=3.8.0 in ./usr/local/lib/python3.12/site-packages (from torch==2.14.0) (3.8.0)
+Collecting regex>=2025.10.22 (from transformers==5.17.0)
+  Downloading regex-2026.9.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+Collecting typer (from transformers==5.17.0)
+  Downloading typer-0.27.2-py3-none-any.whl.metadata (16 kB)
+Requirement already satisfied: nvidia-cublas==13.1.1.3.* in ./usr/local/lib/python3.12/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0) (13.1.1.3)
+Requirement already satisfied: nvidia-cuda-nvrtc==13.0.88.* in ./usr/local/lib/python3.12/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0) (13.0.88)
+Requirement already satisfied: nvidia-cuda-runtime==13.0.96.* in ./usr/local/lib/python3.12/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0) (13.0.96)
+Requirement already satisfied: nvidia-cufft==12.0.0.61.* in ./usr/local/lib/python3.12/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0) (12.0.0.61)
+Requirement already satisfied: nvidia-nvjitlink<14,>=13.0.88 in ./usr/local/lib/python3.12/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0) (13.5.37)
+Requirement already satisfied: nvidia-cufile==1.15.1.6.* in ./usr/local/lib/python3.12/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0) (1.15.1.6)
+Requirement already satisfied: nvidia-cuda-cupti==13.0.85.* in ./usr/local/lib/python3.12/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0) (13.0.85)
+Requirement already satisfied: nvidia-curand==10.4.0.35.* in ./usr/local/lib/python3.12/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0) (10.4.0.35)
+Requirement already satisfied: nvidia-cusolver==12.0.4.66.* in ./usr/local/lib/python3.12/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0) (12.0.4.66)
+Requirement already satisfied: nvidia-cusparse==12.6.3.3.* in ./usr/local/lib/python3.12/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0) (12.6.3.3)
+Requirement already satisfied: nvidia-nvtx==13.0.85.* in ./usr/local/lib/python3.12/site-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.3; platform_system == "Linux"->torch==2.14.0) (13.0.85)
+Requirement already satisfied: cuda-pathfinder>=1.4.2 in ./usr/local/lib/python3.12/site-packages (from cuda-bindings<14,>=13.0.3->torch==2.14.0) (1.9.1)
+Collecting anyio (from httpx<1,>=0.23.0->huggingface_hub==1.33.0)
+  Downloading anyio-4.15.1-py3-none-any.whl.metadata (4.7 kB)
+Collecting certifi (from httpx<1,>=0.23.0->huggingface_hub==1.33.0)
+  Downloading certifi-2026.7.22-py3-none-any.whl.metadata (2.5 kB)
+Collecting httpcore==1.* (from httpx<1,>=0.23.0->huggingface_hub==1.33.0)
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting idna (from httpx<1,>=0.23.0->huggingface_hub==1.33.0)
+  Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting h11>=0.16 (from httpcore==1.*->httpx<1,>=0.23.0->huggingface_hub==1.33.0)
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography==50.0.2)
+  Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Collecting cloudpickle>=3.0 (from joblib>=1.4.0->scikit-learn==1.9.1)
+  Downloading cloudpickle-3.1.2-py3-none-any.whl.metadata (7.1 kB)
+Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas==2.2.3)
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./usr/local/lib/python3.12/site-packages (from sympy>=1.13.3->torch==2.14.0) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in ./usr/local/lib/python3.12/site-packages (from jinja2->torch==2.14.0) (3.0.3)
+Collecting shellingham>=1.3.0 (from typer->transformers==5.17.0)
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting rich>=13.8.0 (from typer->transformers==5.17.0)
+  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Collecting annotated-doc>=0.0.2 (from typer->transformers==5.17.0)
+  Downloading annotated_doc-0.0.5-py3-none-any.whl.metadata (6.5 kB)
+Collecting markdown-it-py>=2.2.0 (from rich>=13.8.0->typer->transformers==5.17.0)
+  Downloading markdown_it_py-4.2.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich>=13.8.0->typer->transformers==5.17.0)
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=13.8.0->typer->transformers==5.17.0)
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Downloading pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (807 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 807.9/807.9 kB 442.7 MB/s  0:00:00
+Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl (4.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.8/4.8 MB 270.2 MB/s  0:00:00
+Downloading huggingface_hub-1.33.0-py3-none-any.whl (846 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 846.4/846.4 kB 302.3 MB/s  0:00:00
+Downloading numpy-2.5.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.7/16.7 MB 291.2 MB/s  0:00:00
+Downloading pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.7/12.7 MB 273.7 MB/s  0:00:00
+Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+Downloading scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.2/9.2 MB 271.6 MB/s  0:00:00
+Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 276.5 MB/s  0:00:00
+Downloading tokenizers-0.23.2-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 291.5 MB/s  0:00:00
+Downloading transformers-5.17.0-py3-none-any.whl (12.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.3/12.3 MB 35.6 MB/s  0:00:00
+Downloading vegaml-0.16.5-py3-none-any.whl (150 kB)
+Downloading click-8.5.0-py3-none-any.whl (125 kB)
+Downloading hf_xet-1.6.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 280.7 MB/s  0:00:00
+Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading cloudpickle-3.1.2-py3-none-any.whl (22 kB)
+Downloading narwhals-2.26.0-py3-none-any.whl (474 kB)
+Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Downloading pytz-2026.4-py2.py3-none-any.whl (506 kB)
+Downloading regex-2026.9.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (804 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 804.6/804.6 kB 316.3 MB/s  0:00:00
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading threadpoolctl-3.7.0-py3-none-any.whl (26 kB)
+Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Downloading tzdata-2026.4-py2.py3-none-any.whl (347 kB)
+Downloading anyio-4.15.1-py3-none-any.whl (132 kB)
+Downloading idna-3.20-py3-none-any.whl (69 kB)
+Downloading certifi-2026.7.22-py3-none-any.whl (136 kB)
+Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Downloading typer-0.27.2-py3-none-any.whl (123 kB)
+Downloading annotated_doc-0.0.5-py3-none-any.whl (5.3 kB)
+Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 318.3 MB/s  0:00:00
+Downloading markdown_it_py-4.2.0-py3-none-any.whl (91 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Building wheels for collected packages: laya
+  Building wheel for laya (pyproject.toml): started
+  Building wheel for laya (pyproject.toml): finished with status 'done'
+  Created wheel for laya: filename=laya-0.4.37-py3-none-any.whl size=505474 sha256=eaf1ffe174a98d384c83534c5484231445fadaf1128ce04bbf73dcfb4d8e5c3f
+  Stored in directory: /tmp/pip-ephem-wheel-cache-4p48ey1v/wheels/93/65/c5/d95596d6cb90a980dfb3a5b7178fb4880e53d611abd7d8a3ee
+Successfully built laya
+Installing collected packages: pytz, tzdata, tqdm, threadpoolctl, six, shellingham, safetensors, regex, PyYAML, pygments, pycparser, numpy, narwhals, mdurl, idna, hf-xet, h11, cloudpickle, click, certifi, annotated-doc, scipy, python-dateutil, markdown-it-py, joblib, httpcore, cffi, anyio, scikit-learn, rich, pandas, httpx, cryptography, typer, huggingface_hub, tokenizers, transformers, vegaml, laya
+
+Successfully installed PyYAML-6.0.3 annotated-doc-0.0.5 anyio-4.15.1 certifi-2026.7.22 cffi-2.1.1 click-8.5.0 cloudpickle-3.1.2 cryptography-50.0.2 h11-0.16.0 hf-xet-1.6.0 httpcore-1.0.9 httpx-0.28.1 huggingface_hub-1.33.0 idna-3.20 joblib-1.6.0 laya-0.4.37 markdown-it-py-4.2.0 mdurl-0.1.2 narwhals-2.26.0 numpy-2.5.3 pandas-2.2.3 pycparser-3.12 pygments-2.21.0 python-dateutil-2.9.0.post0 pytz-2026.4 regex-2026.9.10 rich-15.0.0 safetensors-0.8.0 scikit-learn-1.9.1 scipy-1.18.1 shellingham-1.5.4 six-1.17.0 threadpoolctl-3.7.0 tokenizers-0.23.2 tqdm-4.70.1 transformers-5.17.0 typer-0.27.2 tzdata-2026.4 vegaml-0.16.5
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+Saving image...
+Image saved, took 3.27s
+
+Built image im-1zF8C3dKokQ46tpilxePPQ in 47.91s
+
+
+Building image im-H07EgNSj2ZG73oY4B8ub4C
+
+=> Step 0: FROM base
+
+=> Step 1: RUN python -m pip check
+No broken requirements found.
+
+=> Step 2: RUN python -m pip freeze --all > /root/image_pip_freeze.txt
+
+=> Step 3: RUN python -c "import torch, sys; print(sys.version, torch.__version__, torch.version.cuda)"
+3.12.16 (main, Oct 26 2026, 22:51:49) [GCC 14.2.0] 2.14.0+cu130 13.0
+Saving image...
+Image saved, took 986.37ms
+
+Built image im-H07EgNSj2ZG73oY4B8ub4C in 9.77s
+
+
+Building image im-zLAADx6P0MUUtbr7gzYErR
+
+=> Step 0: FROM base
+
+=> Step 1: ENV PYTHONDONTWRITEBYTECODE=1
+
+=> Step 2: ENV PYTHONUNBUFFERED=1
+
+=> Step 3: ENV HF_HUB_CACHE=/hf/hub
+
+=> Step 4: ENV HF_HUB_DISABLE_TELEMETRY=1
+
+=> Step 5: ENV HF_HUB_DISABLE_SYMLINKS_WARNING=1
+Saving image...
+Image saved, took 697.97ms
+
+Built image im-zLAADx6P0MUUtbr7gzYErR in 1.58s
+
+
+✓ Created objects.
+├── ✓ Uploaded <LOCAL_APPDATA>\Temp\e07_modal\modal_e07.py
+├── ✓ Created Function download_model.
+├── ✓ Created Function run_stage.
+├── ✓ Created Function plan_remote.
+└── ✓ Created Function bench_gpu.
+[smoke] 12653 rows from export, GPU NVIDIA A100-SXM4-40GB, amp bf16
+/usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[frozen] extracting view 423 for 160 rows
+[frozen] extracting view full for 160 rows
+[F423] 42: epoch 15, val BCE 0.6458, threshold 0.2, vs E06-A: not comparable
+[Ffull] 42: epoch 13, val BCE 0.6513, threshold 0.1
+[F423] wrote probs_F423.npz: 4,218 bytes
+[Ffull] wrote probs_Ffull.npz: 4,207 bytes
+/usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[lr] full lr 1e-05: fit 96, validation 32
+  epoch 1: train BCE 0.6945, val BCE 0.65718 *, 52.1 fit/s, 224.9 val/s, micro 18 (GC 0), peak 9.04 GiB
+[lr] full lr 2e-05: fit 96, validation 32
+  epoch 1: train BCE 0.6942, val BCE 0.65539 *, 57.7 fit/s, 224.7 val/s, micro 18 (GC 0), peak 9.04 GiB
+[lr] full lr 5e-05: fit 96, validation 32
+  epoch 1: train BCE 0.6895, val BCE 0.66670 *, 56.2 fit/s, 224.2 val/s, micro 18 (GC 0), peak 9.04 GiB
+[lr] chosen encoder lr 2e-05 (full)
+[D423] 42: fit 96, validation 32, test 32, lr 2e-05
+  epoch 1: train BCE 0.6942, val BCE 0.65539 *, 57.6 fit/s, 221.6 val/s, micro 18 (GC 0), peak 9.04 GiB
+[D423] 42: best epoch 1, val BCE 0.65539, threshold always_fallback, train 0.0 min, test 231.9/s
+[D423] wrote probs_D423.npz: 4,209 bytes
+/usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[Dfull] 42: fit 96, validation 32, test 32, lr 2e-05
+  epoch 1: train BCE 0.6908, val BCE 0.66089 *, 20.9 fit/s, 74.3 val/s, micro 29 (GC 6), peak 9.04 GiB
+[Dfull] 42: best epoch 1, val BCE 0.66089, threshold 0.01, train 0.1 min, test 68.0/s
+[Dfull] wrote probs_Dfull.npz: 4,206 bytes
+evaluated 42: F423 0.7188, Ffull 0.6562, D423 0.6250, Dfull 0.6875
+[smoke] done in 49 s; outputs in /runs/smoke/a100-40gb_full_bf16_gc2048_8451555/out
+{
+  "started_utc": "2026-11-20T03:54:55.917003+00:00",
+  "options": {
+    "stage": "smoke",
+    "deep": "full",
+    "amp": "bf16",
+    "inputs": "/root/repo/thesis/experiments/07_deep_finetune_long_context/inputs/e07_inputs.json.xz",
+    "out": "/runs/smoke/a100-40gb_full_bf16_gc2048_8451555/out",
+    "log_dir": "/runs/smoke/a100-40gb_full_bf16_gc2048_8451555/live_logs",
+    "vram_cap": "none",
+    "gc_tokens": "2048",
+    "save_checkpoint_for": "",
+    "micro_cap": "2048",
+    "smoke_max_content": "None",
+    "smoke_lr": "None"
+  },
+  "rows": {
+    "fit": 96,
+    "valid": 32,
+    "test": 32,
+    "content_over_423": 57,
+    "content_over_2046": 14,
+    "longest_content": 2600
+  },
+  "timings": {
+    "frozen_seconds": 8.748437345,
+    "lr_seconds": 11.596690122000002,
+    "D423_seconds": 4.866707980999998,
+    "Dfull_seconds": 8.61406161,
+    "eval_seconds": 2.0522888840000064,
+    "wall_seconds": 49.100719513
+  },
+  "torch": {
+    "deterministic": true,
+    "cublas_workspace_config": ":4096:8",
+    "float32_matmul_precision": "highest",
+    "torch_threads": 2,
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "gpu_capability": "8.0",
+    "bf16_supported": true,
+    "vram_total_bytes": 42429251584,
+    "vram_free_at_start_bytes": 41916694528,
+    "allocator_cap_bytes": null,
+    "allocator_cap_rule": "no cap"
+  },
+  "e06_batch_parity": {
+    "available": false
+  },
+  "peak_vram_frozen_bytes": 3098278400,
+  "D423": {
+    "train_samples_per_s": 57.58687919813058,
+    "eval_samples_per_s": 221.59645230727745,
+    "test_samples_per_s": 231.90278664171282,
+    "peak_allocated_bytes": 9710037504,
+    "peak_reserved_bytes": 10395582464,
+    "micro_batches": 18,
+    "checkpointed_micro_batches": 0,
+    "skipped_steps": 0,
+    "val_bce": 0.6553932240778766,
+    "reused_stage0": null,
+    "parameters": {
+      "encoder": 394781696,
+      "head": 135828,
+      "trainable": 394917524
+    },
+    "checkpoint": null,
+    "checkpoint_note": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+  },
+  "Dfull": {
+    "train_samples_per_s": 20.899093337376748,
+    "eval_samples_per_s": 74.2789953791871,
+    "test_samples_per_s": 68.01112850793272,
+    "peak_allocated_bytes": 9710690816,
+    "peak_reserved_bytes": 10559160320,
+    "micro_batches": 29,
+    "checkpointed_micro_batches": 6,
+    "skipped_steps": 0,
+    "val_bce": 0.6608930407595721,
+    "reused_stage0": null,
+    "parameters": {
+      "encoder": 394781696,
+      "head": 135828,
+      "trainable": 394917524
+    },
+    "checkpoint": null,
+    "checkpoint_note": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+  },
+  "lr": 2e-05,
+  "contrasts": {
+    "C1_raw": -0.09375,
+    "C2_raw": -0.0625,
+    "C3_raw": 0.0625,
+    "C4_raw": -0.0625,
+    "C5_raw": -0.03125,
+    "C1_gate": -0.03125,
+    "C2_gate": 0.0625,
+    "C3_gate": 0.0625,
+    "C4_gate": 0.0625,
+    "C5_gate": 0.03125
+  },
+  "finished_utc": "2026-11-20T03:55:45.017729+00:00"
+}
+
+{'stage': 'smoke', 'tag': 'a100-40gb_full_bf16_gc2048_8451555', 'commit': '8451555416d57f75fd32428e591f917367644415', 'exit_code': 0, 'seconds': 58.16497015953064, 'child_max_rss_gib': 7.875205993652344, 'gpu': 'NVIDIA A100-SXM4-40GB, 610.57.04, 40960 MiB, 400.00 W', 'out': '/runs/smoke/a100-40gb_full_bf16_gc2048_8451555/out', 'log': '/runs/smoke/a100-40gb_full_bf16_gc2048_8451555/live_logs/smoke.log'}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-vDrEnJSgmoshka8G4r7SWX

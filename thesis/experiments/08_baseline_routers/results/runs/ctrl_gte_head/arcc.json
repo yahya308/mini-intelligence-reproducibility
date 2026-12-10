@@ -1,0 +1,109 @@
+{
+  "method": "ctrl_gte_head",
+  "label": "arcc",
+  "run_hash": "33583199be556a00ea0d4e9c8b4541b1d612c03914e0642800f7cf1a26497bfc",
+  "config": {
+    "control": "gte_head",
+    "recipe": "E06 train.fit_arm('A')",
+    "device": "cpu",
+    "split": {
+      "train": "c5dd77435c7cce789acded6b9f3dd8073c43365383557a04f77016fa2cc21be6",
+      "test": "16fb967564ce707330370664beafb7e71cacde1b2a9a528f91d650066f7de4b0",
+      "fit": "a9ed0a11ecaf098d1276d9f1e96b57c961d91f21f7f8a4e17568e7386a4a35fd",
+      "valid": "4d98b5850aa7071b2b77e0a792895747e8831fb4d25488e19aaf00e8858343a0"
+    }
+  },
+  "seconds": 5.009549300069921,
+  "training": {
+    "best_epoch": 5,
+    "min_val_bce": 0.5418262481689453,
+    "history": [
+      {
+        "epoch": 1,
+        "train_bce": 0.5831925878515986,
+        "val_bce": 0.560179591178894
+      },
+      {
+        "epoch": 2,
+        "train_bce": 0.5398087562602469,
+        "val_bce": 0.5459795594215393
+      },
+      {
+        "epoch": 3,
+        "train_bce": 0.5237063323758838,
+        "val_bce": 0.54693204164505
+      },
+      {
+        "epoch": 4,
+        "train_bce": 0.5105320949732298,
+        "val_bce": 0.542381763458252
+      },
+      {
+        "epoch": 5,
+        "train_bce": 0.49906211373795983,
+        "val_bce": 0.5418262481689453
+      },
+      {
+        "epoch": 6,
+        "train_bce": 0.4879777441015985,
+        "val_bce": 0.5451802015304565
+      },
+      {
+        "epoch": 7,
+        "train_bce": 0.4789662306909007,
+        "val_bce": 0.5426240563392639
+      },
+      {
+        "epoch": 8,
+        "train_bce": 0.46852249566105647,
+        "val_bce": 0.5591230988502502
+      },
+      {
+        "epoch": 9,
+        "train_bce": 0.46394173807511013,
+        "val_bce": 0.5512621402740479
+      },
+      {
+        "epoch": 10,
+        "train_bce": 0.45080437568846704,
+        "val_bce": 0.5614727139472961
+      },
+      {
+        "epoch": 11,
+        "train_bce": 0.44310290100804384,
+        "val_bce": 0.5612860321998596
+      },
+      {
+        "epoch": 12,
+        "train_bce": 0.4376630105863818,
+        "val_bce": 0.5613839626312256
+      },
+      {
+        "epoch": 13,
+        "train_bce": 0.42958382967004816,
+        "val_bce": 0.5678576827049255
+      },
+      {
+        "epoch": 14,
+        "train_bce": 0.42707802973537246,
+        "val_bce": 0.5703936815261841
+      },
+      {
+        "epoch": 15,
+        "train_bce": 0.41871640721065173,
+        "val_bce": 0.5786223411560059
+      },
+      {
+        "epoch": 16,
+        "train_bce": 0.4105769604099421,
+        "val_bce": 0.5860927104949951
+      }
+    ],
+    "trainable_parameters": 468628
+  },
+  "outputs": ".cache/runs/ctrl_gte_head/arcc.npz",
+  "outputs_sha256": "2824f6943b61e4fa5e31f30491faa6a3eb24a529e0deccd9bf55fb1afb87f48a",
+  "written_utc": "2026-12-04T16:53:10.200716+00:00",
+  "git_commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef",
+  "git_dirty": false
+}

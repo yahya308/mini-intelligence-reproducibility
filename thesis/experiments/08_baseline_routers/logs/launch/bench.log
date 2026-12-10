@@ -1,0 +1,17 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-EUgSyG6Th9dvQlvAyh4kgC
+✓ Created objects.
+├── ✓ Uploaded 
+│   <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experi
+│   ments\08_baseline_routers\modal_runs.py
+├── ✓ Created Function run_embedllm.
+├── ✓ Created Function run_graphrouter.
+├── ✓ Created Function phase2_watch.
+├── ✓ Created Function bench_remote.
+└── ✓ Created Function tests_remote.
+{"L4": {"codes": {"single": 0, "packed": [0, 0]}, "environment": {"nvidia_smi": "NVIDIA L4, 620.70.06, 23034 MiB", "modal_task_id": "ta-01M90EDTMYF69DMVCNCQSMHYJR", "region": "us-central", "function_call_id": "fc-01M90EDT7H0GB41AAWT649G678"}}}
+{"L40S": {"codes": {"single": 0, "packed": [0, 0]}, "environment": {"nvidia_smi": "NVIDIA L40S, 620.70.06, 49140 MiB", "modal_task_id": "ta-01M90EZB2EV2V1VR38PQVQWR5R", "region": "us-east", "function_call_id": "fc-01M90EZAMH75B15TT3SQPS5Y7D"}}}
+wrote <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\results\modal_benchmark_raw.json; summarize with: python -I modal_launch.py bench-summary
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-EUgSyG6Th9dvQlvAyh4kgC

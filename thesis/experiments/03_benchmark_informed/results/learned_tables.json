@@ -1,0 +1,1167 @@
+{
+    "42": {
+        "order_0": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 1151,
+                    "specialist": "NVIDIA-Nemotron-Nano-9B-v2",
+                    "specialist_train_acc": 0.7637,
+                    "best_single_train_acc": 0.742,
+                    "cv_gain": 0.0217,
+                    "gate_passed": true,
+                    "final_model": "NVIDIA-Nemotron-Nano-9B-v2"
+                },
+                "code": {
+                    "train_queries": 1001,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.6613,
+                    "best_single_train_acc": 0.6374,
+                    "cv_gain": 0.024,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "medical": {
+                    "train_queries": 842,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8005,
+                    "best_single_train_acc": 0.7791,
+                    "cv_gain": 0.0214,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 870,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7437,
+                    "best_single_train_acc": 0.7437,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 305,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8328,
+                    "best_single_train_acc": 0.7902,
+                    "cv_gain": 0.0426,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2526,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6873,
+                    "best_single_train_acc": 0.6873,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1309,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.5027,
+                    "best_single_train_acc": 0.4996,
+                    "cv_gain": -0.0252,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "general": {
+                    "train_queries": 27,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.8148,
+                    "best_single_train_acc": 0.7778,
+                    "cv_gain": -0.0741,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        },
+        "order_1": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 1144,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.7657,
+                    "best_single_train_acc": 0.764,
+                    "cv_gain": -0.0131,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "code": {
+                    "train_queries": 888,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.6464,
+                    "best_single_train_acc": 0.6318,
+                    "cv_gain": 0.0146,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "medical": {
+                    "train_queries": 847,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.7981,
+                    "best_single_train_acc": 0.7792,
+                    "cv_gain": 0.0189,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 876,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7454,
+                    "best_single_train_acc": 0.7454,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 247,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.83,
+                    "best_single_train_acc": 0.7652,
+                    "cv_gain": 0.0648,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2655,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6806,
+                    "best_single_train_acc": 0.6806,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1319,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.5011,
+                    "best_single_train_acc": 0.4996,
+                    "cv_gain": -0.025,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "general": {
+                    "train_queries": 55,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.8,
+                    "best_single_train_acc": 0.8,
+                    "cv_gain": -0.0545,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        },
+        "order_2": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 995,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.796,
+                    "best_single_train_acc": 0.7809,
+                    "cv_gain": 0.009,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "code": {
+                    "train_queries": 977,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6366,
+                    "best_single_train_acc": 0.6366,
+                    "cv_gain": -0.0061,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "medical": {
+                    "train_queries": 834,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8022,
+                    "best_single_train_acc": 0.783,
+                    "cv_gain": 0.0192,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 879,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7463,
+                    "best_single_train_acc": 0.7463,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 256,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8438,
+                    "best_single_train_acc": 0.7695,
+                    "cv_gain": 0.0742,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2756,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.68,
+                    "best_single_train_acc": 0.68,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1320,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.5015,
+                    "best_single_train_acc": 0.4977,
+                    "cv_gain": -0.0242,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "general": {
+                    "train_queries": 14,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7857,
+                    "best_single_train_acc": 0.7857,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        }
+    },
+    "999": {
+        "order_0": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 1134,
+                    "specialist": "NVIDIA-Nemotron-Nano-9B-v2",
+                    "specialist_train_acc": 0.7663,
+                    "best_single_train_acc": 0.7522,
+                    "cv_gain": 0.0141,
+                    "gate_passed": true,
+                    "final_model": "NVIDIA-Nemotron-Nano-9B-v2"
+                },
+                "code": {
+                    "train_queries": 997,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.658,
+                    "best_single_train_acc": 0.6329,
+                    "cv_gain": 0.0251,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "medical": {
+                    "train_queries": 839,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8105,
+                    "best_single_train_acc": 0.7747,
+                    "cv_gain": 0.0358,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 869,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7434,
+                    "best_single_train_acc": 0.7434,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 322,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.823,
+                    "best_single_train_acc": 0.7764,
+                    "cv_gain": 0.0466,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2512,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6982,
+                    "best_single_train_acc": 0.6982,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1320,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.4985,
+                    "best_single_train_acc": 0.4902,
+                    "cv_gain": -0.0106,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "general": {
+                    "train_queries": 38,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.8947,
+                    "best_single_train_acc": 0.8947,
+                    "cv_gain": -0.0789,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        },
+        "order_1": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 1147,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.7698,
+                    "best_single_train_acc": 0.762,
+                    "cv_gain": 0.0078,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "code": {
+                    "train_queries": 886,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.6512,
+                    "best_single_train_acc": 0.6377,
+                    "cv_gain": 0.0135,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "medical": {
+                    "train_queries": 846,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8073,
+                    "best_single_train_acc": 0.7754,
+                    "cv_gain": 0.0319,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 871,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7474,
+                    "best_single_train_acc": 0.7474,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 241,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8133,
+                    "best_single_train_acc": 0.7427,
+                    "cv_gain": 0.0705,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2651,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6926,
+                    "best_single_train_acc": 0.6926,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1322,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.497,
+                    "best_single_train_acc": 0.4909,
+                    "cv_gain": -0.0197,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "general": {
+                    "train_queries": 67,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.8358,
+                    "best_single_train_acc": 0.8209,
+                    "cv_gain": -0.0299,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        },
+        "order_2": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 987,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.7994,
+                    "best_single_train_acc": 0.7822,
+                    "cv_gain": 0.0172,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "code": {
+                    "train_queries": 981,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.6514,
+                    "best_single_train_acc": 0.6442,
+                    "cv_gain": -0.0041,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "medical": {
+                    "train_queries": 840,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8107,
+                    "best_single_train_acc": 0.7786,
+                    "cv_gain": 0.0321,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 872,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7466,
+                    "best_single_train_acc": 0.7466,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 255,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8235,
+                    "best_single_train_acc": 0.7451,
+                    "cv_gain": 0.0784,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2749,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6915,
+                    "best_single_train_acc": 0.6915,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1328,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.4985,
+                    "best_single_train_acc": 0.4895,
+                    "cv_gain": -0.0098,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "general": {
+                    "train_queries": 19,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7895,
+                    "best_single_train_acc": 0.7895,
+                    "cv_gain": -0.0526,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        }
+    },
+    "2024": {
+        "order_0": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 1128,
+                    "specialist": "NVIDIA-Nemotron-Nano-9B-v2",
+                    "specialist_train_acc": 0.7473,
+                    "best_single_train_acc": 0.7402,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "code": {
+                    "train_queries": 995,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.6523,
+                    "best_single_train_acc": 0.6201,
+                    "cv_gain": 0.0322,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "medical": {
+                    "train_queries": 849,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8068,
+                    "best_single_train_acc": 0.7856,
+                    "cv_gain": 0.0212,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 869,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7422,
+                    "best_single_train_acc": 0.7422,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 297,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8451,
+                    "best_single_train_acc": 0.7744,
+                    "cv_gain": 0.0707,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2541,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6934,
+                    "best_single_train_acc": 0.6934,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1315,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.4905,
+                    "best_single_train_acc": 0.476,
+                    "cv_gain": 0.0008,
+                    "gate_passed": true,
+                    "final_model": "glm-4-9b-chat"
+                },
+                "general": {
+                    "train_queries": 37,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.8378,
+                    "best_single_train_acc": 0.8378,
+                    "cv_gain": -0.0541,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        },
+        "order_1": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 1123,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.764,
+                    "best_single_train_acc": 0.764,
+                    "cv_gain": -0.0045,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "code": {
+                    "train_queries": 886,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.6512,
+                    "best_single_train_acc": 0.6208,
+                    "cv_gain": 0.0305,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "medical": {
+                    "train_queries": 850,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8047,
+                    "best_single_train_acc": 0.7871,
+                    "cv_gain": 0.0176,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 867,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7439,
+                    "best_single_train_acc": 0.7439,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 238,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8235,
+                    "best_single_train_acc": 0.7353,
+                    "cv_gain": 0.0882,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2682,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6838,
+                    "best_single_train_acc": 0.6838,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1324,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.4902,
+                    "best_single_train_acc": 0.4766,
+                    "cv_gain": 0.0008,
+                    "gate_passed": true,
+                    "final_model": "glm-4-9b-chat"
+                },
+                "general": {
+                    "train_queries": 61,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.8361,
+                    "best_single_train_acc": 0.8361,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        },
+        "order_2": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 987,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.7872,
+                    "best_single_train_acc": 0.773,
+                    "cv_gain": 0.0142,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "code": {
+                    "train_queries": 983,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.6348,
+                    "best_single_train_acc": 0.6195,
+                    "cv_gain": 0.0153,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "medical": {
+                    "train_queries": 839,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8057,
+                    "best_single_train_acc": 0.789,
+                    "cv_gain": 0.0167,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 872,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7431,
+                    "best_single_train_acc": 0.7431,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 245,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.849,
+                    "best_single_train_acc": 0.751,
+                    "cv_gain": 0.098,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2761,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6896,
+                    "best_single_train_acc": 0.6896,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1325,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.4898,
+                    "best_single_train_acc": 0.4747,
+                    "cv_gain": 0.0015,
+                    "gate_passed": true,
+                    "final_model": "glm-4-9b-chat"
+                },
+                "general": {
+                    "train_queries": 19,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7368,
+                    "best_single_train_acc": 0.7368,
+                    "cv_gain": -0.2105,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        }
+    },
+    "2025": {
+        "order_0": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 1135,
+                    "specialist": "NVIDIA-Nemotron-Nano-9B-v2",
+                    "specialist_train_acc": 0.7674,
+                    "best_single_train_acc": 0.7463,
+                    "cv_gain": 0.0211,
+                    "gate_passed": true,
+                    "final_model": "NVIDIA-Nemotron-Nano-9B-v2"
+                },
+                "code": {
+                    "train_queries": 993,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.6586,
+                    "best_single_train_acc": 0.6274,
+                    "cv_gain": 0.0312,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "medical": {
+                    "train_queries": 848,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8031,
+                    "best_single_train_acc": 0.7818,
+                    "cv_gain": 0.0212,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 867,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7405,
+                    "best_single_train_acc": 0.7405,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 324,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.821,
+                    "best_single_train_acc": 0.7809,
+                    "cv_gain": 0.0401,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2506,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6923,
+                    "best_single_train_acc": 0.6923,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1320,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.5023,
+                    "best_single_train_acc": 0.4917,
+                    "cv_gain": -0.0076,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "general": {
+                    "train_queries": 40,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.9,
+                    "best_single_train_acc": 0.875,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        },
+        "order_1": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 1146,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.7731,
+                    "best_single_train_acc": 0.7644,
+                    "cv_gain": 0.0087,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "code": {
+                    "train_queries": 884,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.6505,
+                    "best_single_train_acc": 0.6278,
+                    "cv_gain": -0.0023,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "medical": {
+                    "train_queries": 850,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8024,
+                    "best_single_train_acc": 0.7847,
+                    "cv_gain": 0.0176,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 864,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7442,
+                    "best_single_train_acc": 0.7442,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 258,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8062,
+                    "best_single_train_acc": 0.7403,
+                    "cv_gain": 0.0659,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2633,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.684,
+                    "best_single_train_acc": 0.684,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1325,
+                    "specialist": "gemma-2-9b-it",
+                    "specialist_train_acc": 0.5011,
+                    "best_single_train_acc": 0.4928,
+                    "cv_gain": -0.0068,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "general": {
+                    "train_queries": 73,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.8356,
+                    "best_single_train_acc": 0.8356,
+                    "cv_gain": -0.0274,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        },
+        "order_2": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 993,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.7956,
+                    "best_single_train_acc": 0.7754,
+                    "cv_gain": 0.0091,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "code": {
+                    "train_queries": 980,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.6367,
+                    "best_single_train_acc": 0.6316,
+                    "cv_gain": -0.0092,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "medical": {
+                    "train_queries": 837,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8053,
+                    "best_single_train_acc": 0.7885,
+                    "cv_gain": 0.0167,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 867,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7439,
+                    "best_single_train_acc": 0.7439,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 267,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8277,
+                    "best_single_train_acc": 0.7566,
+                    "cv_gain": 0.0712,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2742,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6864,
+                    "best_single_train_acc": 0.6864,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1328,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.503,
+                    "best_single_train_acc": 0.4917,
+                    "cv_gain": -0.0053,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "general": {
+                    "train_queries": 19,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.8421,
+                    "best_single_train_acc": 0.8421,
+                    "cv_gain": -0.0526,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        }
+    },
+    "3407": {
+        "order_0": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 1148,
+                    "specialist": "NVIDIA-Nemotron-Nano-9B-v2",
+                    "specialist_train_acc": 0.7491,
+                    "best_single_train_acc": 0.7387,
+                    "cv_gain": 0.0052,
+                    "gate_passed": true,
+                    "final_model": "NVIDIA-Nemotron-Nano-9B-v2"
+                },
+                "code": {
+                    "train_queries": 997,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.659,
+                    "best_single_train_acc": 0.6199,
+                    "cv_gain": 0.0391,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "medical": {
+                    "train_queries": 846,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8026,
+                    "best_single_train_acc": 0.7683,
+                    "cv_gain": 0.0343,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 870,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7253,
+                    "best_single_train_acc": 0.7253,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 296,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8142,
+                    "best_single_train_acc": 0.7804,
+                    "cv_gain": 0.0338,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2524,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6866,
+                    "best_single_train_acc": 0.6866,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1320,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.4947,
+                    "best_single_train_acc": 0.4871,
+                    "cv_gain": -0.0083,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "general": {
+                    "train_queries": 31,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.9032,
+                    "best_single_train_acc": 0.871,
+                    "cv_gain": -0.0645,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        },
+        "order_1": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 1153,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.7615,
+                    "best_single_train_acc": 0.7563,
+                    "cv_gain": 0.0052,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "code": {
+                    "train_queries": 893,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.6473,
+                    "best_single_train_acc": 0.6148,
+                    "cv_gain": 0.0325,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "medical": {
+                    "train_queries": 846,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8038,
+                    "best_single_train_acc": 0.773,
+                    "cv_gain": 0.0307,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 873,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7285,
+                    "best_single_train_acc": 0.7285,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 234,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.7991,
+                    "best_single_train_acc": 0.7521,
+                    "cv_gain": 0.047,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2646,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6788,
+                    "best_single_train_acc": 0.6788,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1327,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.4943,
+                    "best_single_train_acc": 0.4883,
+                    "cv_gain": -0.0098,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "general": {
+                    "train_queries": 60,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.85,
+                    "best_single_train_acc": 0.8333,
+                    "cv_gain": -0.0333,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        },
+        "order_2": {
+            "best_single": "Qwen3-8B",
+            "types": {
+                "math": {
+                    "train_queries": 1011,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.7883,
+                    "best_single_train_acc": 0.7656,
+                    "cv_gain": 0.0227,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "code": {
+                    "train_queries": 975,
+                    "specialist": "GLM-Z1-9B-0414",
+                    "specialist_train_acc": 0.6451,
+                    "best_single_train_acc": 0.6246,
+                    "cv_gain": 0.0205,
+                    "gate_passed": true,
+                    "final_model": "GLM-Z1-9B-0414"
+                },
+                "medical": {
+                    "train_queries": 842,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.804,
+                    "best_single_train_acc": 0.7743,
+                    "cv_gain": 0.0297,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "finance": {
+                    "train_queries": 877,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.7286,
+                    "best_single_train_acc": 0.7286,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "science": {
+                    "train_queries": 243,
+                    "specialist": "DeepSeek-R1-0528-Qwen3-8B",
+                    "specialist_train_acc": 0.8148,
+                    "best_single_train_acc": 0.7531,
+                    "cv_gain": 0.0617,
+                    "gate_passed": true,
+                    "final_model": "DeepSeek-R1-0528-Qwen3-8B"
+                },
+                "logic": {
+                    "train_queries": 2739,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.6809,
+                    "best_single_train_acc": 0.6809,
+                    "cv_gain": 0.0,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                },
+                "emotion": {
+                    "train_queries": 1330,
+                    "specialist": "glm-4-9b-chat",
+                    "specialist_train_acc": 0.4947,
+                    "best_single_train_acc": 0.4857,
+                    "cv_gain": 0.0008,
+                    "gate_passed": true,
+                    "final_model": "glm-4-9b-chat"
+                },
+                "general": {
+                    "train_queries": 15,
+                    "specialist": "Qwen3-8B",
+                    "specialist_train_acc": 0.8667,
+                    "best_single_train_acc": 0.8667,
+                    "cv_gain": -0.0667,
+                    "gate_passed": false,
+                    "final_model": "Qwen3-8B"
+                }
+            }
+        }
+    }
+}

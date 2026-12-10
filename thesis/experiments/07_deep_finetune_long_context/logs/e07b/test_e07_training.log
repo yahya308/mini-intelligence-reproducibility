@@ -1,0 +1,22 @@
+test_batches_come_from_one_chunk_and_are_length_sorted (__main__.BucketingTests.test_batches_come_from_one_chunk_and_are_length_sorted) ... ok
+test_deterministic_for_a_seed (__main__.BucketingTests.test_deterministic_for_a_seed) ... ok
+test_eval_batches_sorted_by_length (__main__.BucketingTests.test_eval_batches_sorted_by_length) ... ok
+test_every_fit_query_once_per_epoch_and_batch_sizes (__main__.BucketingTests.test_every_fit_query_once_per_epoch_and_batch_sizes) ... ok
+test_micro_batches_respect_the_token_cap (__main__.BucketingTests.test_micro_batches_respect_the_token_cap) ... ok
+test_full_checkpoint_is_fp32_and_reloads_exactly (__main__.GuardTests.test_full_checkpoint_is_fp32_and_reloads_exactly) ... ok
+test_gradscaler_skips_abort_training (__main__.GuardTests.test_gradscaler_skips_abort_training) ... ok
+test_nonfinite_loss_raises_in_any_precision (__main__.GuardTests.test_nonfinite_loss_raises_in_any_precision) ... ok
+test_early_stopping_patience_two_and_earliest_tie (__main__.ScheduleAndStoppingTests.test_early_stopping_patience_two_and_earliest_tie) ... ok
+test_linear_warmup_then_decay_to_zero (__main__.ScheduleAndStoppingTests.test_linear_warmup_then_decay_to_zero) ... ok
+test_training_stops_after_two_bad_epochs_and_restores_the_best_state (__main__.ScheduleAndStoppingTests.test_training_stops_after_two_bad_epochs_and_restores_the_best_state) ... ok
+test_accumulation_loss_scaling_matches_one_batch (__main__.VariantTests.test_accumulation_loss_scaling_matches_one_batch)
+sum-BCE / (rows in logical batch x 20), summed over micro-batches == mean BCE of the batch (toy, fp32). ... ok
+test_both_variants_run_end_to_end_on_cpu (__main__.VariantTests.test_both_variants_run_end_to_end_on_cpu) ... ok
+test_full_variant_trains_everything_without_decay_on_norms (__main__.VariantTests.test_full_variant_trains_everything_without_decay_on_norms) ... ok
+test_lora_variant_trains_only_adapters_and_head (__main__.VariantTests.test_lora_variant_trains_only_adapters_and_head) ... ok
+test_padding_does_not_leak_into_cls (__main__.VariantTests.test_padding_does_not_leak_into_cls) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 3.634s
+
+OK

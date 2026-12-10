@@ -1,0 +1,187 @@
+{
+    "option_truncation": {
+        "head_max_len": 192,
+        "full_option_tokens_total": 288,
+        "instruction_tokens_kept": 33,
+        "seen_by_laya": {
+            "A: DeepHermes-3-Llama-3-8B-Preview": "A: DeepHermes-",
+            "B: DeepSeek-R1-0528-Qwen3-8B": "B: DeepSeek-R",
+            "C: DeepSeek-R1-Distill-Qwen-7B": "C: DeepSeek-R",
+            "D: Fin-R1": "D: Fin-R1",
+            "E: GLM-Z1-9B-0414": "E: GLM-Z1",
+            "F: Intern-S1-mini": "F: Intern-S1-",
+            "G: Llama-3.1-8B-Instruct": "G: Llama-3.",
+            "H: Llama-3.1-8B-UltraMedical": "H: Llama-3.",
+            "I: Llama-3.1-Nemotron-Nano-8B-v1": "I: Llama-3.",
+            "J: MiMo-7B-RL-0530": "J: MiMo-7B",
+            "K: MiniCPM4.1-8B": "K: MiniCPM4.",
+            "L: NVIDIA-Nemotron-Nano-9B-v2": "L: NVIDIA-N",
+            "M: OpenThinker3-7B": "M: OpenThinker3-",
+            "N: Qwen2.5-Coder-7B-Instruct": "N: Qwen2.5",
+            "O: Qwen3-8B": "O: Qwen3-8",
+            "P: cogito-v1-preview-llama-8B": "P: cogito-v",
+            "Q: gemma-2-9b-it": "Q: gemma-2-",
+            "R: glm-4-9b-chat": "R: glm-4-",
+            "S: granite-3.3-8b-instruct": "S: granite-3.3",
+            "T: internlm3-8b-instruct": "T: internlm3-8"
+        },
+        "indistinguishable_groups": [
+            [
+                "B: DeepSeek-R1-0528-Qwen3-8B",
+                "C: DeepSeek-R1-Distill-Qwen-7B"
+            ],
+            [
+                "G: Llama-3.1-8B-Instruct",
+                "H: Llama-3.1-8B-UltraMedical",
+                "I: Llama-3.1-Nemotron-Nano-8B-v1"
+            ]
+        ]
+    },
+    "query_truncation": {
+        "query_token_room": 316,
+        "truncated_share": 0.4633742705339256,
+        "median_query_tokens": 294.0,
+        "by_dataset": {
+            "aime": {
+                "median_tokens": 154.5,
+                "truncated_share": 0.0167
+            },
+            "bbh": {
+                "median_tokens": 432.0,
+                "truncated_share": 0.5898
+            },
+            "emorynlp": {
+                "median_tokens": 364.0,
+                "truncated_share": 0.6571
+            },
+            "finqa": {
+                "median_tokens": 930.0,
+                "truncated_share": 0.9869
+            },
+            "gpqa": {
+                "median_tokens": 220.5,
+                "truncated_share": 0.1717
+            },
+            "humaneval": {
+                "median_tokens": 312.0,
+                "truncated_share": 0.4878
+            },
+            "kandk": {
+                "median_tokens": 228.0,
+                "truncated_share": 0.0
+            },
+            "korbench": {
+                "median_tokens": 957.0,
+                "truncated_share": 0.9912
+            },
+            "livecodebench": {
+                "median_tokens": 549.0,
+                "truncated_share": 0.9649
+            },
+            "math500": {
+                "median_tokens": 113.0,
+                "truncated_share": 0.03
+            },
+            "mathbench": {
+                "median_tokens": 138.0,
+                "truncated_share": 0.0
+            },
+            "mbpp": {
+                "median_tokens": 102.0,
+                "truncated_share": 0.0092
+            },
+            "medqa": {
+                "median_tokens": 241.0,
+                "truncated_share": 0.1618
+            },
+            "meld": {
+                "median_tokens": 249.0,
+                "truncated_share": 0.2508
+            },
+            "mmlupro": {
+                "median_tokens": 200.0,
+                "truncated_share": 0.1818
+            }
+        }
+    },
+    "laya_minus_random": {
+        "mean": -0.014184304503092066,
+        "ci95": [
+            -0.02077366954098075,
+            -0.007486063931713267
+        ],
+        "bootstrap_samples": 2000
+    },
+    "confidence_correlation_with_score": {
+        "laya_confidence": 0.0011281533028381844,
+        "laya_answer_confidence": 0.0061779732234313964
+    },
+    "query_difficulty": {
+        "no_model_solves": 0.09581046947130041,
+        "all_models_solve": 0.02717533315913248,
+        "solved_by_1_to_3_models": 0.11950178555874924
+    },
+    "choice_dataset_nmi": 0.21791962664235212,
+    "top_choice_by_dataset": {
+        "aime": {
+            "model": "Llama-3.1-8B-Instruct",
+            "share": 0.5833
+        },
+        "bbh": {
+            "model": "Llama-3.1-8B-Instruct",
+            "share": 0.5491
+        },
+        "emorynlp": {
+            "model": "DeepSeek-R1-Distill-Qwen-7B",
+            "share": 0.4505
+        },
+        "finqa": {
+            "model": "Fin-R1",
+            "share": 0.6077
+        },
+        "gpqa": {
+            "model": "DeepSeek-R1-Distill-Qwen-7B",
+            "share": 0.4091
+        },
+        "humaneval": {
+            "model": "DeepSeek-R1-Distill-Qwen-7B",
+            "share": 0.689
+        },
+        "kandk": {
+            "model": "Llama-3.1-8B-Instruct",
+            "share": 0.5814
+        },
+        "korbench": {
+            "model": "DeepSeek-R1-Distill-Qwen-7B",
+            "share": 0.3536
+        },
+        "livecodebench": {
+            "model": "Llama-3.1-8B-Instruct",
+            "share": 0.4569
+        },
+        "math500": {
+            "model": "Llama-3.1-8B-Instruct",
+            "share": 0.768
+        },
+        "mathbench": {
+            "model": "DeepSeek-R1-Distill-Qwen-7B",
+            "share": 0.3533
+        },
+        "mbpp": {
+            "model": "Llama-3.1-8B-Instruct",
+            "share": 0.5534
+        },
+        "medqa": {
+            "model": "Llama-3.1-8B-Instruct",
+            "share": 0.4721
+        },
+        "meld": {
+            "model": "Fin-R1",
+            "share": 0.5438
+        },
+        "mmlupro": {
+            "model": "gemma-2-9b-it",
+            "share": 0.2897
+        }
+    }
+}

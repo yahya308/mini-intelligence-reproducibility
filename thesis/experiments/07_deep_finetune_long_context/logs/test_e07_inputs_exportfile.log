@@ -1,0 +1,9 @@
+test_committed_export_file_matches_its_manifest_and_e06 (__main__.ExportFileTests.test_committed_export_file_matches_its_manifest_and_e06) ... ok
+test_fresh_export_reproduces_e06_splits_and_labels (__main__.ExportFileTests.test_fresh_export_reproduces_e06_splits_and_labels) ... Wrote <LOCAL_APPDATA>\Temp\tmp98bm59hx\inputs.json.xz (1,935,228 bytes, sha256 25689e87c26de98408b51af2ca208948bdd315411f4219d062f8729073ec918f)
+ok
+test_reader_rejects_a_tampered_prompt (__main__.ExportFileTests.test_reader_rejects_a_tampered_prompt) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 36.100s
+
+OK

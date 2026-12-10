@@ -1,0 +1,12 @@
+{
+  "spec": {
+    "kind": "embedllm_grid",
+    "dim": 1024,
+    "lr": 0.001
+  },
+  "ok": true,
+  "seconds": 1402.4190263619998,
+  "finished_utc": "2026-12-04T17:17:21.381678+00:00",
+  "gpu": "NVIDIA L4",
+  "commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef"
+}

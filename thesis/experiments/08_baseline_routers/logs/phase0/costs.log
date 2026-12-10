@@ -1,0 +1,17 @@
+[00:23:13] costs: aime/hybrid done
+[00:23:14] costs: arcc/test done
+[00:23:15] costs: bbh/test done
+[00:23:16] costs: emorynlp/test done
+[00:23:18] costs: finqa/test done
+[00:23:18] costs: gpqa/test done
+[00:23:18] costs: humaneval/test done
+[00:23:20] costs: kandk/test done
+[00:23:23] costs: korbench/test done
+[00:23:26] costs: livecodebench/test done
+[00:23:28] costs: math500/test done
+[00:23:28] costs: mathbench/test done
+[00:23:31] costs: mbpp/test done
+[00:23:33] costs: medqa/test done
+[00:23:34] costs: meld/test done
+[00:23:35] costs: mmlupro/test_1000 done
+[00:23:36] [costs] 320 result files, cost matrix (12653, 20), total 44.6010 USD

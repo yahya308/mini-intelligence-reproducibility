@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "experiment": "E02_profile_assisted_zero_shot",
+  "provenance_policy": {
+    "benchmark_scores_used": false,
+    "benchmark_labels_used": false,
+    "profiles_based_on": "Official developer/model-card descriptions only",
+    "purpose": "Provide capability context to Laya without fine-tuning or benchmark-derived leakage."
+  },
+  "models": {
+    "DeepHermes-3-Llama-3-8B-Preview": {
+      "provider": "Nous Research",
+      "family": "Llama 3.1 8B",
+      "routing_description": "General-purpose instruction model with optional long-form reasoning. Official materials emphasize reasoning, multi-turn conversation, function calling, structured/JSON outputs and agentic use.",
+      "capability_tags": [
+        "general",
+        "reasoning",
+        "chat",
+        "function_calling",
+        "structured_output",
+        "agentic"
+      ],
+      "source_url": "https://huggingface.co/NousResearch/DeepHermes-3-Llama-3-8B-Preview",
+      "source_type": "official_model_card"
+    },
+    "DeepSeek-R1-0528-Qwen3-8B": {
+      "provider": "DeepSeek",
+      "family": "Qwen3 8B",
+      "routing_description": "Compact reasoning model obtained by distilling chain-of-thought from DeepSeek-R1-0528 into Qwen3-8B. Intended for difficult reasoning tasks, including mathematics and code-oriented reasoning.",
+      "capability_tags": [
+        "reasoning",
+        "math",
+        "code",
+        "general"
+      ],
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "source_type": "official_model_card"
+    },
+    "DeepSeek-R1-Distill-Qwen-7B": {
+      "provider": "DeepSeek",
+      "family": "Qwen 7B",
+      "routing_description": "Distilled reasoning model from the DeepSeek-R1 family, based on a Qwen backbone. Intended for step-by-step reasoning and problem solving, including mathematical and coding tasks.",
+      "capability_tags": [
+        "reasoning",
+        "math",
+        "code",
+        "general"
+      ],
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "source_type": "official_model_card"
+    },
+    "Fin-R1": {
+      "provider": "SUFE-AIFLM-Lab / FinStep.AI",
+      "family": "Qwen2.5 7B",
+      "routing_description": "Domain-specialized reasoning model for finance. Official materials describe it as targeting complex financial reasoning, financial calculations, analysis and decision-oriented financial tasks.",
+      "capability_tags": [
+        "finance",
+        "reasoning",
+        "analysis",
+        "math"
+      ],
+      "source_url": "https://github.com/SUFE-AIFLM-Lab/Fin-R1",
+      "source_type": "official_repository"
+    },
+    "GLM-Z1-9B-0414": {
+      "provider": "Z.ai",
+      "family": "GLM-4",
+      "routing_description": "Lightweight reasoning model with official emphasis on mathematical reasoning and general tasks, designed to balance capability with efficient local deployment.",
+      "capability_tags": [
+        "reasoning",
+        "math",
+        "general",
+        "instruction_following"
+      ],
+      "source_url": "https://huggingface.co/zai-org/GLM-Z1-9B-0414",
+      "source_type": "official_model_card"
+    },
+    "Intern-S1-mini": {
+      "provider": "InternLM / Shanghai AI Laboratory",
+      "family": "Intern-S1",
+      "routing_description": "Lightweight multimodal scientific reasoning model. Official materials emphasize scientific-domain tasks such as chemical structures, protein sequences, compound synthesis planning and general research-assistant use.",
+      "capability_tags": [
+        "science",
+        "reasoning",
+        "multimodal",
+        "chemistry",
+        "biology",
+        "research"
+      ],
+      "source_url": "https://huggingface.co/internlm/Intern-S1-mini",
+      "source_type": "official_model_card"
+    },
+    "Llama-3.1-8B-Instruct": {
+      "provider": "Meta",
+      "family": "Llama 3.1",
+      "routing_description": "General-purpose instruction-tuned chat model intended for multilingual dialogue, instruction following and broad text-generation tasks.",
+      "capability_tags": [
+        "general",
+        "chat",
+        "instruction_following",
+        "multilingual"
+      ],
+      "source_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+      "source_type": "official_model_card"
+    },
+    "Llama-3.1-8B-UltraMedical": {
+      "provider": "Tsinghua C3I Lab",
+      "family": "Llama 3.1 8B",
+      "routing_description": "Biomedical-specialized Llama model. Official materials target medical examination knowledge, biomedical literature comprehension and clinical knowledge.",
+      "capability_tags": [
+        "medical",
+        "biomedicine",
+        "clinical_knowledge",
+        "literature_comprehension",
+        "general"
+      ],
+      "source_url": "https://huggingface.co/TsinghuaC3I/Llama-3.1-8B-UltraMedical",
+      "source_type": "official_model_card"
+    },
+    "Llama-3.1-Nemotron-Nano-8B-v1": {
+      "provider": "NVIDIA",
+      "family": "Llama 3.1 8B",
+      "routing_description": "General-purpose reasoning and chat model post-trained for reasoning, RAG and tool calling. Official materials also cite supervised training for math, code, reasoning and tool-use tasks.",
+      "capability_tags": [
+        "reasoning",
+        "chat",
+        "math",
+        "code",
+        "rag",
+        "tool_calling",
+        "general"
+      ],
+      "source_url": "https://huggingface.co/nvidia/Llama-3.1-Nemotron-Nano-8B-v1",
+      "source_type": "official_model_card"
+    },
+    "MiMo-7B-RL-0530": {
+      "provider": "Xiaomi MiMo",
+      "family": "MiMo 7B",
+      "routing_description": "Reinforcement-learning-trained reasoning model developed to strengthen small-model reasoning. Official project materials emphasize mathematics, code reasoning, STEM reasoning and general reasoning.",
+      "capability_tags": [
+        "reasoning",
+        "math",
+        "code",
+        "stem",
+        "general"
+      ],
+      "source_url": "https://github.com/XiaomiMiMo/MiMo",
+      "source_type": "official_repository"
+    },
+    "MiniCPM4.1-8B": {
+      "provider": "OpenBMB",
+      "family": "MiniCPM 4.1",
+      "routing_description": "Efficient 8B model designed for end-side deployment with hybrid reasoning. Official materials emphasize reasoning, long-context processing and efficient generation.",
+      "capability_tags": [
+        "reasoning",
+        "long_context",
+        "general",
+        "efficient_inference",
+        "bilingual"
+      ],
+      "source_url": "https://github.com/OpenBMB/MiniCPM",
+      "source_type": "official_repository"
+    },
+    "NVIDIA-Nemotron-Nano-9B-v2": {
+      "provider": "NVIDIA",
+      "family": "Nemotron Nano v2",
+      "routing_description": "General-purpose model supporting both reasoning and non-reasoning modes. Official materials position it for reasoning, chat, coding, instruction following, RAG and agent applications.",
+      "capability_tags": [
+        "reasoning",
+        "chat",
+        "code",
+        "instruction_following",
+        "rag",
+        "agentic",
+        "general"
+      ],
+      "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2",
+      "source_type": "official_model_card"
+    },
+    "OpenThinker3-7B": {
+      "provider": "OpenThoughts",
+      "family": "Qwen2.5 7B",
+      "routing_description": "Open-data reasoning model fine-tuned on a large reasoning dataset containing mathematics, code and science problems. Intended primarily for complex reasoning tasks.",
+      "capability_tags": [
+        "reasoning",
+        "math",
+        "code",
+        "science"
+      ],
+      "source_url": "https://huggingface.co/open-thoughts/OpenThinker3-7B",
+      "source_type": "official_model_card"
+    },
+    "Qwen2.5-Coder-7B-Instruct": {
+      "provider": "Qwen / Alibaba Cloud",
+      "family": "Qwen2.5-Coder",
+      "routing_description": "Code-specialized instruction model. Official materials emphasize code generation, completion, repair, debugging, code reasoning and multi-programming-language support while retaining useful math and general capabilities.",
+      "capability_tags": [
+        "code",
+        "debugging",
+        "code_reasoning",
+        "software_engineering",
+        "math",
+        "general"
+      ],
+      "source_url": "https://qwenlm.github.io/blog/qwen2.5-coder/",
+      "source_type": "official_developer_blog"
+    },
+    "Qwen3-8B": {
+      "provider": "Qwen / Alibaba Cloud",
+      "family": "Qwen3",
+      "routing_description": "General-purpose hybrid reasoning model that can switch between thinking and non-thinking modes. Official materials emphasize mathematics, coding, logical reasoning, STEM, multilingual use and agent/tool capabilities.",
+      "capability_tags": [
+        "general",
+        "reasoning",
+        "math",
+        "code",
+        "logic",
+        "stem",
+        "multilingual",
+        "agentic"
+      ],
+      "source_url": "https://qwenlm.github.io/blog/qwen3/",
+      "source_type": "official_developer_blog"
+    },
+    "cogito-v1-preview-llama-8B": {
+      "provider": "Deep Cogito",
+      "family": "Llama 3.1 8B",
+      "routing_description": "Hybrid reasoning instruction model that can answer directly or use extended thinking. Official materials emphasize coding, STEM, instruction following, multilingual use, general helpfulness and tool calling.",
+      "capability_tags": [
+        "reasoning",
+        "code",
+        "stem",
+        "instruction_following",
+        "multilingual",
+        "tool_calling",
+        "general"
+      ],
+      "source_url": "https://huggingface.co/deepcogito/cogito-v1-preview-llama-8B",
+      "source_type": "official_model_card"
+    },
+    "gemma-2-9b-it": {
+      "provider": "Google",
+      "family": "Gemma 2",
+      "routing_description": "General-purpose instruction-tuned text model for dialogue and broad language-generation tasks.",
+      "capability_tags": [
+        "general",
+        "chat",
+        "instruction_following",
+        "text_generation"
+      ],
+      "source_url": "https://huggingface.co/google/gemma-2-9b-it",
+      "source_type": "official_model_card"
+    },
+    "glm-4-9b-chat": {
+      "provider": "Zhipu AI / Z.ai",
+      "family": "GLM-4",
+      "routing_description": "General chat model with official emphasis on semantics, mathematics, reasoning, code and knowledge, plus multi-turn dialogue, tool/function calling and long-context reasoning.",
+      "capability_tags": [
+        "general",
+        "chat",
+        "reasoning",
+        "math",
+        "code",
+        "knowledge",
+        "tool_calling",
+        "long_context"
+      ],
+      "source_url": "https://huggingface.co/zai-org/glm-4-9b-chat-hf",
+      "source_type": "official_model_card"
+    },
+    "granite-3.3-8b-instruct": {
+      "provider": "IBM",
+      "family": "Granite 3.3",
+      "routing_description": "General instruction model fine-tuned for reasoning and instruction following. Official materials also highlight mathematics, coding and multilingual capabilities.",
+      "capability_tags": [
+        "general",
+        "reasoning",
+        "instruction_following",
+        "math",
+        "code",
+        "multilingual"
+      ],
+      "source_url": "https://huggingface.co/ibm-granite/granite-3.3-8b-instruct",
+      "source_type": "official_model_card"
+    },
+    "internlm3-8b-instruct": {
+      "provider": "InternLM / Shanghai AI Laboratory",
+      "family": "InternLM3",
+      "routing_description": "General-purpose instruction model designed for advanced reasoning and knowledge-intensive tasks, with both deep-thinking and normal response modes.",
+      "capability_tags": [
+        "general",
+        "reasoning",
+        "knowledge",
+        "instruction_following",
+        "chat"
+      ],
+      "source_url": "https://huggingface.co/internlm/internlm3-8b-instruct",
+      "source_type": "official_model_card"
+    }
+  }
+}

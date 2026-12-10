@@ -1,0 +1,93 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-mt0sacc2RmgjAdvtCrLv03
+✓ Created objects.
+├── ✓ Uploaded 
+│   <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experi
+│   ments\08_baseline_routers\embed_modal.py
+├── ✓ Created Function download.
+├── ✓ Created Function embed.
+└── ✓ Created Function sensitivity.
+{"download_verified": true, "total_bytes": 30462288954, "download_seconds": 170.34304118156433}
+
+[1ALoading checkpoint shards:   0%|          | 0/7 [00:00<?, ?it/s]
+[1ALoading checkpoint shards:  14%|█▍        | 1/7 [00:02<00:14,  2.42s/it]
+[1ALoading checkpoint shards:  29%|██▊       | 2/7 [00:04<00:10,  2.13s/it]
+[1ALoading checkpoint shards:  43%|████▎     | 3/7 [00:06<00:08,  2.09s/it]
+[1ALoading checkpoint shards:  57%|█████▋    | 4/7 [00:08<00:05,  1.96s/it]
+[1ALoading checkpoint shards:  71%|███████▏  | 5/7 [00:10<00:03,  1.95s/it]
+[1ALoading checkpoint shards:  86%|████████▌ | 6/7 [00:11<00:01,  1.75s/it]
+[1ALoading checkpoint shards: 100%|██████████| 7/7 [00:11<00:00,  1.27s/it]
+[1ALoading checkpoint shards: 100%|██████████| 7/7 [00:11<00:00,  1.67s/it]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Stopping app - uncaught exception raised locally: DeserializationError("Deserialization failed because the 'torch' module is not available in the local environment.").
+┌───────────────────── Traceback (most recent call last) ─────────────────────┐
+│ <LOCAL_WORKSPACE>\modal-client\.venv\Lib\site-packag │
+│ es\modal\_serialization.py:117 in deserialize                               │
+│                                                                             │
+│   116 │   try:                                                              │
+│ > 117 │   │   return Unpickler(client, io.BytesIO(s)).load()                │
+│   118 │   except AttributeError as exc:                                     │
+└─────────────────────────────────────────────────────────────────────────────┘
+ModuleNotFoundError: No module named 'torch'
+
+The above exception was the direct cause of the following exception:
+
+┌───────────────────── Traceback (most recent call last) ─────────────────────┐
+│ <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis/experi │
+│ ments/08_baseline_routers/embed_modal.py:432 in smoke                       │
+│                                                                             │
+│   431 │   │   │   │   │   │     download_seconds=manifest.get("seconds")))) │
+│ > 432 │   meta = embed.remote(dict(texts=path.name, texts_json_sha256=info[ │
+│   433 │   │   │   │   │   │   │    causal=False, order="length", checks=Tru │
+│                                                                             │
+│ <LOCAL_WORKSPACE>\modal-client\.venv\Lib\site-packag │
+│ es\modal\_object.py:49 in wrapped                                           │
+│                                                                             │
+│    48 │   │   await self.hydrate()                                          │
+│ >  49 │   │   return await method(self, *args, **kwargs)                    │
+│    50                                                                       │
+│                                                                             │
+│ <LOCAL_WORKSPACE>\modal-client\.venv\Lib\site-packag │
+│ es\modal\_functions.py:2115 in remote                                       │
+│                                                                             │
+│   2114 │   │                                                                │
+│ > 2115 │   │   return await self._call_function(args, kwargs)               │
+│   2116                                                                      │
+│                                                                             │
+│ <LOCAL_WORKSPACE>\modal-client\.venv\Lib\site-packag │
+│ es\modal\_functions.py:2050 in _call_function                               │
+│                                                                             │
+│   2049 │   │                                                                │
+│ > 2050 │   │   return await invocation.run_function()                       │
+│   2051                                                                      │
+│                                                                             │
+│ <LOCAL_WORKSPACE>\modal-client\.venv\Lib\site-packag │
+│ es\modal\_functions.py:508 in run_function                                  │
+│                                                                             │
+│    507 │   │   │   if await_response.output.result.status in TERMINAL_STATU │
+│ >  508 │   │   │   │   return await _process_result(                        │
+│    509 │   │   │   │   │   await_response.output.result, await_response.out │
+│                                                                             │
+│ <LOCAL_WORKSPACE>\modal-client\.venv\Lib\site-packag │
+│ es\modal\_utils\function_utils.py:577 in _process_result                    │
+│                                                                             │
+│   576 │   try:                                                              │
+│ > 577 │   │   return deserialize_data_format(data, data_format, client)     │
+│   578 │   except ModuleNotFoundError as deser_exc:                          │
+│                                                                             │
+│ <LOCAL_WORKSPACE>\modal-client\.venv\Lib\site-packag │
+│ es\modal\_serialization.py:397 in deserialize_data_format                   │
+│                                                                             │
+│   396 │   if data_format == api_pb2.DATA_FORMAT_PICKLE:                     │
+│ > 397 │   │   return deserialize(s, client)                                 │
+│   398 │   elif data_format == api_pb2.DATA_FORMAT_ASGI:                     │
+│                                                                             │
+│ <LOCAL_WORKSPACE>\modal-client\.venv\Lib\site-packag │
+│ es\modal\_serialization.py:134 in deserialize                               │
+│                                                                             │
+│   133 │   except ModuleNotFoundError as exc:                                │
+│ > 134 │   │   raise DeserializationError(                                   │
+│   135 │   │   │   f"Deserialization failed because the '{exc.name}' module  │
+└─────────────────────────────────────────────────────────────────────────────┘
+DeserializationError: Deserialization failed because the 'torch' module is not 
+available in the local environment.

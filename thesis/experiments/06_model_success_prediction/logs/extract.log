@@ -1,0 +1,10 @@
+<LOCAL_WORKSPACE>\adaptive-llm-routing\.venv\Lib\site-packages\laya\agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+Encoding 12639 unique head+tail views from 12653 records
+Encoded 2048/12639 in 10.5s
+Encoded 4096/12639 in 24.8s
+Encoded 6144/12639 in 44.1s
+Encoded 8192/12639 in 71.4s
+Encoded 10240/12639 in 109.7s
+Encoded 12288/12639 in 149.0s
+Saved <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\06_model_success_prediction\.cache\features_headtail.npz, full encoder parity max abs 5.72e-06, mean abs 9.63e-08, min cosine 0.9999996

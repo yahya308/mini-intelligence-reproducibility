@@ -1,0 +1,176 @@
+{
+  "arm": "Ffull",
+  "split_id": "999",
+  "view": "full",
+  "deep_variant": null,
+  "amp": "bf16",
+  "gpu": "NVIDIA L40S",
+  "gc_tokens": null,
+  "config": {
+    "kind": "frozen",
+    "arm": "Ffull",
+    "view": "full",
+    "split_id": "999",
+    "fold_seed": 999,
+    "features_config_hash": "48f6dfca4267d58da1e3b8c0dd22ef7c3f15446bb20f3dd052f023ff1880bb23",
+    "features_sha256": "3d29e32ae4d9ee4897098e8b880e34c045fc434736b30e54183dedf19090bce5",
+    "fit_index_sha256": "48a1087e9ca0e7bee93c9ac5ef4da2ee1d2bc82c959044642984ebf053ba6e8f",
+    "valid_index_sha256": "892a9cf3fee6f930cf1adc193474e64e4e28c7e7ec555be04a9e737a43c4b989",
+    "test_index_sha256": "161df627e7a67966da3bc81380b2055b55250a86ee4a928b6029a161c003311c",
+    "labels_sha256": "307dc2c74d94a7426b3ec381a9d5255db664ce882d0378fba8d3f3f508a4b92c",
+    "recipe": {
+      "epochs": 16,
+      "batch": 128,
+      "head_lr": 0.001,
+      "weight_decay": 0.01,
+      "init_seed": 42,
+      "validation_share": 0.15,
+      "thresholds": [
+        "always_fallback",
+        "0.2",
+        "0.1",
+        "0.05",
+        "0.025",
+        "0.01",
+        "0.0"
+      ],
+      "code": "E06 train.fit_arm('A')"
+    },
+    "amp": "bf16",
+    "gpu": "NVIDIA L40S",
+    "sources": {
+      "thesis/experiments/07_deep_finetune_long_context/pipeline.py": "d7b5d09c72442a2b18ed05b5ea9fb9b651137ea6ff85e4f9f5a06ee8198a61e5",
+      "thesis/experiments/07_deep_finetune_long_context/datasource.py": "c20322cb080c81da2c5ae3bd27f8e152b877f639c3602fb9a1a4e605e2de4ccd",
+      "thesis/experiments/07_deep_finetune_long_context/views.py": "69cdaa1d5e0c4a0502091d908b71ac8cf8331573f4c59e6f91e4bf9d5dcf9079",
+      "thesis/experiments/07_deep_finetune_long_context/deep_model.py": "fa95618ba1d27aa57ae2b2a25eec3f75afb579d3292b98593bdd0021aa782ac7",
+      "thesis/experiments/07_deep_finetune_long_context/bucketing.py": "779a379a7f9a56de164cfb17f85e3a23979e347e0dcc1db53439fdc192d98475",
+      "thesis/experiments/07_deep_finetune_long_context/deep_train.py": "6a4d48434564a5969aa1afd66617f7999e63657b630c267154ad9e41dbf8830c",
+      "thesis/experiments/07_deep_finetune_long_context/frozen_arms.py": "587a52c3cb64859bcdc263f50921cfae7a3652ae249407e4967e12d9c4154b95",
+      "thesis/experiments/07_deep_finetune_long_context/recipe.py": "4cdc250278ff4604c2269b4cc3494c455963baeb8ad13ddb7f807dbc699537f1",
+      "thesis/experiments/06_model_success_prediction/data.py": "1d8928da61930c9fbc4d4f5ced6e2403ec35fe27bd52ba8cc148ad2a6fdda976",
+      "thesis/experiments/06_model_success_prediction/encoder.py": "e1f5746ea4be01f09cad53b59aa07fdda2d31a743f3a69f79f9efe30bb208169",
+      "thesis/experiments/06_model_success_prediction/model.py": "06cbb6a6d588bf4076879cc8ef9ffdcde804a77602179e1974dd23985900ec5a",
+      "thesis/experiments/06_model_success_prediction/train.py": "76860b72d219e2f26feae29b694dfb8545b2ffd3bf915a1becb64cffd2917ddb",
+      "thesis/experiments/05_difficulty_routing/input_design.py": "87d9e4fe81d2c704f6a295c0cd01ba31cbf6f6c25dbefd617df74e5a0465ac73",
+      "thesis/experiments/05_difficulty_routing/bench_inputs.py": "d536f5285c13d2b5435a5049feb7e1b3cb85068c16672840161cfb898ba2019e",
+      "thesis/shared/benchmark.py": "7e37047c88839eeb36780b094ed320e2508ce9ee535d9777c0168a5302aff8b0"
+    }
+  },
+  "run_hash": "672f240a292b6a7f02a9c5a886f8687a76b185b5e2dc42d8831f1c7b5422eeda",
+  "fold_seed": 999,
+  "n_fit": 6828,
+  "n_validation": 1203,
+  "n_test": 3450,
+  "fit_index_sha256": "48a1087e9ca0e7bee93c9ac5ef4da2ee1d2bc82c959044642984ebf053ba6e8f",
+  "valid_index_sha256": "892a9cf3fee6f930cf1adc193474e64e4e28c7e7ec555be04a9e737a43c4b989",
+  "test_index_sha256": "161df627e7a67966da3bc81380b2055b55250a86ee4a928b6029a161c003311c",
+  "best_model_index": 14,
+  "fit_best_model": "Qwen3-8B",
+  "best_epoch": 14,
+  "min_val_bce": 0.5675050616264343,
+  "history": [
+    {
+      "epoch": 1,
+      "train_bce": 0.6389977533913664,
+      "val_bce": 0.6163901090621948
+    },
+    {
+      "epoch": 2,
+      "train_bce": 0.6093537610528339,
+      "val_bce": 0.5978409647941589
+    },
+    {
+      "epoch": 3,
+      "train_bce": 0.5942432870624634,
+      "val_bce": 0.5908175110816956
+    },
+    {
+      "epoch": 4,
+      "train_bce": 0.585820971837013,
+      "val_bce": 0.5867856740951538
+    },
+    {
+      "epoch": 5,
+      "train_bce": 0.5788616053039872,
+      "val_bce": 0.5815757513046265
+    },
+    {
+      "epoch": 6,
+      "train_bce": 0.5748849163714668,
+      "val_bce": 0.5751084089279175
+    },
+    {
+      "epoch": 7,
+      "train_bce": 0.5769674773794486,
+      "val_bce": 0.5731295347213745
+    },
+    {
+      "epoch": 8,
+      "train_bce": 0.5675955237738906,
+      "val_bce": 0.5763057470321655
+    },
+    {
+      "epoch": 9,
+      "train_bce": 0.565339582875659,
+      "val_bce": 0.5719586610794067
+    },
+    {
+      "epoch": 10,
+      "train_bce": 0.5611239021538151,
+      "val_bce": 0.5773873329162598
+    },
+    {
+      "epoch": 11,
+      "train_bce": 0.5588721089287676,
+      "val_bce": 0.5695570707321167
+    },
+    {
+      "epoch": 12,
+      "train_bce": 0.554215952465949,
+      "val_bce": 0.5701447129249573
+    },
+    {
+      "epoch": 13,
+      "train_bce": 0.5521988245780243,
+      "val_bce": 0.5697534680366516
+    },
+    {
+      "epoch": 14,
+      "train_bce": 0.5510965089177834,
+      "val_bce": 0.5675050616264343
+    },
+    {
+      "epoch": 15,
+      "train_bce": 0.5471312260865188,
+      "val_bce": 0.5700390934944153
+    },
+    {
+      "epoch": 16,
+      "train_bce": 0.54449462890625,
+      "val_bce": 0.5708158016204834
+    }
+  ],
+  "threshold": "0.025",
+  "val_successes_by_threshold": [
+    807,
+    820,
+    846,
+    857,
+    867,
+    861,
+    863
+  ],
+  "trainable_parameters": 135828,
+  "seconds": 0.9655015040000023,
+  "checkpoint": {
+    "path": "artifacts/checkpoints/Ffull/999.pt",
+    "sha256": "eafd736e4cb95ff936325301d893071233334d48c709ca477ff8389b2fd5e9a6",
+    "bytes": 547321,
+    "format": "torch .pt, head state_dict fp32"
+  },
+  "outputs": {
+    "path": ".cache/runs/Ffull/999.npz",
+    "sha256": "e1d970c578cce099f1f2322b01ba66d54d0f65fef94501c990732727d008835d"
+  },
+  "finished_utc": "2026-11-20T04:37:59.731054+00:00"
+}

@@ -1,0 +1,21 @@
+### 2026-11-20T12:50:08.107728+00:00 commit 1d834b2092e9dee353b2546961c130d8d31222e0 gpu NVIDIA L40S, 610.57.04, 49140 MiB, 350.00 W call fc-01M7WG3HBBSVZBVVYM3RRHYW07
+### /usr/local/bin/python -X utf8 run.py --stage deep423 --deep full --amp bf16 --inputs /root/repo/thesis/experiments/07_deep_finetune_long_context/inputs/e07_inputs.json.xz --out /runs/l40s_full_bf16_gc2048_ck42 --log-dir /runs/l40s_full_bf16_gc2048_ck42/live_logs --vram-cap auto --gc-tokens 2048 --save-checkpoint-for D423:42
+[deep423] 12653 rows from export, GPU NVIDIA L40S, amp bf16
+/usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[D423] 42: fit 6825, validation 1206, test 3450, lr 5e-05
+  epoch 1: train BCE 0.6194, val BCE 0.58783 *, 83.2 fit/s, 335.6 val/s, micro 1251 (GC 0), peak 9.07 GiB
+  epoch 2: train BCE 0.5846, val BCE 0.57932 *, 84.4 fit/s, 335.9 val/s, micro 1253 (GC 0), peak 9.06 GiB
+  epoch 3: train BCE 0.5437, val BCE 0.56380 *, 84.3 fit/s, 335.8 val/s, micro 1252 (GC 0), peak 9.06 GiB
+  epoch 4: train BCE 0.4603, val BCE 0.58208, 84.7 fit/s, 336.2 val/s, micro 1251 (GC 0), peak 9.06 GiB
+  epoch 5: train BCE 0.3938, val BCE 0.59475, 84.6 fit/s, 335.5 val/s, micro 1251 (GC 0), peak 9.06 GiB
+[D423] 42: retrained twin of the stage-0 run: identical (val BCE diff 0, max val prob diff 0, epochs 3/3)
+[D423] 42: best epoch 3, val BCE 0.56380, threshold 0.025, train 7.1 min, test 337.5/s
+[D423] 999: done, skipped
+[D423] 2024: done, skipped
+[D423] 2025: done, skipped
+[D423] 3407: done, skipped
+[D423] livecodebench: done, skipped
+[D423] arcc: done, skipped
+[D423] wrote probs_D423.npz: 1,417,616 bytes
+### exit code 0

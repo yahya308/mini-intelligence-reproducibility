@@ -1,0 +1,91 @@
+test_disjoint_and_prompt_grouped (__main__.PartitionTest.test_disjoint_and_prompt_grouped) ... ok
+test_avengers_centroids_from_fit_only (__main__.PoisonTest.test_avengers_centroids_from_fit_only) ... Fallback to cl100k_base encoding for tokenization
+Generating embeddings:   0%|          | 0/75 [00:00<?, ?it/s]Generating embeddings: 100%|██████████| 75/75 [00:00<?, ?it/s]
+Computing cluster rankings:   0%|          | 0/4 [00:00<?, ?it/s]Computing cluster rankings: 100%|██████████| 4/4 [00:00<?, ?it/s]
+Fallback to cl100k_base encoding for tokenization
+Generating embeddings:   0%|          | 0/75 [00:00<?, ?it/s]Generating embeddings: 100%|██████████| 75/75 [00:00<?, ?it/s]
+Computing cluster rankings:   0%|          | 0/4 [00:00<?, ?it/s]Computing cluster rankings: 100%|██████████| 4/4 [00:00<00:00, 3998.38it/s]
+ok
+test_embedllm_fair_csvs_hold_fit_and_validation_only (__main__.PoisonTest.test_embedllm_fair_csvs_hold_fit_and_validation_only) ... ok
+test_graphrouter_visible_edges_are_fit_edges (__main__.PoisonTest.test_graphrouter_visible_edges_are_fit_edges) ... <LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:132: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.train_mask = torch.tensor(data.train_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:133: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.valide_mask = torch.tensor(data.valide_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:134: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.test_mask = torch.tensor(data.test_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+ok
+test_head_weights_from_fit_only (__main__.PoisonTest.test_head_weights_from_fit_only) ... ok
+test_knn_neighbours_from_fit_only (__main__.PoisonTest.test_knn_neighbours_from_fit_only) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 12.827s
+
+OK
+
+======================================================================
+BEST TEST CHECKPOINT METRICS (used for model selection)
+======================================================================
+
+[Summary Metrics]
+  Dataset-Level Average Accuracy: 0.2667
+  Sample-Level Average Accuracy:  0.2667
+  Total Cost:                     0.0000
+  Cost Source:                    usd
+
+[Per-Task Metrics]
+  aime                           Acc: 0.0000  |  Total Cost: 0.0000
+  bbh                            Acc: 0.5000  |  Total Cost: 0.0000
+  emorynlp                       Acc: 0.5000  |  Total Cost: 0.0000
+  finqa                          Acc: 0.0000  |  Total Cost: 0.0000
+  gpqa                           Acc: 0.0000  |  Total Cost: 0.0000
+  humaneval                      Acc: 0.0000  |  Total Cost: 0.0000
+  kandk                          Acc: 0.0000  |  Total Cost: 0.0000
+  korbench                       Acc: 0.5000  |  Total Cost: 0.0000
+  livecodebench                  Acc: 0.0000  |  Total Cost: 0.0000
+  math500                        Acc: 0.0000  |  Total Cost: 0.0000
+  mathbench                      Acc: 0.5000  |  Total Cost: 0.0000
+  mbpp                           Acc: 1.0000  |  Total Cost: 0.0000
+  medqa                          Acc: 0.0000  |  Total Cost: 0.0000
+  meld                           Acc: 1.0000  |  Total Cost: 0.0000
+  mmlupro                        Acc: 0.0000  |  Total Cost: 0.0000
+======================================================================
+
+
+======================================================================
+LAST EPOCH METRICS
+======================================================================
+
+[Summary Metrics]
+  Dataset-Level Average Accuracy: 0.2667
+  Sample-Level Average Accuracy:  0.2667
+  Total Cost:                     0.0000
+  Cost Source:                    usd
+
+[Per-Task Metrics]
+  aime                           Acc: 0.0000  |  Total Cost: 0.0000
+  bbh                            Acc: 0.5000  |  Total Cost: 0.0000
+  emorynlp                       Acc: 0.5000  |  Total Cost: 0.0000
+  finqa                          Acc: 0.0000  |  Total Cost: 0.0000
+  gpqa                           Acc: 0.0000  |  Total Cost: 0.0000
+  humaneval                      Acc: 0.0000  |  Total Cost: 0.0000
+  kandk                          Acc: 0.0000  |  Total Cost: 0.0000
+  korbench                       Acc: 0.5000  |  Total Cost: 0.0000
+  livecodebench                  Acc: 0.0000  |  Total Cost: 0.0000
+  math500                        Acc: 0.0000  |  Total Cost: 0.0000
+  mathbench                      Acc: 0.5000  |  Total Cost: 0.0000
+  mbpp                           Acc: 1.0000  |  Total Cost: 0.0000
+  medqa                          Acc: 0.0000  |  Total Cost: 0.0000
+  meld                           Acc: 1.0000  |  Total Cost: 0.0000
+  mmlupro                        Acc: 0.0000  |  Total Cost: 0.0000
+======================================================================
+

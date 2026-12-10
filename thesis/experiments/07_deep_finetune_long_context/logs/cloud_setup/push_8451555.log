@@ -1,0 +1,4 @@
+commit 8451555416d57f75fd32428e591f917367644415 (docs(e07): record unit tests, smoke tests and their logs)
+40 files, 6,524,410 bytes raw; 88 objects needed, 0 already on volume 'e07-src', 88 to upload (5,216,137 bytes packed)
+uploaded /packs/pack-71038eceab8a15b3e6b630ab2e5bdd4dcfc281a7.pack and /commits/8451555416d57f75fd32428e591f917367644415.json
+launch with: --commit 8451555416d57f75fd32428e591f917367644415

@@ -1,0 +1,46 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-xkHmlQ99xzbk43PXyskNbK
+✓ Created objects.
+├── ✓ Uploaded 
+│   <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experi
+│   ments\07_deep_finetune_long_context\cloud\modal_e07.py
+├── ✓ Created Function download_model.
+├── ✓ Created Function run_stage.
+├── ✓ Created Function preflight_check.
+├── ✓ Created Function plan_remote.
+└── ✓ Created Function bench_gpu.
+{
+ "commit": "fe76c2e218c600b895e3a518aa6b42c3762e3470",
+ "commit_subject": "docs(e07): record the hardware and deep-arm decision before any real run",
+ "files": 42,
+ "input": {
+  "path": "thesis/experiments/07_deep_finetune_long_context/inputs/e07_inputs.json.xz",
+  "tracked": false,
+  "bytes": 1937924,
+  "sha256": "b10639fae6c7cb0ff30ead3f03323a67dfccd5d87de8d350ac5073983e3d4ce5",
+  "json_sha256": "724f578edb64b3b9d61447b287595ba7584b4b916ea8dd624b867c6c1e7f34e0",
+  "checked_against": "thesis/experiments/07_deep_finetune_long_context/results/inputs_manifest.json",
+  "json_sha256_matches": true,
+  "xz_sha256_matches": true
+ },
+ "input_check": {
+  "manifest": "thesis/experiments/07_deep_finetune_long_context/results/inputs_manifest.json",
+  "json_sha256": "724f578edb64b3b9d61447b287595ba7584b4b916ea8dd624b867c6c1e7f34e0",
+  "json_sha256_matches": true,
+  "xz_sha256": "b10639fae6c7cb0ff30ead3f03323a67dfccd5d87de8d350ac5073983e3d4ce5",
+  "xz_sha256_matches": true
+ },
+ "requirement_problems": [],
+ "git": {
+  "commit": "fe76c2e218c600b895e3a518aa6b42c3762e3470",
+  "dirty": false,
+  "dirty_scope": "tracked files only, captured at start; untracked paths are listed separately",
+  "tracked_changes": [],
+  "untracked": [
+   "thesis/experiments/07_deep_finetune_long_context/inputs/e07_inputs.json.xz"
+  ]
+ }
+}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-xkHmlQ99xzbk43PXyskNbK

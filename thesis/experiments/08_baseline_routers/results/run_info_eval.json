@@ -1,0 +1,272 @@
+{
+  "script": "run_e08.py --stage eval",
+  "started_utc": "2026-12-05T13:03:53.981139+00:00",
+  "git": {
+    "commit": "36ea5a55d2c1a61e5f964c3f5df5bdde10962cf0",
+    "dirty": false,
+    "dirty_scope": "tracked files only, captured at start; untracked paths are listed separately",
+    "tracked_changes": [],
+    "untracked": [
+      "thesis/experiments/08_baseline_routers/artifacts/routes_e08.csv.gz",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/determinism_300_embedllm.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/determinism_300_graphrouter.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/embedllm_grid_1024_1e-03.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/embedllm_grid_1024_1e-04.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/embedllm_grid_3584_1e-03.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/embedllm_grid_3584_1e-04.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/fair_embedllm_2024.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/fair_embedllm_2025.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/fair_embedllm_3407.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/fair_embedllm_42.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/fair_embedllm_999.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/fair_graphrouter_2024.log.xz",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/fair_graphrouter_2025.log.xz",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/fair_graphrouter_3407.log.xz",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/fair_graphrouter_42.log.xz",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/fair_graphrouter_999.log.xz",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/rep_embedllm_2024_1024.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/rep_embedllm_2025_1024.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/rep_embedllm_3407_1024.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/rep_embedllm_42_1024.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/rep_embedllm_999_1024.log",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/rep_graphrouter_2024.log.xz",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/rep_graphrouter_2025.log.xz",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/rep_graphrouter_3407.log.xz",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/rep_graphrouter_42.log.xz",
+      "thesis/experiments/08_baseline_routers/logs/modal_real_136d2d8/rep_graphrouter_999.log.xz",
+      "thesis/experiments/08_baseline_routers/results/determinism_embedllm.json",
+      "thesis/experiments/08_baseline_routers/results/determinism_graphrouter.json",
+      "thesis/experiments/08_baseline_routers/results/phase2_calls.json",
+      "thesis/experiments/08_baseline_routers/results/remote/determinism_300_embedllm.json",
+      "thesis/experiments/08_baseline_routers/results/remote/determinism_300_graphrouter.json",
+      "thesis/experiments/08_baseline_routers/results/remote/embedllm_grid_1024_1e-03.json",
+      "thesis/experiments/08_baseline_routers/results/remote/embedllm_grid_1024_1e-04.json",
+      "thesis/experiments/08_baseline_routers/results/remote/embedllm_grid_3584_1e-03.json",
+      "thesis/experiments/08_baseline_routers/results/remote/embedllm_grid_3584_1e-04.json",
+      "thesis/experiments/08_baseline_routers/results/remote/fair_embedllm_2024.json",
+      "thesis/experiments/08_baseline_routers/results/remote/fair_embedllm_2025.json",
+      "thesis/experiments/08_baseline_routers/results/remote/fair_embedllm_3407.json",
+      "thesis/experiments/08_baseline_routers/results/remote/fair_embedllm_42.json",
+      "thesis/experiments/08_baseline_routers/results/remote/fair_embedllm_999.json",
+      "thesis/experiments/08_baseline_routers/results/remote/fair_graphrouter_2024.json",
+      "thesis/experiments/08_baseline_routers/results/remote/fair_graphrouter_2025.json",
+      "thesis/experiments/08_baseline_routers/results/remote/fair_graphrouter_3407.json",
+      "thesis/experiments/08_baseline_routers/results/remote/fair_graphrouter_42.json",
+      "thesis/experiments/08_baseline_routers/results/remote/fair_graphrouter_999.json",
+      "thesis/experiments/08_baseline_routers/results/remote/rep_embedllm_2024_1024.json",
+      "thesis/experiments/08_baseline_routers/results/remote/rep_embedllm_2025_1024.json",
+      "thesis/experiments/08_baseline_routers/results/remote/rep_embedllm_3407_1024.json",
+      "thesis/experiments/08_baseline_routers/results/remote/rep_embedllm_42_1024.json",
+      "thesis/experiments/08_baseline_routers/results/remote/rep_embedllm_999_1024.json",
+      "thesis/experiments/08_baseline_routers/results/remote/rep_graphrouter_2024.json",
+      "thesis/experiments/08_baseline_routers/results/remote/rep_graphrouter_2025.json",
+      "thesis/experiments/08_baseline_routers/results/remote/rep_graphrouter_3407.json",
+      "thesis/experiments/08_baseline_routers/results/remote/rep_graphrouter_42.json",
+      "thesis/experiments/08_baseline_routers/results/remote/rep_graphrouter_999.json",
+      "thesis/experiments/08_baseline_routers/results/run_info_eval.json",
+      "thesis/experiments/08_baseline_routers/results/runs/fair_embedllm/2024.json",
+      "thesis/experiments/08_baseline_routers/results/runs/fair_embedllm/2025.json",
+      "thesis/experiments/08_baseline_routers/results/runs/fair_embedllm/3407.json",
+      "thesis/experiments/08_baseline_routers/results/runs/fair_embedllm/42.json",
+      "thesis/experiments/08_baseline_routers/results/runs/fair_embedllm/999.json",
+      "thesis/experiments/08_baseline_routers/results/runs/fair_graphrouter/2024.json",
+      "thesis/experiments/08_baseline_routers/results/runs/fair_graphrouter/2025.json",
+      "thesis/experiments/08_baseline_routers/results/runs/fair_graphrouter/3407.json",
+      "thesis/experiments/08_baseline_routers/results/runs/fair_graphrouter/42.json",
+      "thesis/experiments/08_baseline_routers/results/runs/fair_graphrouter/999.json",
+      "thesis/experiments/08_baseline_routers/results/runs/rep_embedllm_d1024/2024.json",
+      "thesis/experiments/08_baseline_routers/results/runs/rep_embedllm_d1024/2025.json",
+      "thesis/experiments/08_baseline_routers/results/runs/rep_embedllm_d1024/3407.json",
+      "thesis/experiments/08_baseline_routers/results/runs/rep_embedllm_d1024/42.json",
+      "thesis/experiments/08_baseline_routers/results/runs/rep_embedllm_d1024/999.json",
+      "thesis/experiments/08_baseline_routers/results/runs/rep_graphrouter/2024.json",
+      "thesis/experiments/08_baseline_routers/results/runs/rep_graphrouter/2025.json",
+      "thesis/experiments/08_baseline_routers/results/runs/rep_graphrouter/3407.json",
+      "thesis/experiments/08_baseline_routers/results/runs/rep_graphrouter/42.json",
+      "thesis/experiments/08_baseline_routers/results/runs/rep_graphrouter/999.json",
+      "thesis/experiments/08_baseline_routers/results/selection/fair_embedllm.json",
+      "thesis/experiments/08_baseline_routers/results/selection/fair_embedllm_grid/d1024_lr1e-03.json",
+      "thesis/experiments/08_baseline_routers/results/selection/fair_embedllm_grid/d1024_lr1e-04.json",
+      "thesis/experiments/08_baseline_routers/results/selection/fair_embedllm_grid/d3584_lr1e-03.json",
+      "thesis/experiments/08_baseline_routers/results/selection/fair_embedllm_grid/d3584_lr1e-04.json",
+      "thesis/experiments/08_baseline_routers/results/summary.json",
+      "thesis/experiments/08_baseline_routers/results/tables.md"
+    ]
+  },
+  "python": "3.12.10",
+  "python_executable": "<LOCAL_WORKSPACE>\\adaptive-llm-routing\\.venv-e08\\Scripts\\python.exe",
+  "submodule": {
+    "commit": "c77cb0506949d8f959e97967d2fefca0e8ff1b05",
+    "expected": "c77cb0506949d8f959e97967d2fefca0e8ff1b05",
+    "clean": true,
+    "status": []
+  },
+  "embeddings": {
+    "name": "primary",
+    "file_sha256": "df0d751d97442bcce4a68356b623a9c75e52701c8ee8fea02d4b26cc8bc96499",
+    "texts_digest": "00c27d4d4037fb9ecc562d18340034dafbf2f0ca76792969be211b73e5486512"
+  },
+  "inputs": {
+    "kind": "export",
+    "path": "<LOCAL_WORKSPACE>\\adaptive-llm-routing\\thesis\\experiments\\07_deep_finetune_long_context\\inputs\\e07_inputs.json.xz",
+    "file_sha256": "b10639fae6c7cb0ff30ead3f03323a67dfccd5d87de8d350ac5073983e3d4ce5",
+    "json_sha256": "724f578edb64b3b9d61447b287595ba7584b4b916ea8dd624b867c6c1e7f34e0",
+    "note": "compare json_sha256 with results/inputs_manifest.json (the reference hash)",
+    "rows": 12653,
+    "prompts_sha256": "10366436c4aa7baf47c14399224f776e426f110285e6917f8657702f7ed0540c",
+    "e06_checks": {
+      "keys_sha256": true,
+      "score_matrix_sha256": true,
+      "models": true,
+      "split_labels": true,
+      "42_indices": true,
+      "42_best_single": true,
+      "999_indices": true,
+      "999_best_single": true,
+      "2024_indices": true,
+      "2024_best_single": true,
+      "2025_indices": true,
+      "2025_best_single": true,
+      "3407_indices": true,
+      "3407_best_single": true,
+      "livecodebench_indices": true,
+      "livecodebench_best_single": true,
+      "arcc_indices": true,
+      "arcc_best_single": true
+    },
+    "e07_manifest_json_sha256": "724f578edb64b3b9d61447b287595ba7584b4b916ea8dd624b867c6c1e7f34e0",
+    "xz_sha256_matches_manifest": true
+  },
+  "settings": {
+    "kind": "real",
+    "avengers_rep": {
+      "n_clusters": 64,
+      "top_k": 1,
+      "beta": 9.0,
+      "max_router": 1,
+      "max_workers": 8,
+      "cluster_batch_size": 1000
+    },
+    "avengers_k": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "avengers_top_k": [
+      1,
+      3
+    ],
+    "avengers_beta": 9.0,
+    "embedllm_dims": [
+      1024
+    ],
+    "embedllm_lr": 0.0001,
+    "embedllm_epochs": 512,
+    "embedllm_batch": 32768,
+    "embedllm_grid": {
+      "dim": [
+        1024,
+        3584
+      ],
+      "lr": [
+        0.0001,
+        0.001
+      ]
+    },
+    "graphrouter_epochs": 10000,
+    "knn_k": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "repeat": true,
+    "repeat_routers": [
+      "avengers"
+    ],
+    "fair_transfer_routers": [
+      "avengers"
+    ],
+    "cut": {
+      "rep_embedllm_d3584": "maliyet (De\u011fi\u015fiklik 1, kesinti 3); seed 42 adil \u0131zgaras\u0131 d3584'\u00fc yine e\u011fitir",
+      "fair_graphrouter_const": "maliyet (De\u011fi\u015fiklik 1, kesinti 2)",
+      "rep_embedllm_d1024:42_repeat": "maliyet (kesinti 1); yerine 300 epoch'luk bit d\u00fczeyinde belirlenimcilik denetimi",
+      "rep_graphrouter:42_repeat": "maliyet (kesinti 1); yerine 300 epoch'luk bit d\u00fczeyinde belirlenimcilik denetimi",
+      "fair_embedllm:transfer": "maliyet (kesinti 4): LiveCodeBench- ve ARC-d\u0131\u015far\u0131da adil \u00e7al\u0131\u015ft\u0131rmalar",
+      "fair_graphrouter:transfer": "maliyet (kesinti 4): LiveCodeBench- ve ARC-d\u0131\u015far\u0131da adil \u00e7al\u0131\u015ft\u0131rmalar"
+    }
+  },
+  "outputs_sha256": {
+    "routes_e08.csv.gz": "2960d809045724f2cc2f6d88e6d99fdc79caa4a5cef5cadad74326ac81ffe73f",
+    "summary.json": "5424cb767b81bdefe1361481c3f3a4630b9e8ad532f425d1b02c9c5e0d3643df",
+    "tables.md": "6f4e8b017c01c722640a61957030a5733ffdee028e1f8b867536565bcd9f74ee"
+  },
+  "seconds": 6.091852499986999,
+  "finished_utc": "2026-12-05T13:04:06.956436+00:00",
+  "loaded_source_sha256": {
+    "thesis/experiments/05_difficulty_routing/bench_inputs.py": "92d7c1d56a94b539ec3894330616827855048de20b6f8ef86ee3499f5b0379ea",
+    "thesis/experiments/05_difficulty_routing/knn_baseline.py": "f8a09759045376e9f831ba3de53e28df9e4c3890a8d44084da0cd1424f3ee576",
+    "thesis/experiments/06_model_success_prediction/data.py": "de4e7a264a6316d5ca9a699cdba7d0579d16ce0671a045ebae911a71ea4ce61b",
+    "thesis/experiments/06_model_success_prediction/evaluate.py": "4655e0a4cfa7f2e36bd1464d3d3dd13fa1b81b40e26dd762da4003ca2f011243",
+    "thesis/experiments/06_model_success_prediction/model.py": "d00082cca379bc6d55134f9ba19a5bdbfe7f2f3ab1147166f85fc50c4293bad2",
+    "thesis/experiments/06_model_success_prediction/provenance.py": "dfbc2d1834cd7a52de6be76aa305f47555fcec579ed8f6e45c025fb84ae254cd",
+    "thesis/experiments/06_model_success_prediction/train.py": "22fb11fd1b22a4fcc66c7ededd1f28ce6eb5a10e7ba8808440fa72a0b11cbbb1",
+    "thesis/experiments/07_deep_finetune_long_context/datasource.py": "c20322cb080c81da2c5ae3bd27f8e152b877f639c3602fb9a1a4e605e2de4ccd",
+    "thesis/experiments/07_deep_finetune_long_context/pipeline.py": "d7b5d09c72442a2b18ed05b5ea9fb9b651137ea6ff85e4f9f5a06ee8198a61e5",
+    "thesis/experiments/07_deep_finetune_long_context/scoring.py": "f12fc3a9faa990d58aa666333a5944651455cdc717e2d5ecb7f7af346b1265cc",
+    "thesis/experiments/08_baseline_routers/avengers_wrap.py": "3605c831ba8f66a900f307d81477d9d3f625381dfaa7001920e630de4cdd1211",
+    "thesis/experiments/08_baseline_routers/bench_bridge.py": "4dd79162aaa662b8389b2592540882d9892403fa0a9adb1d903d02df48ec6eb7",
+    "thesis/experiments/08_baseline_routers/controls.py": "4830b4d9d1e4ed6946bd6f5380bc0723ec9e61ea8fd5c56f15933765bb5a2d91",
+    "thesis/experiments/08_baseline_routers/e08_common.py": "44e100a7a31366b52b1277c8f59537e19a9c21c9767d54bcd60fb9abeea5813d",
+    "thesis/experiments/08_baseline_routers/embeddings.py": "53220e333161e45bb1ee7f2b4ac6b821c7a5ad87925fe10d5112282df832a902",
+    "thesis/experiments/08_baseline_routers/embedllm_wrap.py": "f16181a42a70e5af17bf68f686ae264efe246ab72597854f240ebf4791265b3a",
+    "thesis/experiments/08_baseline_routers/run_e08.py": "6d12a6a5328b235bd6e4ec1062e70ba078b65e2bee784bf23ea8a7e332e432b2",
+    "thesis/experiments/08_baseline_routers/scoring_e08.py": "6d27e54caf0cff3cc3257fbb1158542f8785c7faf60c7dccf4077b7de416ef34",
+    "thesis/shared/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "thesis/shared/benchmark.py": "ee1598ddbc08c4deeb5075d4708ab5d3c2a1a3dc871bb15448d858ee2080c6aa",
+    "thesis/shared/metrics.py": "5f66d19edf9ff02b23ae67997de167766dbe79978beab67547408db0c50b522b"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.14.0+cu130",
+    "torch_geometric": "2.8.1",
+    "loguru": "0.7.3",
+    "tiktoken": "0.14.0",
+    "datasets": "5.0.1",
+    "PyYAML": "6.0.3",
+    "python": "3.12.10",
+    "torch_cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "threadpools": [
+      {
+        "internal_api": "openblas",
+        "num_threads": 16,
+        "version": "0.3.34.106.0"
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 8,
+        "version": null
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "version": null
+      },
+      {
+        "internal_api": "openmp",
+        "num_threads": 16,
+        "version": null
+      },
+      {
+        "internal_api": "openblas",
+        "num_threads": 16,
+        "version": "0.3.31.dev"
+      }
+    ]
+  }
+}

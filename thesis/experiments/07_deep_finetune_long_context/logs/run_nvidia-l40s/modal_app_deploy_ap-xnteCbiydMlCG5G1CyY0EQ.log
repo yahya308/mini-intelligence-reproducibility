@@ -1,0 +1,107 @@
+2026-11-20 08:04:55+03:00 [deep423] 12653 rows from export, GPU NVIDIA L40S, amp bf16
+2026-11-20 08:04:58+03:00 [deepfull] 12653 rows from export, GPU NVIDIA L40S, amp bf16
+2026-11-20 08:04:59+03:00 /usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+2026-11-20 08:04:59+03:00   return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+2026-11-20 08:04:59+03:00 [D423] 42: fit 6825, validation 1206, test 3450, lr 5e-05
+2026-11-20 08:05:02+03:00 /usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+2026-11-20 08:05:02+03:00   return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+2026-11-20 08:05:03+03:00 [Dfull] 42: fit 6825, validation 1206, test 3450, lr 5e-05
+2026-11-20 08:06:47+03:00   epoch 1: train BCE 0.6194, val BCE 0.58783 *, 66.3 fit/s, 276.9 val/s, micro 1251 (GC 0), peak 9.07 GiB
+2026-11-20 08:08:18+03:00   epoch 1: train BCE 0.6305, val BCE 0.59098 *, 36.3 fit/s, 184.1 val/s, micro 1985 (GC 36), peak 9.14 GiB
+2026-11-20 08:08:32+03:00   epoch 2: train BCE 0.5846, val BCE 0.57932 *, 68.3 fit/s, 279.8 val/s, micro 1253 (GC 0), peak 9.06 GiB
+2026-11-20 08:10:16+03:00   epoch 3: train BCE 0.5437, val BCE 0.56380 *, 68.5 fit/s, 276.9 val/s, micro 1252 (GC 0), peak 9.06 GiB
+2026-11-20 08:11:27+03:00   epoch 2: train BCE 0.5835, val BCE 0.56912 *, 37.4 fit/s, 185.3 val/s, micro 1990 (GC 36), peak 9.14 GiB
+2026-11-20 08:12:04+03:00   epoch 4: train BCE 0.4603, val BCE 0.58208, 65.9 fit/s, 281.1 val/s, micro 1251 (GC 0), peak 9.06 GiB
+2026-11-20 08:13:48+03:00   epoch 5: train BCE 0.3938, val BCE 0.59475, 68.2 fit/s, 270.0 val/s, micro 1251 (GC 0), peak 9.06 GiB
+2026-11-20 08:13:53+03:00 [D423] 42: retrained twin of the stage-0 run: identical (val BCE diff 0, max val prob diff 0, epochs 3/3)
+2026-11-20 08:14:06+03:00 [D423] 42: best epoch 3, val BCE 0.56380, threshold 0.025, train 8.9 min, test 281.2/s
+2026-11-20 08:14:07+03:00 [D423] 999: fit 6828, validation 1203, test 3450, lr 5e-05
+2026-11-20 08:14:35+03:00   epoch 3: train BCE 0.5380, val BCE 0.57108, 37.6 fit/s, 184.1 val/s, micro 1988 (GC 36), peak 9.14 GiB
+2026-11-20 08:15:50+03:00   epoch 1: train BCE 0.6179, val BCE 0.58520 *, 69.2 fit/s, 269.4 val/s, micro 1248 (GC 0), peak 9.07 GiB
+2026-11-20 08:17:35+03:00   epoch 2: train BCE 0.5757, val BCE 0.56701 *, 68.2 fit/s, 277.0 val/s, micro 1250 (GC 0), peak 9.06 GiB
+2026-11-20 08:17:43+03:00   epoch 4: train BCE 0.4574, val BCE 0.59068, 37.6 fit/s, 184.5 val/s, micro 1987 (GC 36), peak 9.14 GiB
+2026-11-20 08:18:09+03:00 [Dfull] 42: best epoch 2, val BCE 0.56912, threshold 0.01, train 12.8 min, test 181.8/s
+2026-11-20 08:18:10+03:00 [Dfull] 999: fit 6828, validation 1203, test 3450, lr 5e-05
+2026-11-20 08:19:19+03:00   epoch 3: train BCE 0.5355, val BCE 0.55101 *, 69.0 fit/s, 277.7 val/s, micro 1247 (GC 0), peak 9.07 GiB
+2026-11-20 08:21:03+03:00   epoch 4: train BCE 0.4615, val BCE 0.55979, 68.3 fit/s, 265.4 val/s, micro 1249 (GC 0), peak 9.07 GiB
+2026-11-20 08:21:18+03:00   epoch 1: train BCE 0.6195, val BCE 0.60506 *, 37.7 fit/s, 179.0 val/s, micro 1981 (GC 43), peak 9.13 GiB
+2026-11-20 08:22:46+03:00   epoch 5: train BCE 0.3930, val BCE 0.57378, 69.2 fit/s, 280.8 val/s, micro 1247 (GC 0), peak 9.07 GiB
+2026-11-20 08:23:03+03:00 [D423] 999: best epoch 3, val BCE 0.55101, threshold 0.0, train 8.7 min, test 283.5/s
+2026-11-20 08:23:04+03:00 [D423] 2024: fit 6825, validation 1206, test 3450, lr 5e-05
+2026-11-20 08:24:26+03:00   epoch 2: train BCE 0.5749, val BCE 0.57468 *, 37.7 fit/s, 183.4 val/s, micro 1982 (GC 43), peak 9.13 GiB
+2026-11-20 08:24:47+03:00   epoch 1: train BCE 0.6233, val BCE 0.58399 *, 69.5 fit/s, 280.4 val/s, micro 1249 (GC 0), peak 9.07 GiB
+2026-11-20 08:26:29+03:00   epoch 2: train BCE 0.5832, val BCE 0.59978, 70.0 fit/s, 272.3 val/s, micro 1246 (GC 0), peak 9.07 GiB
+2026-11-20 08:27:33+03:00   epoch 3: train BCE 0.5236, val BCE 0.55418 *, 37.9 fit/s, 184.1 val/s, micro 1977 (GC 43), peak 9.13 GiB
+2026-11-20 08:28:12+03:00   epoch 3: train BCE 0.5364, val BCE 0.57151 *, 69.1 fit/s, 275.9 val/s, micro 1246 (GC 0), peak 9.07 GiB
+2026-11-20 08:29:57+03:00   epoch 4: train BCE 0.4650, val BCE 0.56992 *, 68.4 fit/s, 271.4 val/s, micro 1249 (GC 0), peak 9.07 GiB
+2026-11-20 08:30:40+03:00   epoch 4: train BCE 0.4501, val BCE 0.56353, 37.8 fit/s, 184.2 val/s, micro 1979 (GC 43), peak 9.13 GiB
+2026-11-20 08:31:41+03:00   epoch 5: train BCE 0.3961, val BCE 0.58554, 68.4 fit/s, 262.6 val/s, micro 1248 (GC 0), peak 9.06 GiB
+2026-11-20 08:31:58+03:00 [D423] 2024: best epoch 4, val BCE 0.56992, threshold 0.0, train 8.7 min, test 279.9/s
+2026-11-20 08:31:59+03:00 [D423] 2025: fit 6830, validation 1203, test 3448, lr 5e-05
+2026-11-20 08:33:41+03:00   epoch 1: train BCE 0.6195, val BCE 0.59414 *, 69.6 fit/s, 277.1 val/s, micro 1252 (GC 0), peak 9.06 GiB
+2026-11-20 08:33:48+03:00   epoch 5: train BCE 0.3883, val BCE 0.57243, 37.8 fit/s, 182.0 val/s, micro 1977 (GC 43), peak 9.13 GiB
+2026-11-20 08:34:13+03:00 [Dfull] 999: best epoch 3, val BCE 0.55418, threshold 0.0, train 15.7 min, test 186.1/s
+2026-11-20 08:34:14+03:00 [Dfull] 2024: fit 6825, validation 1206, test 3450, lr 5e-05
+2026-11-20 08:35:28+03:00   epoch 2: train BCE 0.5812, val BCE 0.58856 *, 67.7 fit/s, 269.8 val/s, micro 1248 (GC 0), peak 9.06 GiB
+2026-11-20 08:37:15+03:00   epoch 3: train BCE 0.5364, val BCE 0.55975 *, 66.6 fit/s, 262.4 val/s, micro 1248 (GC 0), peak 9.06 GiB
+2026-11-20 08:37:22+03:00   epoch 1: train BCE 0.6255, val BCE 0.59198 *, 37.6 fit/s, 176.8 val/s, micro 2006 (GC 39), peak 9.13 GiB
+2026-11-20 08:39:02+03:00   epoch 4: train BCE 0.4580, val BCE 0.57275, 66.5 fit/s, 272.9 val/s, micro 1250 (GC 0), peak 9.06 GiB
+2026-11-20 08:40:34+03:00   epoch 2: train BCE 0.5852, val BCE 0.57482 *, 37.1 fit/s, 181.8 val/s, micro 2000 (GC 39), peak 9.14 GiB
+2026-11-20 08:40:49+03:00   epoch 5: train BCE 0.3943, val BCE 0.58312, 66.8 fit/s, 270.1 val/s, micro 1249 (GC 0), peak 9.06 GiB
+2026-11-20 08:41:06+03:00 [D423] 2025: best epoch 3, val BCE 0.55975, threshold 0.1, train 8.9 min, test 276.8/s
+2026-11-20 08:41:07+03:00 [D423] 3407: fit 6828, validation 1204, test 3449, lr 5e-05
+2026-11-20 08:42:54+03:00   epoch 1: train BCE 0.6260, val BCE 0.60012 *, 66.9 fit/s, 250.9 val/s, micro 1245 (GC 0), peak 9.07 GiB
+2026-11-20 08:43:43+03:00   epoch 3: train BCE 0.5597, val BCE 0.56192 *, 37.4 fit/s, 183.3 val/s, micro 1997 (GC 39), peak 9.13 GiB
+2026-11-20 08:44:41+03:00   epoch 2: train BCE 0.5845, val BCE 0.58818 *, 66.8 fit/s, 267.1 val/s, micro 1247 (GC 0), peak 9.07 GiB
+2026-11-20 08:46:28+03:00   epoch 3: train BCE 0.5503, val BCE 0.56282 *, 66.8 fit/s, 268.9 val/s, micro 1246 (GC 0), peak 9.07 GiB
+2026-11-20 08:46:49+03:00   epoch 4: train BCE 0.5104, val BCE 0.56742, 37.9 fit/s, 183.3 val/s, micro 2003 (GC 39), peak 9.14 GiB
+2026-11-20 08:48:14+03:00   epoch 4: train BCE 0.4858, val BCE 0.58270, 66.9 fit/s, 270.7 val/s, micro 1245 (GC 0), peak 9.07 GiB
+2026-11-20 08:50:00+03:00   epoch 5: train BCE 0.4240, val BCE 0.59557, 67.2 fit/s, 270.8 val/s, micro 1244 (GC 0), peak 9.07 GiB
+2026-11-20 08:50:02+03:00   epoch 5: train BCE 0.4472, val BCE 0.57639, 36.7 fit/s, 172.7 val/s, micro 2001 (GC 39), peak 9.14 GiB
+2026-11-20 08:50:18+03:00 [D423] 3407: best epoch 3, val BCE 0.56282, threshold 0.0, train 9.0 min, test 275.1/s
+2026-11-20 08:50:18+03:00 [D423] livecodebench: fit 8862, validation 1564, test 1055, lr 5e-05
+2026-11-20 08:50:28+03:00 [Dfull] 2024: best epoch 3, val BCE 0.56192, threshold 0.0, train 15.9 min, test 188.4/s
+2026-11-20 08:50:29+03:00 [Dfull] 2025: fit 6830, validation 1203, test 3448, lr 5e-05
+2026-11-20 08:52:33+03:00   epoch 1: train BCE 0.6198, val BCE 0.60288 *, 69.0 fit/s, 270.9 val/s, micro 1558 (GC 0), peak 9.08 GiB
+2026-11-20 08:53:38+03:00   epoch 1: train BCE 0.6288, val BCE 0.59542 *, 37.3 fit/s, 190.4 val/s, micro 2008 (GC 46), peak 9.13 GiB
+2026-11-20 08:54:44+03:00   epoch 2: train BCE 0.5809, val BCE 0.57881 *, 70.7 fit/s, 282.0 val/s, micro 1558 (GC 0), peak 9.06 GiB
+2026-11-20 08:56:52+03:00   epoch 2: train BCE 0.5832, val BCE 0.57800 *, 36.6 fit/s, 184.1 val/s, micro 2003 (GC 46), peak 9.14 GiB
+2026-11-20 08:56:58+03:00   epoch 3: train BCE 0.5291, val BCE 0.55943 *, 69.5 fit/s, 280.6 val/s, micro 1559 (GC 0), peak 9.07 GiB
+2026-11-20 08:59:08+03:00   epoch 4: train BCE 0.4449, val BCE 0.58340, 71.1 fit/s, 279.0 val/s, micro 1558 (GC 0), peak 9.07 GiB
+2026-11-20 09:00:04+03:00   epoch 3: train BCE 0.5520, val BCE 0.56622 *, 36.9 fit/s, 187.7 val/s, micro 2003 (GC 46), peak 9.14 GiB
+2026-11-20 09:01:17+03:00   epoch 5: train BCE 0.3876, val BCE 0.58454, 71.9 fit/s, 276.8 val/s, micro 1558 (GC 0), peak 9.07 GiB
+2026-11-20 09:01:27+03:00 [D423] livecodebench: best epoch 3, val BCE 0.55943, threshold 0.01, train 11.1 min, test 271.2/s
+2026-11-20 09:01:27+03:00 [D423] arcc: fit 9759, validation 1722, test 1172, lr 5e-05
+2026-11-20 09:03:13+03:00   epoch 4: train BCE 0.4877, val BCE 0.57240, 37.2 fit/s, 190.6 val/s, micro 2003 (GC 46), peak 9.14 GiB
+2026-11-20 09:03:55+03:00   epoch 1: train BCE 0.6115, val BCE 0.58585 *, 69.0 fit/s, 279.8 val/s, micro 1788 (GC 0), peak 9.08 GiB
+2026-11-20 09:06:23+03:00   epoch 5: train BCE 0.4296, val BCE 0.57305, 37.3 fit/s, 190.0 val/s, micro 2005 (GC 46), peak 9.14 GiB
+2026-11-20 09:06:23+03:00   epoch 2: train BCE 0.5716, val BCE 0.56475 *, 69.1 fit/s, 278.9 val/s, micro 1785 (GC 0), peak 9.07 GiB
+2026-11-20 09:06:48+03:00 [Dfull] 2025: best epoch 3, val BCE 0.56622, threshold 0.1, train 16.0 min, test 185.2/s
+2026-11-20 09:06:49+03:00 [Dfull] 3407: fit 6828, validation 1204, test 3449, lr 5e-05
+2026-11-20 09:08:52+03:00   epoch 3: train BCE 0.5245, val BCE 0.56086 *, 68.8 fit/s, 272.6 val/s, micro 1788 (GC 0), peak 9.08 GiB
+2026-11-20 09:09:56+03:00   epoch 1: train BCE 0.6273, val BCE 0.60734 *, 37.8 fit/s, 178.5 val/s, micro 1998 (GC 34), peak 9.13 GiB
+2026-11-20 09:11:19+03:00   epoch 4: train BCE 0.4449, val BCE 0.57151, 69.3 fit/s, 267.0 val/s, micro 1788 (GC 0), peak 9.08 GiB
+2026-11-20 09:13:08+03:00   epoch 2: train BCE 0.5889, val BCE 0.58657 *, 36.9 fit/s, 187.9 val/s, micro 2002 (GC 34), peak 9.13 GiB
+2026-11-20 09:13:49+03:00   epoch 5: train BCE 0.3808, val BCE 0.58073, 67.9 fit/s, 278.7 val/s, micro 1789 (GC 0), peak 9.08 GiB
+2026-11-20 09:14:10+03:00 [D423] arcc: best epoch 3, val BCE 0.56086, threshold 0.0, train 12.5 min, test 286.8/s
+2026-11-20 09:14:11+03:00 [D423] wrote probs_D423.npz: 1,417,616 bytes
+2026-11-20 09:16:11+03:00   epoch 3: train BCE 0.5558, val BCE 0.57217 *, 38.7 fit/s, 185.8 val/s, micro 1997 (GC 34), peak 9.13 GiB
+2026-11-20 09:19:16+03:00   epoch 4: train BCE 0.5000, val BCE 0.57965, 38.3 fit/s, 184.5 val/s, micro 1999 (GC 34), peak 9.13 GiB
+2026-11-20 09:22:20+03:00   epoch 5: train BCE 0.4356, val BCE 0.59132, 38.5 fit/s, 189.1 val/s, micro 1997 (GC 34), peak 9.14 GiB
+2026-11-20 09:22:45+03:00 [Dfull] 3407: best epoch 3, val BCE 0.57217, threshold 0.025, train 15.6 min, test 187.7/s
+2026-11-20 09:22:46+03:00 [Dfull] livecodebench: fit 8862, validation 1564, test 1055, lr 5e-05
+2026-11-20 09:26:40+03:00   epoch 1: train BCE 0.6223, val BCE 0.60714 *, 39.4 fit/s, 180.9 val/s, micro 2503 (GC 58), peak 9.14 GiB
+2026-11-20 09:30:46+03:00   epoch 2: train BCE 0.5863, val BCE 0.59023 *, 37.6 fit/s, 165.3 val/s, micro 2501 (GC 58), peak 9.14 GiB
+2026-11-20 09:34:59+03:00   epoch 3: train BCE 0.5552, val BCE 0.56658 *, 36.5 fit/s, 176.9 val/s, micro 2502 (GC 58), peak 9.14 GiB
+2026-11-20 09:39:07+03:00   epoch 4: train BCE 0.5029, val BCE 0.56405 *, 37.1 fit/s, 177.4 val/s, micro 2499 (GC 58), peak 9.13 GiB
+2026-11-20 09:43:14+03:00   epoch 5: train BCE 0.4481, val BCE 0.56865, 37.1 fit/s, 178.3 val/s, micro 2500 (GC 58), peak 9.13 GiB
+2026-11-20 09:43:29+03:00 [Dfull] livecodebench: best epoch 4, val BCE 0.56405, threshold 0.1, train 20.6 min, test 177.6/s
+2026-11-20 09:43:30+03:00 [Dfull] arcc: fit 9759, validation 1722, test 1172, lr 5e-05
+2026-11-20 09:48:31+03:00   epoch 1: train BCE 0.6224, val BCE 0.59838 *, 33.8 fit/s, 152.7 val/s, micro 2848 (GC 61), peak 9.15 GiB
+2026-11-20 09:53:20+03:00   epoch 2: train BCE 0.5782, val BCE 0.57271 *, 35.0 fit/s, 179.9 val/s, micro 2844 (GC 61), peak 9.14 GiB
+2026-11-20 09:57:58+03:00   epoch 3: train BCE 0.5367, val BCE 0.56186 *, 36.4 fit/s, 178.2 val/s, micro 2849 (GC 61), peak 9.15 GiB
+2026-11-20 10:02:35+03:00   epoch 4: train BCE 0.4704, val BCE 0.57286, 36.5 fit/s, 176.2 val/s, micro 2847 (GC 61), peak 9.14 GiB
+2026-11-20 10:07:09+03:00   epoch 5: train BCE 0.4055, val BCE 0.57039, 36.9 fit/s, 179.6 val/s, micro 2849 (GC 61), peak 9.14 GiB
+2026-11-20 10:07:36+03:00 [Dfull] arcc: best epoch 3, val BCE 0.56186, threshold 0.01, train 23.8 min, test 299.1/s
+2026-11-20 10:07:36+03:00 [Dfull] wrote probs_Dfull.npz: 1,412,239 bytes
+2026-11-20 10:19:52+03:00 Stopping app - user stopped from CLI.

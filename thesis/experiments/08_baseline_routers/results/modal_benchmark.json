@@ -1,0 +1,38 @@
+{
+ "commit": "ec961ac7bc687cafc4e9436dd85cae80c4de5c5f",
+ "written_utc": "2026-12-04T12:08:08.913206+00:00",
+ "gpus": {
+  "L4": {
+   "graphrouter_s_per_epoch": 0.4065346220892858,
+   "graphrouter_setup_s": 9.985131505214287,
+   "embedllm_s_per_epoch": 4.224392105999996,
+   "embedllm_setup_s": 34.36427563600003,
+   "embedllm_s_per_epoch_packed": 4.157715944999978,
+   "environment": {
+    "torch": "2.14.0+cu130",
+    "torch_cuda": "13.0",
+    "cuda_available": true,
+    "device": "NVIDIA L4",
+    "capability": "8.9"
+   },
+   "nvidia_smi": "NVIDIA L4, 620.70.06, 23034 MiB",
+   "cu130_ok": true
+  },
+  "L40S": {
+   "graphrouter_s_per_epoch": 0.22518094147142856,
+   "graphrouter_setup_s": 5.090766745571429,
+   "embedllm_s_per_epoch": 1.8566339784999997,
+   "embedllm_setup_s": 17.107116416999986,
+   "embedllm_s_per_epoch_packed": 2.26509995224999,
+   "environment": {
+    "torch": "2.14.0+cu130",
+    "torch_cuda": "13.0",
+    "cuda_available": true,
+    "device": "NVIDIA L40S",
+    "capability": "8.9"
+   },
+   "nvidia_smi": "NVIDIA L40S, 620.70.06, 49140 MiB",
+   "cu130_ok": true
+  }
+ }
+}

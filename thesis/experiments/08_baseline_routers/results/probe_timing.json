@@ -1,0 +1,16 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "device": "cuda",
+  "avengers_replication_s": 22.11712279999847,
+  "embedllm_d1024_2epochs_s": 49.582402200001525,
+  "embedllm_d1024_6epochs_s": 93.9277187000007,
+  "embedllm_d1024_s_per_epoch": 11.086329124999793,
+  "embedllm_d3584_2epochs_s": 52.89051589999872,
+  "embedllm_d3584_6epochs_s": 106.67961840000135,
+  "embedllm_d3584_s_per_epoch": 13.447275625000657,
+  "graphrouter_20epochs_s": 15.263437300000078,
+  "graphrouter_120epochs_s": 50.258831799998006,
+  "graphrouter_s_per_epoch": 0.3499539449999793,
+  "knn_s": 2.2149696000014956,
+  "head_s": 4.192921199999546
+}

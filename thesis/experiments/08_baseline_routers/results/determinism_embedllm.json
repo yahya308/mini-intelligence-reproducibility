@@ -1,0 +1,30 @@
+{
+  "router": "embedllm",
+  "epochs": 300,
+  "label": "42",
+  "arrays_identical": {
+    "history": true,
+    "test_rows": true,
+    "choice_peak": true,
+    "choice_last": true,
+    "choice_peak_noisefree": true,
+    "choice_last_noisefree": true
+  },
+  "all_identical": true,
+  "states": [
+    {
+      "peak": "2e2f5d7ed779c64e990b5cd71b4f1b917d8b2ed70abf8187ca55129b54bae5aa",
+      "last": "f97834ba430aa353517ee2821f763e66ef52e2e42abf03eadabf838ed51f342f"
+    },
+    {
+      "peak": "2e2f5d7ed779c64e990b5cd71b4f1b917d8b2ed70abf8187ca55129b54bae5aa",
+      "last": "f97834ba430aa353517ee2821f763e66ef52e2e42abf03eadabf838ed51f342f"
+    }
+  ],
+  "seconds": 2407.838902133,
+  "gpu": "NVIDIA L4",
+  "device": "cuda",
+  "git_commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef",
+  "written_utc": "2026-12-04T17:41:33.856524+00:00",
+  "replaces": "the seed-42 repeat run of the replication arm (De\u011fi\u015fiklik 1, cut 1)"
+}

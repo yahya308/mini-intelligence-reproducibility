@@ -1,0 +1,12 @@
+test_bf16_needs_compute_capability_8 (__main__.HardwareRuleTests.test_bf16_needs_compute_capability_8) ... ok
+test_gc_tokens_must_match_across_stages (__main__.HardwareRuleTests.test_gc_tokens_must_match_across_stages) ... ok
+test_stage0_reuse_only_for_lora_pt_checkpoints (__main__.HardwareRuleTests.test_stage0_reuse_only_for_lora_pt_checkpoints) ... ok
+test_tracked_logs_are_never_overwritten (__main__.LogCopyTests.test_tracked_logs_are_never_overwritten) ... ok
+test_accepts_a_matching_selection (__main__.LrSelectionTests.test_accepts_a_matching_selection) ... ok
+test_refuses_a_stale_or_foreign_selection (__main__.LrSelectionTests.test_refuses_a_stale_or_foreign_selection) ... ok
+test_recipe_is_hashed_and_run_is_orchestration_only (__main__.RecipeHashTests.test_recipe_is_hashed_and_run_is_orchestration_only) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 3.649s
+
+OK

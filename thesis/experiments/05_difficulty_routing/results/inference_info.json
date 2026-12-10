@@ -1,0 +1,163 @@
+{
+  "started_utc": "2026-11-18T16:51:33.343399+00:00",
+  "checkpoint": "convaiinnovations/laya",
+  "revision": "7b928d828b7b0e022f929d9bd2e44165aa270148",
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch_version": "2.14.0+cu130",
+  "laya_version": "0.3.20",
+  "batch_size": 8,
+  "sha256": {
+    "experiments\\05_difficulty_routing\\run.py": "d95219b1de4384b0e7a08e27fd2ffa59d60eaf11f4c6800824277fc689e1e9cd",
+    "experiments\\05_difficulty_routing\\input_design.py": "87d9e4fe81d2c704f6a295c0cd01ba31cbf6f6c25dbefd617df74e5a0465ac73",
+    "experiments\\05_difficulty_routing\\bench_inputs.py": "d536f5285c13d2b5435a5049feb7e1b3cb85068c16672840161cfb898ba2019e",
+    "experiments\\03_benchmark_informed\\e03_design.py": "73fba9b0b587d373fcde4e1e1220b6f9ca560d3df0e9a8aa28dce9a259ccc7ae",
+    "experiments\\02_profile_assisted_zero_shot\\e02_design.py": "3f90ac33f2e28fe63c0b215ffca6065dd0b9d7eb7d187e9f6354a76e04ebb576",
+    "shared\\laya_runner.py": "bec1f9f261af8a95586be821c3c866a9d0aca008852c3b68f97a528b048a2a00",
+    "experiments\\03_benchmark_informed\\artifacts\\e03_laya_types.csv": "571eef83072fd3880b201c633353d9d59067217022a00ac50e97a1e9f68f3b8e"
+  },
+  "prompt_token_sha256": "066d61282f699599cdb1d1dac9969c09573fd0dc58a17e3872b8d89a8a3bbd62",
+  "queries": 11481,
+  "unique_prefix": 9411,
+  "unique_headtail": 11467,
+  "truncated": 4004,
+  "view_budget": 423,
+  "head_tokens": 211,
+  "tail_tokens": 212,
+  "category_source": "E03 cache for prefix and identical views; Laya for changed views",
+  "timings": {
+    "category_o0": {
+      "distinct_inputs": 3993,
+      "elapsed_seconds": 59.30816000001505,
+      "prefix_ms_per_query_batch8": 15.808666406428529,
+      "headtail_ms_per_query_batch8": 12.367009765512194
+    },
+    "difficulty_o0": {
+      "distinct_inputs": 13404,
+      "elapsed_seconds": 161.06935410003643,
+      "prefix_ms_per_query_batch8": 11.507101171901013,
+      "headtail_ms_per_query_batch8": 11.646731640666985
+    },
+    "category_o1": {
+      "distinct_inputs": 3993,
+      "elapsed_seconds": 61.76820249995217
+    },
+    "difficulty_o1": {
+      "distinct_inputs": 13404,
+      "elapsed_seconds": 166.6873075000476
+    },
+    "category_o2": {
+      "distinct_inputs": 3993,
+      "elapsed_seconds": 61.23440329998266
+    },
+    "difficulty_o2": {
+      "distinct_inputs": 13404,
+      "elapsed_seconds": 167.62507039995398
+    }
+  },
+  "parity": {
+    "category_o0": [
+      64,
+      64
+    ],
+    "category_o1": [
+      64,
+      64
+    ],
+    "category_o2": [
+      64,
+      64
+    ]
+  },
+  "question_definitions": {
+    "0": [
+      {
+        "task_type": {
+          "type": "choice",
+          "instructions": "What kind of task is the user's query? Do not solve it; only classify it.",
+          "criteria": {
+            "math": "a mathematics problem",
+            "code": "writing or fixing program code",
+            "medical": "a medicine or health question",
+            "finance": "a finance or accounting question",
+            "science": "a natural science question",
+            "logic": "a logic puzzle or rule-following task",
+            "emotion": "recognizing emotions in a dialogue",
+            "general": "a general knowledge question"
+          }
+        }
+      },
+      {
+        "difficulty": {
+          "type": "choice",
+          "instructions": "How difficult would this query be for a typical 7-9B language model to answer correctly? Classify the task without solving it.",
+          "criteria": {
+            "easy": "routine recall or one straightforward step",
+            "medium": "several familiar steps or some domain knowledge",
+            "hard": "non-routine reasoning, many constraints, or specialist knowledge"
+          }
+        }
+      }
+    ],
+    "1": [
+      {
+        "task_type": {
+          "type": "choice",
+          "instructions": "What kind of task is the user's query? Do not solve it; only classify it.",
+          "criteria": {
+            "finance": "a finance or accounting question",
+            "emotion": "recognizing emotions in a dialogue",
+            "code": "writing or fixing program code",
+            "logic": "a logic puzzle or rule-following task",
+            "general": "a general knowledge question",
+            "math": "a mathematics problem",
+            "science": "a natural science question",
+            "medical": "a medicine or health question"
+          }
+        }
+      },
+      {
+        "difficulty": {
+          "type": "choice",
+          "instructions": "How difficult would this query be for a typical 7-9B language model to answer correctly? Classify the task without solving it.",
+          "criteria": {
+            "medium": "several familiar steps or some domain knowledge",
+            "hard": "non-routine reasoning, many constraints, or specialist knowledge",
+            "easy": "routine recall or one straightforward step"
+          }
+        }
+      }
+    ],
+    "2": [
+      {
+        "task_type": {
+          "type": "choice",
+          "instructions": "What kind of task is the user's query? Do not solve it; only classify it.",
+          "criteria": {
+            "logic": "a logic puzzle or rule-following task",
+            "finance": "a finance or accounting question",
+            "science": "a natural science question",
+            "code": "writing or fixing program code",
+            "medical": "a medicine or health question",
+            "emotion": "recognizing emotions in a dialogue",
+            "general": "a general knowledge question",
+            "math": "a mathematics problem"
+          }
+        }
+      },
+      {
+        "difficulty": {
+          "type": "choice",
+          "instructions": "How difficult would this query be for a typical 7-9B language model to answer correctly? Classify the task without solving it.",
+          "criteria": {
+            "hard": "non-routine reasoning, many constraints, or specialist knowledge",
+            "easy": "routine recall or one straightforward step",
+            "medium": "several familiar steps or some domain knowledge"
+          }
+        }
+      }
+    ]
+  },
+  "timing_protocol": "Order 0, 256 common random queries, seed 42, warmed batch 8, pretokenized inputs, includes collation and synchronized GPU output",
+  "finished_utc": "2026-11-18T17:03:25.397994+00:00",
+  "output_sha256": "0a114eb7424de40c7c4f2721ec85ce19a56a3471948890c439e329e000b460df"
+}

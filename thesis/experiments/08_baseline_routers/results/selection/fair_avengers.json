@@ -1,0 +1,36 @@
+{
+  "method": "fair_avengers",
+  "selection_hash": "809af5e3a7baaff8c1a9a89be8aa45d652cf7a5d8d3f61cd27c162c6e6399e9a",
+  "split": "42",
+  "rows": "validation only (test outcomes masked)",
+  "grid": {
+    "k": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "top_k": [
+      1,
+      3
+    ],
+    "beta": 9.0
+  },
+  "scores": {
+    "k16_top1": 0.7594588753966004,
+    "k16_top3": 0.7557706642144395,
+    "k32_top1": 0.7596821921433136,
+    "k32_top3": 0.7548809374828916,
+    "k64_top1": 0.7396063280120089,
+    "k64_top3": 0.7583998057914195,
+    "k128_top1": 0.7314920692456844,
+    "k128_top3": 0.7629861414278385
+  },
+  "chosen": {
+    "k": 128,
+    "top_k": 3,
+    "beta": 9.0
+  },
+  "rule": "highest validation Dataset-Avg (the router's own 'accuracy'); ties: smaller k, then smaller top_k",
+  "written_utc": "2026-12-04T16:48:16.982183+00:00"
+}

@@ -1,0 +1,17 @@
+test_every_prompt_survives_the_embedllm_question_csv (__main__.CsvRoundTripTest.test_every_prompt_survives_the_embedllm_question_csv)
+The EmbedLLM adaptor writes question_order_ours.csv with csv.writer and embeds the prompts pandas reads ... ok
+test_accepts_consistent_output (__main__.ImportTest.test_accepts_consistent_output) ... ok
+test_rejects (__main__.ImportTest.test_rejects) ... ok
+test_counts_and_kinds (__main__.TextListTest.test_counts_and_kinds) ... ok
+test_descriptions (__main__.TextListTest.test_descriptions) ... ok
+test_deterministic (__main__.TextListTest.test_deterministic) ... ok
+test_every_record_aligned_by_sha (__main__.TextListTest.test_every_record_aligned_by_sha) ... ok
+test_file_round_trip_and_tamper (__main__.TextListTest.test_file_round_trip_and_tamper) ... ok
+test_local_text_file_matches_manifest (__main__.TextListTest.test_local_text_file_matches_manifest) ... skipped 'texts stage not run yet'
+test_repeated_prompts_share_one_row (__main__.TextListTest.test_repeated_prompts_share_one_row) ... ok
+test_smoke_subset (__main__.TextListTest.test_smoke_subset) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 19.369s
+
+OK (skipped=1)

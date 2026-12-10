@@ -1,0 +1,65 @@
+{
+  "script": "evaluate.py",
+  "started_utc": "2026-11-19T13:31:40.114383+00:00",
+  "git": {
+    "commit": "921daf1acddfae8c1e389ddf5622312f8fc9372e",
+    "dirty": false,
+    "dirty_scope": "tracked files only, captured at start; untracked paths are listed separately",
+    "tracked_changes": [],
+    "untracked": [
+      "thesis/experiments/06_model_success_prediction/artifacts/arc_e05_hybrid.csv",
+      "thesis/experiments/06_model_success_prediction/artifacts/arc_e05_signals.csv",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2024_A.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2024_B.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2025_A.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2025_B.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/3407_A.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/3407_B.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/42_A.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/42_B.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/999_A.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/999_B.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/arcc_A.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/arcc_B.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/livecodebench_A.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/livecodebench_B.pt",
+      "thesis/experiments/06_model_success_prediction/artifacts/e06_probabilities.npz",
+      "thesis/experiments/06_model_success_prediction/artifacts/e06_routes.csv.gz",
+      "thesis/experiments/06_model_success_prediction/results/arc_e05_fit.json",
+      "thesis/experiments/06_model_success_prediction/results/arc_e05_run_info.json",
+      "thesis/experiments/06_model_success_prediction/results/arc_e05_summary.json",
+      "thesis/experiments/06_model_success_prediction/results/features_info.json",
+      "thesis/experiments/06_model_success_prediction/results/training_info.json"
+    ]
+  },
+  "python": "3.12.10",
+  "python_executable": "<LOCAL_WORKSPACE>\\adaptive-llm-routing\\.venv\\Scripts\\python.exe",
+  "finished_utc": "2026-11-19T13:32:05.555952+00:00",
+  "loaded_source_sha256": {
+    "thesis/experiments/05_difficulty_routing/bench_inputs.py": "92d7c1d56a94b539ec3894330616827855048de20b6f8ef86ee3499f5b0379ea",
+    "thesis/experiments/05_difficulty_routing/knn_baseline.py": "f8a09759045376e9f831ba3de53e28df9e4c3890a8d44084da0cd1424f3ee576",
+    "thesis/experiments/06_model_success_prediction/data.py": "1d8928da61930c9fbc4d4f5ced6e2403ec35fe27bd52ba8cc148ad2a6fdda976",
+    "thesis/experiments/06_model_success_prediction/evaluate.py": "b6f67e0958f3ccd85c84556fe8dc30528e80e173dc2ab6e44ce346c75d8ce74b",
+    "thesis/experiments/06_model_success_prediction/model.py": "06cbb6a6d588bf4076879cc8ef9ffdcde804a77602179e1974dd23985900ec5a",
+    "thesis/experiments/06_model_success_prediction/provenance.py": "867d90c8b890996434c5134cd3993fb8a765bdd961d384e6e5eb8753ccc75b8c",
+    "thesis/experiments/06_model_success_prediction/train.py": "76860b72d219e2f26feae29b694dfb8545b2ffd3bf915a1becb64cffd2917ddb",
+    "thesis/shared/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "thesis/shared/benchmark.py": "ee1598ddbc08c4deeb5075d4708ab5d3c2a1a3dc871bb15448d858ee2080c6aa",
+    "thesis/shared/metrics.py": "5f66d19edf9ff02b23ae67997de167766dbe79978beab67547408db0c50b522b"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.9.1",
+    "torch": "2.14.0+cu130"
+  },
+  "inputs_sha256": {
+    "e06_routes.csv.gz": "6e347278fbf056d02b95069c6eed962cd674461d8f9327e67819d3b68b1ad28d",
+    "e06_probabilities.npz": "1c1e5fcee9081822297849db1a3f4f596af47de888b9d1908d41a15dd8ec9760",
+    "training_info.json": "b0c49cc652e006844ee17b5613d19a12b13f413d7a1f7c05d7631a20e7172e3d",
+    "arc_e05_hybrid.csv": "65f8181b0b10a31feeb19b82d1e3e271cfbcc260586e438758655946e91ad4cb",
+    "hybrid_scores.csv.gz": "7deffd8a475c9f4c3772035a80cda51c88dcfe2b3c64a7784a6379cbd73f3265",
+    "transfer_scores.csv.gz": "a04bff190d0b367e654cbcc885390aef2c57cb2051a577861115ef8a8cb43cba",
+    "knn_scores.csv": "1d56ffbda54eda2a05257192331ed7a96377dbb9a7a5e88679c27ba2a3fbf987"
+  }
+}

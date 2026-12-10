@@ -1,0 +1,10 @@
+test_adapter_matches_actual_weight_update_and_gradients (__main__.TrainingTests.test_adapter_matches_actual_weight_update_and_gradients) ... ok
+test_reload_all_checkpoints_on_cpu (__main__.TrainingTests.test_reload_all_checkpoints_on_cpu) ... ok
+test_threshold_selection_uses_realized_success_and_ties_conservatively (__main__.TrainingTests.test_threshold_selection_uses_realized_success_and_ties_conservatively) ... ok
+test_training_restores_best_validation_checkpoint_and_updates_adapter (__main__.TrainingTests.test_training_restores_best_validation_checkpoint_and_updates_adapter) ... ok
+test_validation_groups_are_disjoint_from_fit_and_outer_test (__main__.TrainingTests.test_validation_groups_are_disjoint_from_fit_and_outer_test) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 10.706s
+
+OK

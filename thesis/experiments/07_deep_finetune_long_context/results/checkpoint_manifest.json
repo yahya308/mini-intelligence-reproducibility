@@ -1,0 +1,237 @@
+{
+  "note": "checkpoints are gitignored (upload size); this manifest records their SHA-256",
+  "entries": [
+    {
+      "arm": "F423",
+      "split_id": "2024",
+      "path": "artifacts/checkpoints/F423/2024.pt",
+      "sha256": "e9af393af36708aab590fa9ce1a536dfe76402347a1b1e2752fd740460921f9a",
+      "bytes": 547333,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "F423",
+      "split_id": "2025",
+      "path": "artifacts/checkpoints/F423/2025.pt",
+      "sha256": "8608f68b10ae6b80fb2703156e63dc6bcb87ad9896f937de100fe9d9ca4f905f",
+      "bytes": 547333,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "F423",
+      "split_id": "3407",
+      "path": "artifacts/checkpoints/F423/3407.pt",
+      "sha256": "475ab90ea6fc3da4baa99c0a8cbb8d0d8220a1355198d57f8c4cf7ae5b0a6607",
+      "bytes": 547333,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "F423",
+      "split_id": "42",
+      "path": "artifacts/checkpoints/F423/42.pt",
+      "sha256": "318bcdabf5326d32bf5dcee34b60a925c69cc2a4cfc30b8fbfc3b5d909bfce41",
+      "bytes": 547309,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "F423",
+      "split_id": "999",
+      "path": "artifacts/checkpoints/F423/999.pt",
+      "sha256": "2abc570addbb003c1b48b932d1c51ed5f1874f23d78a4ec09460d7e458e3ac2f",
+      "bytes": 547321,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "F423",
+      "split_id": "arcc",
+      "path": "artifacts/checkpoints/F423/arcc.pt",
+      "sha256": "08195737b3aa1447d20ecfc83132c221419742e4e0750c3575c4fec3a8c3b147",
+      "bytes": 547333,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "F423",
+      "split_id": "livecodebench",
+      "path": "artifacts/checkpoints/F423/livecodebench.pt",
+      "sha256": "4419d838740fae5de1432369006f6f1e79b28c472143250b4cbd1042ba624198",
+      "bytes": 547505,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "2024",
+      "path": "artifacts/checkpoints/Ffull/2024.pt",
+      "sha256": "d6c43534db2a9687f678b6ea4294ead7f3f3e2d9b1943a858f2086a11c5fa2a4",
+      "bytes": 547333,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "2025",
+      "path": "artifacts/checkpoints/Ffull/2025.pt",
+      "sha256": "3c2d2c4045006b564ba424ac11a23bb13de440820e5b904305a193ab00211f56",
+      "bytes": 547333,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "3407",
+      "path": "artifacts/checkpoints/Ffull/3407.pt",
+      "sha256": "9d5e9b4d88c45e0880e67fe014e67634e909d9d13ef96c786bd134a2a6d9680a",
+      "bytes": 547333,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "42",
+      "path": "artifacts/checkpoints/Ffull/42.pt",
+      "sha256": "8c4dd81d714e2451ab76082e7dd99172c9db69fbe90461be8adbf8174d3a3469",
+      "bytes": 547309,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "999",
+      "path": "artifacts/checkpoints/Ffull/999.pt",
+      "sha256": "eafd736e4cb95ff936325301d893071233334d48c709ca477ff8389b2fd5e9a6",
+      "bytes": 547321,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "arcc",
+      "path": "artifacts/checkpoints/Ffull/arcc.pt",
+      "sha256": "f410995a784db956548f535c06b68f1d859cf279df0ac1dd435921865ff0a46c",
+      "bytes": 547333,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "livecodebench",
+      "path": "artifacts/checkpoints/Ffull/livecodebench.pt",
+      "sha256": "40703c7aa2e0b247d9e27d841852366fb2ca6c55ff882552495b4e9a1d64e443",
+      "bytes": 547505,
+      "format": "torch .pt, head state_dict fp32",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "D423",
+      "split_id": "2024",
+      "checkpoint": null,
+      "reason": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+    },
+    {
+      "arm": "D423",
+      "split_id": "2025",
+      "checkpoint": null,
+      "reason": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+    },
+    {
+      "arm": "D423",
+      "split_id": "3407",
+      "checkpoint": null,
+      "reason": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+    },
+    {
+      "arm": "D423",
+      "split_id": "42",
+      "checkpoint": null,
+      "reason": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+    },
+    {
+      "arm": "D423",
+      "split_id": "999",
+      "checkpoint": null,
+      "reason": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+    },
+    {
+      "arm": "D423",
+      "split_id": "arcc",
+      "path": "artifacts/checkpoints/D423/arcc.safetensors",
+      "sha256": "49acc7067cad04b3ecf944ede735080082bc7fc598970226d1cdc674d7ad7f37",
+      "bytes": 1579690072,
+      "format": "safetensors fp32: encoder (canonical ModernBERT names) + head",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "D423",
+      "split_id": "livecodebench",
+      "checkpoint": null,
+      "reason": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "2024",
+      "checkpoint": null,
+      "reason": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "2025",
+      "checkpoint": null,
+      "reason": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "3407",
+      "checkpoint": null,
+      "reason": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "42",
+      "checkpoint": null,
+      "reason": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "999",
+      "checkpoint": null,
+      "reason": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "arcc",
+      "path": "artifacts/checkpoints/Dfull/arcc.safetensors",
+      "sha256": "678f7b22f00fb838a86e38a4674df221282965f33fe830e092c5083124ca199b",
+      "bytes": 1579690080,
+      "format": "safetensors fp32: encoder (canonical ModernBERT names) + head",
+      "present": false,
+      "verified": false
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "livecodebench",
+      "checkpoint": null,
+      "reason": "full fine-tuning checkpoint not saved (not in --save-checkpoint-for)"
+    }
+  ]
+}

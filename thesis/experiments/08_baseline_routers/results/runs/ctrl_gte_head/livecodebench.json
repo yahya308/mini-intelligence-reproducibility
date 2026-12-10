@@ -1,0 +1,109 @@
+{
+  "method": "ctrl_gte_head",
+  "label": "livecodebench",
+  "run_hash": "69c2ae2d506df77df13a5d8f0c76cbb8d6876fefb499f284f4a1ebd46b0817eb",
+  "config": {
+    "control": "gte_head",
+    "recipe": "E06 train.fit_arm('A')",
+    "device": "cpu",
+    "split": {
+      "train": "522b78f8875198a5f58c2cdc6d402f6cd23cc4b68a55b3119725342b7f1aa215",
+      "test": "30315c9fffb3a0382b524ae16a7c1327c7462fd7fc2bd8939f4f1c71bdc8a209",
+      "fit": "f7b9cb8598fc53d4aed4060de39dfa5c41a6870b0b88f6ff01dccf889ae61bdf",
+      "valid": "c5d48ee2573d733052109fc462025511783fc204a06165c8e55767f9b7468b94"
+    }
+  },
+  "seconds": 4.448086499935016,
+  "training": {
+    "best_epoch": 6,
+    "min_val_bce": 0.5551702976226807,
+    "history": [
+      {
+        "epoch": 1,
+        "train_bce": 0.5969178224088806,
+        "val_bce": 0.5738414525985718
+      },
+      {
+        "epoch": 2,
+        "train_bce": 0.5571099524303205,
+        "val_bce": 0.5601113438606262
+      },
+      {
+        "epoch": 3,
+        "train_bce": 0.5373605682090667,
+        "val_bce": 0.5593897700309753
+      },
+      {
+        "epoch": 4,
+        "train_bce": 0.5226897607939799,
+        "val_bce": 0.5623573660850525
+      },
+      {
+        "epoch": 5,
+        "train_bce": 0.5109835181110359,
+        "val_bce": 0.5585948824882507
+      },
+      {
+        "epoch": 6,
+        "train_bce": 0.499788532674622,
+        "val_bce": 0.5551702976226807
+      },
+      {
+        "epoch": 7,
+        "train_bce": 0.4911611286250282,
+        "val_bce": 0.5592829585075378
+      },
+      {
+        "epoch": 8,
+        "train_bce": 0.4817634501593884,
+        "val_bce": 0.5643680095672607
+      },
+      {
+        "epoch": 9,
+        "train_bce": 0.4692468765868314,
+        "val_bce": 0.565471351146698
+      },
+      {
+        "epoch": 10,
+        "train_bce": 0.46653758233891895,
+        "val_bce": 0.5761073231697083
+      },
+      {
+        "epoch": 11,
+        "train_bce": 0.45400458946908145,
+        "val_bce": 0.5729947090148926
+      },
+      {
+        "epoch": 12,
+        "train_bce": 0.4444809562598736,
+        "val_bce": 0.5733874440193176
+      },
+      {
+        "epoch": 13,
+        "train_bce": 0.4380907090139077,
+        "val_bce": 0.5819017291069031
+      },
+      {
+        "epoch": 14,
+        "train_bce": 0.4301805197049199,
+        "val_bce": 0.5933219790458679
+      },
+      {
+        "epoch": 15,
+        "train_bce": 0.4277240440663084,
+        "val_bce": 0.5941872000694275
+      },
+      {
+        "epoch": 16,
+        "train_bce": 0.4186086067091232,
+        "val_bce": 0.5943968296051025
+      }
+    ],
+    "trainable_parameters": 468628
+  },
+  "outputs": ".cache/runs/ctrl_gte_head/livecodebench.npz",
+  "outputs_sha256": "4a6d742e395f36bb791436b7282256334f5c4b9a174632d834a434c49bbf45a7",
+  "written_utc": "2026-12-04T16:53:02.939693+00:00",
+  "git_commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef",
+  "git_dirty": false
+}

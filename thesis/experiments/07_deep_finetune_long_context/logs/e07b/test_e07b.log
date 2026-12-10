@@ -1,0 +1,19 @@
+test_agreement_on_a_toy_example (__main__.AgreementTests.test_agreement_on_a_toy_example) ... ok
+test_cached_rows_must_be_the_reconstructed_partition (__main__.AlignmentTests.test_cached_rows_must_be_the_reconstructed_partition) ... ok
+test_key_positions (__main__.AlignmentTests.test_key_positions) ... ok
+test_bce_selection_lowest_loss_ties_to_the_larger_w (__main__.BlendSelectionTests.test_bce_selection_lowest_loss_ties_to_the_larger_w) ... ok
+test_gated_rule_equals_e06_on_tie_free_probabilities (__main__.BlendSelectionTests.test_gated_rule_equals_e06_on_tie_free_probabilities) ... ok
+test_grid_is_tenths (__main__.BlendSelectionTests.test_grid_is_tenths) ... ok
+test_highest_validation_successes_and_ties_to_the_larger_w (__main__.BlendSelectionTests.test_highest_validation_successes_and_ties_to_the_larger_w) ... ok
+test_route_tie_rule_is_e05s (__main__.BlendSelectionTests.test_route_tie_rule_is_e05s) ... ok
+test_w0_routing_equals_e05_select_models (__main__.IdentityTests.test_w0_routing_equals_e05_select_models) ... ok
+test_w1_is_A_and_w0_is_kNN_exactly (__main__.IdentityTests.test_w1_is_A_and_w0_is_kNN_exactly) ... ok
+test_leakage_and_mirror_violations_raise (__main__.LeakageTests.test_leakage_and_mirror_violations_raise) ... ok
+test_mirror_equals_e05_neighbor_scores_bit_for_bit (__main__.LeakageTests.test_mirror_equals_e05_neighbor_scores_bit_for_bit) ... ok
+test_neighbours_come_only_from_the_fit_rows (__main__.LeakageTests.test_neighbours_come_only_from_the_fit_rows) ... ok
+test_evaluate_split_summary_and_report (__main__.SyntheticRunTests.test_evaluate_split_summary_and_report) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 3.429s
+
+OK

@@ -1,0 +1,25 @@
+{
+  "started_at_utc": "2026-11-13T23:09:23.075895+00:00",
+  "implementation": "weighted_training_v2",
+  "git": {
+    "commit": "c260942f136cff23ab30b4ebc19fc20678e983a0",
+    "dirty": true
+  },
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "pandas": "2.2.3",
+  "laya_source": "cached E03 inference, LAYA 0.3.20",
+  "sha256": {
+    "thesis/experiments/04_top_k_category_routing/evaluate.py": "b9c67972f553cbc210175d912992150e4378894ed18b77670492a50bdb43d4c5",
+    "thesis/experiments/04_top_k_category_routing/routing.py": "8fc71ac187f163c1fab952884d528d6b7806cdfafa3122c46bbd052db86ecc25",
+    "thesis/config/llmrouterbench_performance.yaml": "7d98ddfc7a5cee3f65ccae44eef0ac8dbc4ebf74ad011952b3688b158dc9903e",
+    "thesis/experiments/03_benchmark_informed/artifacts/e03_laya_types.csv": "571eef83072fd3880b201c633353d9d59067217022a00ac50e97a1e9f68f3b8e",
+    "thesis/experiments/03_benchmark_informed/artifacts/per_query_scores.csv": "098a45d8ca5a43fc4c177476c3353b0cef6dfaf5c204077a3e9ffb14b0f297a7",
+    "thesis/experiments/04_top_k_category_routing/archive/hard_training/artifacts/test_routes.csv": "e3d3f9b4b04969a7a909e12a9408a9d5309ff274b0c4570e9145ef5dd5927091",
+    "thesis/experiments/03_benchmark_informed/e03_design.py": "73fba9b0b587d373fcde4e1e1220b6f9ca560d3df0e9a8aa28dce9a259ccc7ae",
+    "thesis/experiments/02_profile_assisted_zero_shot/e02_design.py": "3f90ac33f2e28fe63c0b215ffca6065dd0b9d7eb7d187e9f6354a76e04ebb576",
+    "thesis/shared/benchmark.py": "ee1598ddbc08c4deeb5075d4708ab5d3c2a1a3dc871bb15448d858ee2080c6aa",
+    "thesis/shared/metrics.py": "5f66d19edf9ff02b23ae67997de167766dbe79978beab67547408db0c50b522b",
+    "external/LLMRouterBench/baselines/data_loader.py": "8009762de6f20394fe15c68aafb2f1d2aa0448a098e9c72332f1a861374b1505"
+  }
+}

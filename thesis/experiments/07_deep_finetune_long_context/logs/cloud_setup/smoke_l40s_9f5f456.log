@@ -1,0 +1,202 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-sTCpx82lKoUtQGMhBgD74j
+✓ Created objects.
+├── ✓ Uploaded 
+│   <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experi
+│   ments\07_deep_finetune_long_context\cloud\modal_e07.py
+├── ✓ Created Function download_model.
+├── ✓ Created Function run_stage.
+├── ✓ Created Function preflight_check.
+├── ✓ Created Function plan_remote.
+└── ✓ Created Function bench_gpu.
+[smoke] 12653 rows from export, GPU NVIDIA L40S, amp bf16
+/usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[frozen] extracting view 423 for 160 rows
+[frozen] extracting view full for 160 rows
+[F423] 42: epoch 15, val BCE 0.6454, threshold 0.2, vs E06-A: not comparable
+[Ffull] 42: epoch 13, val BCE 0.6509, threshold 0.1
+[F423] wrote probs_F423.npz: 4,208 bytes
+[Ffull] wrote probs_Ffull.npz: 4,206 bytes
+/usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[lr] full lr 1e-05: fit 96, validation 32
+  epoch 1: train BCE 0.6946, val BCE 0.65744 *, 55.5 fit/s, 260.9 val/s, micro 18 (GC 0), peak 9.04 GiB
+[lr] full lr 2e-05: fit 96, validation 32
+  epoch 1: train BCE 0.6938, val BCE 0.65498 *, 59.1 fit/s, 266.5 val/s, micro 18 (GC 0), peak 9.04 GiB
+[lr] full lr 5e-05: fit 96, validation 32
+  epoch 1: train BCE 0.6896, val BCE 0.66729 *, 60.1 fit/s, 274.4 val/s, micro 18 (GC 0), peak 9.04 GiB
+[lr] chosen encoder lr 2e-05 (full)
+[D423] 42: fit 96, validation 32, test 32, lr 2e-05
+  epoch 1: train BCE 0.6938, val BCE 0.65498 *, 61.6 fit/s, 271.3 val/s, micro 18 (GC 0), peak 9.04 GiB
+[D423] 42: retrained twin of the stage-0 run: identical (val BCE diff 0, max val prob diff 0, epochs 1/1)
+[D423] 42: best epoch 1, val BCE 0.65498, threshold always_fallback, train 0.0 min, test 273.1/s
+[D423] wrote probs_D423.npz: 4,210 bytes
+/usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[Dfull] 42: fit 96, validation 32, test 32, lr 2e-05
+  epoch 1: train BCE 0.6903, val BCE 0.66057 *, 25.9 fit/s, 68.7 val/s, micro 29 (GC 6), peak 9.04 GiB
+[Dfull] 42: best epoch 1, val BCE 0.66057, threshold 0.0, train 0.1 min, test 62.7/s
+[Dfull] wrote probs_Dfull.npz: 4,201 bytes
+evaluated 42: F423 0.7188, Ffull 0.6875, D423 0.6250, Dfull 0.7188
+[smoke] done in 56 s; outputs in /runs/smoke/l40s_full_bf16_gc2048_9f5f456/out
+{
+  "started_utc": "2026-11-20T04:31:18.645920+00:00",
+  "git": {
+    "commit": "9f5f456ecdf0ab517f79c66e8403ccf28a0f1ac5",
+    "dirty": false,
+    "dirty_scope": "tracked files only, captured at start; untracked paths are listed separately",
+    "tracked_changes": [],
+    "untracked": []
+  },
+  "options": {
+    "stage": "smoke",
+    "deep": "full",
+    "amp": "bf16",
+    "inputs": "/root/repo/thesis/experiments/07_deep_finetune_long_context/inputs/e07_inputs.json.xz",
+    "out": "/runs/smoke/l40s_full_bf16_gc2048_9f5f456/out",
+    "log_dir": "/runs/smoke/l40s_full_bf16_gc2048_9f5f456/live_logs",
+    "log_subdir": "None",
+    "vram_cap": "auto",
+    "gc_tokens": "2048",
+    "save_checkpoint_for": "42",
+    "micro_cap": "2048",
+    "smoke_max_content": "None",
+    "smoke_lr": "None"
+  },
+  "rows": {
+    "fit": 96,
+    "valid": 32,
+    "test": 32,
+    "content_over_423": 57,
+    "content_over_2046": 14,
+    "longest_content": 2600
+  },
+  "timings": {
+    "frozen_seconds": 7.575653930999998,
+    "lr_seconds": 12.50459507,
+    "D423_seconds": 8.845948232000005,
+    "Dfull_seconds": 11.640294480999998,
+    "eval_seconds": 1.9870161389999978,
+    "wall_seconds": 55.960716321
+  },
+  "torch": {
+    "deterministic": true,
+    "cublas_workspace_config": ":4096:8",
+    "float32_matmul_precision": "highest",
+    "torch_threads": 2,
+    "gpu": "NVIDIA L40S",
+    "gpu_capability": "8.9",
+    "bf16_supported": true,
+    "vram_total_bytes": 47719186432,
+    "vram_free_at_start_bytes": 47258468352,
+    "allocator_cap_bytes": 47101181952,
+    "allocator_cap_rule": "free VRAM at start minus 150 MiB",
+    "torch_cuda": "13.0",
+    "cudnn": 92400,
+    "sdpa": {
+      "flash_enabled": true,
+      "mem_efficient_enabled": true,
+      "math_enabled": true,
+      "cudnn_enabled": true,
+      "selected": {
+        "bfloat16_eval_masked": "EFFICIENT_ATTENTION",
+        "bfloat16_eval_unmasked": "FLASH_ATTENTION",
+        "bfloat16_train_masked": "EFFICIENT_ATTENTION",
+        "bfloat16_train_unmasked": "FLASH_ATTENTION",
+        "float16_eval_masked": "EFFICIENT_ATTENTION",
+        "float16_eval_unmasked": "FLASH_ATTENTION",
+        "float16_train_masked": "EFFICIENT_ATTENTION",
+        "float16_train_unmasked": "FLASH_ATTENTION"
+      }
+    }
+  },
+  "e06_batch_parity": {
+    "available": false
+  },
+  "peak_vram_frozen_bytes": 3098278400,
+  "lr_selection_check": true,
+  "D423": {
+    "train_samples_per_s": 61.605624899014416,
+    "eval_samples_per_s": 271.3213609730437,
+    "test_samples_per_s": 273.1172034000171,
+    "peak_allocated_bytes": 9708507136,
+    "peak_reserved_bytes": 10439622656,
+    "micro_batches": 18,
+    "checkpointed_micro_batches": 0,
+    "skipped_steps": 0,
+    "val_bce": 0.654978790782319,
+    "reused_stage0": null,
+    "stage0_comparison": {
+      "stage0_record_train_hash": "f2ef75f70a962591f5bc494e76159a040046d1e2fa834f897101337d7203e30f",
+      "stage0_min_val_bce": 0.654978790782319,
+      "min_val_bce": 0.654978790782319,
+      "val_bce_diff": 0.0,
+      "stage0_best_epoch": 1,
+      "best_epoch": 1,
+      "max_abs_val_prob_diff": 0.0,
+      "identical": true
+    },
+    "parameters": {
+      "encoder": 394781696,
+      "head": 135828,
+      "trainable": 394917524
+    },
+    "checkpoint": {
+      "path": "artifacts/checkpoints/D423/42.safetensors",
+      "sha256": "30c5afeb28e3dbaa6c576ea2fd1a3b417d7fa1fa6bf162b8eb85866b332eae65",
+      "bytes": 1579690080,
+      "format": "safetensors fp32: encoder (canonical ModernBERT names) + head",
+      "reload_check_max_abs_logit_diff": 0.0,
+      "reload_check_seconds": 4.057913120999999
+    },
+    "checkpoint_note": null
+  },
+  "Dfull": {
+    "train_samples_per_s": 25.905108824334533,
+    "eval_samples_per_s": 68.72263618984387,
+    "test_samples_per_s": 62.74569510756566,
+    "peak_allocated_bytes": 9710691328,
+    "peak_reserved_bytes": 10559160320,
+    "micro_batches": 29,
+    "checkpointed_micro_batches": 6,
+    "skipped_steps": 0,
+    "val_bce": 0.6605653913479148,
+    "reused_stage0": null,
+    "stage0_comparison": null,
+    "parameters": {
+      "encoder": 394781696,
+      "head": 135828,
+      "trainable": 394917524
+    },
+    "checkpoint": {
+      "path": "artifacts/checkpoints/Dfull/42.safetensors",
+      "sha256": "42cbeee3665c4701786e2de4f1c6c4c441b29991512c26aa251a102a94b61870",
+      "bytes": 1579690072,
+      "format": "safetensors fp32: encoder (canonical ModernBERT names) + head",
+      "reload_check_max_abs_logit_diff": 0.0,
+      "reload_check_seconds": 3.7814148570000015
+    },
+    "checkpoint_note": null
+  },
+  "lr": 2e-05,
+  "contrasts": {
+    "C1_raw": -0.09375,
+    "C2_raw": -0.03125,
+    "C3_raw": 0.09375,
+    "C4_raw": -0.03125,
+    "C5_raw": 0.0,
+    "C1_gate": -0.03125,
+    "C2_gate": 0.0625,
+    "C3_gate": 0.09375,
+    "C4_gate": 0.09375,
+    "C5_gate": 0.0625
+  },
+  "finished_utc": "2026-11-20T04:32:14.606642+00:00"
+}
+
+{'stage': 'smoke', 'tag': 'l40s_full_bf16_gc2048_9f5f456', 'commit': '9f5f456ecdf0ab517f79c66e8403ccf28a0f1ac5', 'exit_code': 0, 'seconds': 64.17158317565918, 'child_max_rss_gib': 7.987590789794922, 'gpu': 'NVIDIA L40S, 620.70.06, 46068 MiB, 350.00 W', 'out': '/runs/smoke/l40s_full_bf16_gc2048_9f5f456/out', 'log': '/runs/smoke/l40s_full_bf16_gc2048_9f5f456/live_logs/smoke.log'}
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-sTCpx82lKoUtQGMhBgD74j
+exit 0

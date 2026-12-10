@@ -1,0 +1,104 @@
+{
+  "method": "rep_avengers",
+  "label": "3407",
+  "run_hash": "cdbb4bc1208e8252d0b1af440b6e51509e7698e9c4e7204297702f8cb61bc3cc",
+  "config": {
+    "arm": "replication",
+    "router": "avengers",
+    "params": {
+      "n_clusters": 64,
+      "top_k": 1,
+      "beta": 9.0,
+      "max_router": 1,
+      "max_workers": 8,
+      "cluster_batch_size": 1000
+    },
+    "seed": 3407,
+    "split": {
+      "train": "08228fc911fd878832f97a14ae7e53f813f25a7f97321eca793b56426890454f",
+      "test": "1be5b2bdacc07cfc8cfc657fc6c78b6fa6bdbfb824342a5272ad2fc1bdd1fa73",
+      "fit": "8389e6d56c8adcca1447e30091516f5fbe59f78afb8b728c5fbc876cedf6a242",
+      "valid": "04583a3322b4f821c9b18f97ac7580eb742e399195428a625ef8116c01f7e4b4"
+    }
+  },
+  "seconds": 23.097901599947363,
+  "code_metrics": {
+    "verdict": {
+      "dataset_avg": 0.7283912592996876,
+      "sample_avg": 0.7138711549622753,
+      "per_dataset": {
+        "aime": 0.6666666666666665,
+        "bbh": 0.9074074074074074,
+        "emorynlp": 0.45454545454545453,
+        "finqa": 0.7631578947368421,
+        "gpqa": 0.6,
+        "humaneval": 0.76,
+        "kandk": 0.7725118483412322,
+        "korbench": 0.6266666666666667,
+        "livecodebench": 0.6214511041009464,
+        "math500": 0.9733333333333334,
+        "mathbench": 0.9777777777777777,
+        "mbpp": 0.7542662116040956,
+        "medqa": 0.806282722513089,
+        "meld": 0.5351351351351351,
+        "mmlupro": 0.7066666666666667
+      }
+    }
+  },
+  "prompt_level": {
+    "n_items": 3446,
+    "n_train_items": 8021,
+    "dataset_avg": 0.7283912592996876,
+    "sample_avg": 0.7138711549622753,
+    "per_dataset": {
+      "aime": 0.6666666666666665,
+      "bbh": 0.9074074074074074,
+      "emorynlp": 0.45454545454545453,
+      "finqa": 0.7631578947368421,
+      "gpqa": 0.6,
+      "humaneval": 0.76,
+      "kandk": 0.7725118483412322,
+      "korbench": 0.6266666666666667,
+      "livecodebench": 0.6214511041009464,
+      "math500": 0.9733333333333334,
+      "mathbench": 0.9777777777777777,
+      "mbpp": 0.7542662116040956,
+      "medqa": 0.806282722513089,
+      "meld": 0.5351351351351351,
+      "mmlupro": 0.7066666666666667
+    },
+    "selected_counts": {
+      "DeepSeek-R1-0528-Qwen3-8B": 1211,
+      "NVIDIA-Nemotron-Nano-9B-v2": 260,
+      "GLM-Z1-9B-0414": 226,
+      "MiniCPM4.1-8B": 92,
+      "Llama-3.1-8B-Instruct": 16,
+      "gemma-2-9b-it": 206,
+      "DeepHermes-3-Llama-3-8B-Preview": 29,
+      "Intern-S1-mini": 157,
+      "Qwen3-8B": 688,
+      "Qwen2.5-Coder-7B-Instruct": 324,
+      "DeepSeek-R1-Distill-Qwen-7B": 25,
+      "cogito-v1-preview-llama-8B": 212
+    }
+  },
+  "cluster": {
+    "n_clusters": 64,
+    "centers_sha256": "b8761cf839ec31c331e843291a14f9d3880ec12df9ab6a6e629c96fec4dc08d5",
+    "clusters_with_data": 64,
+    "size_min": 14,
+    "size_max": 431,
+    "kmeans_n_iter": 36,
+    "kmeans_inertia": 2181.23380714529
+  },
+  "adaptor_files_sha256": {
+    "train.jsonl": "34459f00f908abe5613ab5475653ccb72951a267f3ffedb8329a25c59b452a1a",
+    "test.jsonl": "2f24438addd2ce7e62923f7ddfeb819bd4c42a4e0b8c269fce2908e4a3b70260",
+    "baseline_scores.json": "c1508e7f48e23da2072f5c2932965864fc1695388916dd5e58862077353d5833"
+  },
+  "outputs": ".cache/runs/rep_avengers/3407.npz",
+  "outputs_sha256": "7b4b06ddf0687a46cf283b4acc32a4cc294ec6643934cdb4045a81836a605912",
+  "written_utc": "2026-12-04T16:46:14.588858+00:00",
+  "git_commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef",
+  "git_dirty": false
+}

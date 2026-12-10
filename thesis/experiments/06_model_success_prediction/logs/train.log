@@ -1,0 +1,15 @@
+42 A: epoch=13, val BCE=0.5753, threshold=0.05, seconds=1.673
+42 B: epoch=13, val BCE=0.5734, threshold=0.05, seconds=2.055
+999 A: epoch=14, val BCE=0.5644, threshold=0.01, seconds=1.526
+999 B: epoch=14, val BCE=0.5634, threshold=0.025, seconds=1.974
+2024 A: epoch=8, val BCE=0.5731, threshold=0.1, seconds=1.423
+2024 B: epoch=8, val BCE=0.5732, threshold=0.025, seconds=1.958
+2025 A: epoch=16, val BCE=0.5718, threshold=0.05, seconds=1.487
+2025 B: epoch=14, val BCE=0.5694, threshold=0.1, seconds=1.997
+3407 A: epoch=15, val BCE=0.5790, threshold=0.01, seconds=1.48
+3407 B: epoch=15, val BCE=0.5793, threshold=0.01, seconds=1.961
+livecodebench A: epoch=12, val BCE=0.5781, threshold=0.05, seconds=1.871
+livecodebench B: epoch=12, val BCE=0.5778, threshold=0.025, seconds=2.525
+arcc A: epoch=15, val BCE=0.5678, threshold=0.0, seconds=2.1
+arcc B: epoch=15, val BCE=0.5677, threshold=0.025, seconds=2.749
+Copied 14 checkpoints to <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\06_model_success_prediction\artifacts\checkpoints

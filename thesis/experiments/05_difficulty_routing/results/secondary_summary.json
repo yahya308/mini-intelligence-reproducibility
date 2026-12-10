@@ -1,0 +1,1528 @@
+{
+  "protocol": {
+    "queries": 11481,
+    "models": [
+      "DeepHermes-3-Llama-3-8B-Preview",
+      "DeepSeek-R1-0528-Qwen3-8B",
+      "DeepSeek-R1-Distill-Qwen-7B",
+      "Fin-R1",
+      "GLM-Z1-9B-0414",
+      "Intern-S1-mini",
+      "Llama-3.1-8B-Instruct",
+      "Llama-3.1-8B-UltraMedical",
+      "Llama-3.1-Nemotron-Nano-8B-v1",
+      "MiMo-7B-RL-0530",
+      "MiniCPM4.1-8B",
+      "NVIDIA-Nemotron-Nano-9B-v2",
+      "OpenThinker3-7B",
+      "Qwen2.5-Coder-7B-Instruct",
+      "Qwen3-8B",
+      "cogito-v1-preview-llama-8B",
+      "gemma-2-9b-it",
+      "glm-4-9b-chat",
+      "granite-3.3-8b-instruct",
+      "internlm3-8b-instruct"
+    ],
+    "split_seeds": [
+      42,
+      999,
+      2024,
+      2025,
+      3407
+    ],
+    "option_orders": 3,
+    "hybrid_view": "headtail",
+    "hybrid_tables": {
+      "hybrid_category": "category_only",
+      "hybrid_difficulty": "30"
+    },
+    "knn": {
+      "k": 32,
+      "tokenizer_revision": "7b928d828b7b0e022f929d9bd2e44165aa270148",
+      "text": "head_tail (first 211 + last 212 tokens)"
+    },
+    "knn_weights": [
+      1.0,
+      0.75,
+      0.5,
+      0.25,
+      0.0
+    ],
+    "min_train_queries": 30,
+    "inner_folds": 5,
+    "fold_seeding": "Inner 5-fold CV inside each outer training split: distinct full prompts are shuffled with numpy.random.default_rng(fold seed) and assigned round-robin, so duplicate prompts share a fold. Fold seed = split seed; both views and all three option orders use the same folds. The same folds select the kNN weight. The LiveCodeBench transfer uses fold seed 42.",
+    "tie_rules": {
+      "hybrids_and_knn_headtail": "highest (kNN-weighted) estimate; estimates within 1e-10 go to the highest train prior (mean train accuracy), then the lowest model index; same rule as the standalone kNN baseline",
+      "table_arms": "prefix/headtail category and difficulty arms use e03_design.choose: highest table estimate; the train Best Single gets +1e-9, other exact ties go to the lowest model index",
+      "knn_weight": "highest pooled inner-CV mean; exact ties go to the higher kNN weight (order 1, .75, .5, .25, 0)",
+      "category_prior_strength": "transfer only; highest pooled inner-CV mean; exact ties go to the stronger category prior (order category_only, 300, 100, 30, 0)"
+    },
+    "transfer": {
+      "held_out_dataset": "livecodebench",
+      "fold_seed": 42,
+      "train_queries": 10426,
+      "test_queries": 1055,
+      "category_prior_strengths": [
+        "category_only",
+        "300",
+        "100",
+        "30",
+        "0"
+      ],
+      "note": "prefix_category is the A rule refit on 14 datasets, not E04-A"
+    },
+    "bootstrap_samples": 2000,
+    "bootstrap_seed": 0,
+    "verified_knn_routes": 17247,
+    "verified_e04_routes": 51741
+  },
+  "knn_weights": [
+    1.0,
+    0.75,
+    0.5,
+    0.25,
+    0.0
+  ],
+  "means": {
+    "knn_headtail": {
+      "sample_avg": 0.6903227128301913,
+      "dataset_avg": 0.7033469084197949,
+      "sample_std": 0.004167302986433093,
+      "dataset_std": 0.007481354247938542
+    },
+    "hybrid_category": {
+      "sample_avg": 0.696855923802635,
+      "dataset_avg": 0.7045854380959247,
+      "sample_std": 0.005051696481959587,
+      "dataset_std": 0.007901489570749346
+    },
+    "hybrid_difficulty": {
+      "sample_avg": 0.6973005923741051,
+      "dataset_avg": 0.7047619824259108,
+      "sample_std": 0.004074282133541044,
+      "dataset_std": 0.008634143581179258
+    },
+    "prefix_category": {
+      "sample_avg": 0.6768906987001598,
+      "dataset_avg": 0.6846508430301007,
+      "sample_std": 0.007675810768385944,
+      "dataset_std": 0.008800511472966214
+    },
+    "headtail_category": {
+      "sample_avg": 0.6764655050955165,
+      "dataset_avg": 0.6817199543531522,
+      "sample_std": 0.0073584110999701455,
+      "dataset_std": 0.00857166401559477
+    },
+    "best_single": {
+      "sample_avg": 0.6671888146600953,
+      "dataset_avg": 0.680124905200927,
+      "sample_std": 0.00871183204031997,
+      "dataset_std": 0.010760057063771162
+    }
+  },
+  "comparisons": {
+    "hybrid_difficulty-hybrid_category": {
+      "sample_mean": 0.00044466857147014893,
+      "dataset_mean": 0.00017654432998619461,
+      "positive_seeds": [],
+      "negative_seeds": []
+    },
+    "hybrid_category-knn_headtail": {
+      "sample_mean": 0.0065332109724436024,
+      "dataset_mean": 0.0012385296761298515,
+      "positive_seeds": [
+        2025,
+        3407
+      ],
+      "negative_seeds": []
+    },
+    "hybrid_difficulty-knn_headtail": {
+      "sample_mean": 0.006977879543913751,
+      "dataset_mean": 0.0014150740061160461,
+      "positive_seeds": [
+        2025,
+        3407
+      ],
+      "negative_seeds": []
+    },
+    "hybrid_category-prefix_category": {
+      "sample_mean": 0.019965225102475163,
+      "dataset_mean": 0.019934595065823936,
+      "positive_seeds": [
+        42,
+        999,
+        2024,
+        2025
+      ],
+      "negative_seeds": []
+    },
+    "hybrid_difficulty-prefix_category": {
+      "sample_mean": 0.020409893673945315,
+      "dataset_mean": 0.020111139395810128,
+      "positive_seeds": [
+        42,
+        999,
+        2024,
+        2025
+      ],
+      "negative_seeds": []
+    },
+    "knn_headtail-prefix_category": {
+      "sample_mean": 0.013432014130031566,
+      "dataset_mean": 0.018696065389694084,
+      "positive_seeds": [
+        999,
+        2024,
+        2025
+      ],
+      "negative_seeds": []
+    }
+  },
+  "selected_knn_weights": {
+    "hybrid_category": {
+      "42": 0.75,
+      "999": 0.75,
+      "2024": 0.75,
+      "2025": 0.75,
+      "3407": 0.75
+    },
+    "hybrid_difficulty": {
+      "42": 0.5,
+      "999": 0.5,
+      "2024": 0.5,
+      "2025": 0.75,
+      "3407": 0.5
+    }
+  },
+  "per_seed": {
+    "42": {
+      "n_train": 8031,
+      "n_test": 3450,
+      "fold_seed": 42,
+      "weights": {
+        "hybrid_category": 0.75,
+        "hybrid_difficulty": 0.5
+      },
+      "inner_cv": {
+        "hybrid_category": [
+          0.6987921803013324,
+          0.7035238451002366,
+          0.7011995185323538,
+          0.6960527954177562,
+          0.6806541319055327
+        ],
+        "hybrid_difficulty": [
+          0.6987921803013324,
+          0.7031917984476819,
+          0.7042294442369152,
+          0.7004524135641057,
+          0.6892873448719545
+        ]
+      },
+      "cv_strengths": {},
+      "metrics": {
+        "knn_headtail": {
+          "sample_avg": 0.688695652173913,
+          "dataset_avg": 0.6943786217240683,
+          "diff_vs_prefix_category": {
+            "mean": 0.011400966183574886,
+            "ci95": [
+              -0.002229468599033811,
+              0.02464009661835748
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "hybrid_category": {
+          "sample_avg": 0.6918840579710145,
+          "dataset_avg": 0.6962920129887696,
+          "diff_vs_prefix_category": {
+            "mean": 0.014589371980676332,
+            "ci95": [
+              0.0016425120772946894,
+              0.02714975845410628
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.0031884057971014483,
+            "ci95": [
+              -0.002512077294685992,
+              0.00879468599033815
+            ]
+          }
+        },
+        "hybrid_difficulty": {
+          "sample_avg": 0.6932367149758455,
+          "dataset_avg": 0.6942771076754006,
+          "diff_vs_prefix_category": {
+            "mean": 0.015942028985507246,
+            "ci95": [
+              0.0052173913043478265,
+              0.027246376811594204
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.0045410628019323645,
+            "ci95": [
+              -0.003768115942028989,
+              0.012657004830917872
+            ]
+          }
+        },
+        "prefix_category": {
+          "sample_avg": 0.6772946859903382,
+          "dataset_avg": 0.6723764029567493,
+          "diff_vs_prefix_category": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": -0.011400966183574886,
+            "ci95": [
+              -0.024640096618357494,
+              0.0022294685990337714
+            ]
+          }
+        },
+        "headtail_category": {
+          "sample_avg": 0.6756521739130434,
+          "dataset_avg": 0.671301258221749,
+          "diff_vs_prefix_category": {
+            "mean": -0.0016425120772946872,
+            "ci95": [
+              -0.004637681159420291,
+              0.0014492753623188395
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": -0.013043478260869573,
+            "ci95": [
+              -0.025509661835748803,
+              -0.0004734299516908816
+            ]
+          }
+        },
+        "best_single": {
+          "sample_avg": 0.6623188405797101,
+          "dataset_avg": 0.667280273666335,
+          "diff_vs_prefix_category": {
+            "mean": -0.014975845410628014,
+            "ci95": [
+              -0.02444444444444444,
+              -0.005311594202898561
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": -0.0263768115942029,
+            "ci95": [
+              -0.03942028985507246,
+              -0.01391304347826087
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "hybrid_difficulty-hybrid_category": {
+          "sample": {
+            "mean": 0.001352657004830916,
+            "ci95": [
+              -0.005217391304347828,
+              0.007635265700483077
+            ]
+          },
+          "dataset_diff": -0.0020149053133690087
+        },
+        "hybrid_category-knn_headtail": {
+          "sample": {
+            "mean": 0.0031884057971014483,
+            "ci95": [
+              -0.002512077294685992,
+              0.00879468599033815
+            ]
+          },
+          "dataset_diff": 0.0019133912647013585
+        },
+        "hybrid_difficulty-knn_headtail": {
+          "sample": {
+            "mean": 0.0045410628019323645,
+            "ci95": [
+              -0.003768115942028989,
+              0.012657004830917872
+            ]
+          },
+          "dataset_diff": -0.00010151404866765024
+        },
+        "hybrid_category-prefix_category": {
+          "sample": {
+            "mean": 0.014589371980676332,
+            "ci95": [
+              0.0016425120772946894,
+              0.02714975845410628
+            ]
+          },
+          "dataset_diff": 0.023915610032020362
+        },
+        "hybrid_difficulty-prefix_category": {
+          "sample": {
+            "mean": 0.015942028985507246,
+            "ci95": [
+              0.0052173913043478265,
+              0.027246376811594204
+            ]
+          },
+          "dataset_diff": 0.021900704718651354
+        },
+        "knn_headtail-prefix_category": {
+          "sample": {
+            "mean": 0.011400966183574886,
+            "ci95": [
+              -0.002229468599033811,
+              0.02464009661835748
+            ]
+          },
+          "dataset_diff": 0.022002218767319004
+        }
+      },
+      "difficulty_minus_category_hybrid": {
+        "mean": 0.001352657004830916,
+        "ci95": [
+          -0.005217391304347828,
+          0.007635265700483077
+        ]
+      }
+    },
+    "999": {
+      "n_train": 8031,
+      "n_test": 3450,
+      "fold_seed": 999,
+      "weights": {
+        "hybrid_category": 0.75,
+        "hybrid_difficulty": 0.5
+      },
+      "inner_cv": {
+        "hybrid_category": [
+          0.6975470053542523,
+          0.7016560826796164,
+          0.6984186278172083,
+          0.691072095629436,
+          0.6853442908728676
+        ],
+        "hybrid_difficulty": [
+          0.6975470053542523,
+          0.7017806001743245,
+          0.7018636118374632,
+          0.698999709459179,
+          0.6934794338604574
+        ]
+      },
+      "cv_strengths": {},
+      "metrics": {
+        "knn_headtail": {
+          "sample_avg": 0.6881159420289855,
+          "dataset_avg": 0.6969733472782031,
+          "diff_vs_prefix_category": {
+            "mean": 0.02096618357487923,
+            "ci95": [
+              0.0077246376811594235,
+              0.034202898550724635
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "hybrid_category": {
+          "sample_avg": 0.6906280193236715,
+          "dataset_avg": 0.6958966886611934,
+          "diff_vs_prefix_category": {
+            "mean": 0.023478260869565216,
+            "ci95": [
+              0.010917874396135266,
+              0.03652415458937197
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.0025120772946859897,
+            "ci95": [
+              -0.003478260869565218,
+              0.00898550724637681
+            ]
+          }
+        },
+        "hybrid_difficulty": {
+          "sample_avg": 0.6914975845410629,
+          "dataset_avg": 0.6962062373505679,
+          "diff_vs_prefix_category": {
+            "mean": 0.024347826086956518,
+            "ci95": [
+              0.012751207729468599,
+              0.03613526570048309
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.003381642512077291,
+            "ci95": [
+              -0.00521739130434783,
+              0.012173913043478257
+            ]
+          }
+        },
+        "prefix_category": {
+          "sample_avg": 0.6671497584541063,
+          "dataset_avg": 0.6791331439229658,
+          "diff_vs_prefix_category": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": -0.02096618357487923,
+            "ci95": [
+              -0.034202898550724635,
+              -0.00772463768115945
+            ]
+          }
+        },
+        "headtail_category": {
+          "sample_avg": 0.6669565217391304,
+          "dataset_avg": 0.6713822939181563,
+          "diff_vs_prefix_category": {
+            "mean": -0.00019323671497584627,
+            "ci95": [
+              -0.004830917874396136,
+              0.004541062801932366
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": -0.02115942028985508,
+            "ci95": [
+              -0.03439855072463769,
+              -0.00830917874396136
+            ]
+          }
+        },
+        "best_single": {
+          "sample_avg": 0.6571014492753623,
+          "dataset_avg": 0.6720082241160572,
+          "diff_vs_prefix_category": {
+            "mean": -0.01004830917874396,
+            "ci95": [
+              -0.021161835748792268,
+              0.0005797101449275396
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": -0.03101449275362319,
+            "ci95": [
+              -0.04434782608695652,
+              -0.017101449275362317
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "hybrid_difficulty-hybrid_category": {
+          "sample": {
+            "mean": 0.0008695652173913022,
+            "ci95": [
+              -0.005700483091787441,
+              0.007442028985507232
+            ]
+          },
+          "dataset_diff": 0.00030954868937449476
+        },
+        "hybrid_category-knn_headtail": {
+          "sample": {
+            "mean": 0.0025120772946859897,
+            "ci95": [
+              -0.003478260869565218,
+              0.00898550724637681
+            ]
+          },
+          "dataset_diff": -0.0010766586170097847
+        },
+        "hybrid_difficulty-knn_headtail": {
+          "sample": {
+            "mean": 0.003381642512077291,
+            "ci95": [
+              -0.00521739130434783,
+              0.012173913043478257
+            ]
+          },
+          "dataset_diff": -0.00076710992763529
+        },
+        "hybrid_category-prefix_category": {
+          "sample": {
+            "mean": 0.023478260869565216,
+            "ci95": [
+              0.010917874396135266,
+              0.03652415458937197
+            ]
+          },
+          "dataset_diff": 0.01676354473822761
+        },
+        "hybrid_difficulty-prefix_category": {
+          "sample": {
+            "mean": 0.024347826086956518,
+            "ci95": [
+              0.012751207729468599,
+              0.03613526570048309
+            ]
+          },
+          "dataset_diff": 0.017073093427602104
+        },
+        "knn_headtail-prefix_category": {
+          "sample": {
+            "mean": 0.02096618357487923,
+            "ci95": [
+              0.0077246376811594235,
+              0.034202898550724635
+            ]
+          },
+          "dataset_diff": 0.017840203355237394
+        }
+      },
+      "difficulty_minus_category_hybrid": {
+        "mean": 0.0008695652173913022,
+        "ci95": [
+          -0.005700483091787441,
+          0.007442028985507232
+        ]
+      }
+    },
+    "2024": {
+      "n_train": 8031,
+      "n_test": 3450,
+      "fold_seed": 2024,
+      "weights": {
+        "hybrid_category": 0.75,
+        "hybrid_difficulty": 0.5
+      },
+      "inner_cv": {
+        "hybrid_category": [
+          0.6920682355871,
+          0.6934794338604574,
+          0.6924002822396547,
+          0.6894533681982319,
+          0.6826464118208608
+        ],
+        "hybrid_difficulty": [
+          0.6920682355871,
+          0.6950151496285228,
+          0.6951811729548002,
+          0.6931888930394721,
+          0.6855518200307144
+        ]
+      },
+      "cv_strengths": {},
+      "metrics": {
+        "knn_headtail": {
+          "sample_avg": 0.6982608695652174,
+          "dataset_avg": 0.7087433482085923,
+          "diff_vs_prefix_category": {
+            "mean": 0.018550724637681162,
+            "ci95": [
+              0.005311594202898554,
+              0.0311135265700483
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "hybrid_category": {
+          "sample_avg": 0.7040579710144927,
+          "dataset_avg": 0.7143900716022572,
+          "diff_vs_prefix_category": {
+            "mean": 0.02434782608695652,
+            "ci95": [
+              0.011301932367149761,
+              0.03681400966183575
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.005797101449275361,
+            "ci95": [
+              -0.0006787439613526583,
+              0.012270531400966182
+            ]
+          }
+        },
+        "hybrid_difficulty": {
+          "sample_avg": 0.7007729468599034,
+          "dataset_avg": 0.7078296168306438,
+          "diff_vs_prefix_category": {
+            "mean": 0.021062801932367148,
+            "ci95": [
+              0.009852657004830918,
+              0.03256280193236714
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.0025120772946859884,
+            "ci95": [
+              -0.006282608695652178,
+              0.01082125603864734
+            ]
+          }
+        },
+        "prefix_category": {
+          "sample_avg": 0.6797101449275362,
+          "dataset_avg": 0.6826649327454931,
+          "diff_vs_prefix_category": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": -0.018550724637681162,
+            "ci95": [
+              -0.031113526570048313,
+              -0.005311594202898567
+            ]
+          }
+        },
+        "headtail_category": {
+          "sample_avg": 0.6807729468599034,
+          "dataset_avg": 0.6863039143540643,
+          "diff_vs_prefix_category": {
+            "mean": 0.0010628019323671494,
+            "ci95": [
+              -0.002611111111111112,
+              0.0044444444444444444
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": -0.01748792270531401,
+            "ci95": [
+              -0.030050724637681162,
+              -0.00405797101449276
+            ]
+          }
+        },
+        "best_single": {
+          "sample_avg": 0.6721739130434783,
+          "dataset_avg": 0.6828766122866561,
+          "diff_vs_prefix_category": {
+            "mean": -0.007536231884057968,
+            "ci95": [
+              -0.017391304347826084,
+              0.0026111111111111014
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": -0.02608695652173913,
+            "ci95": [
+              -0.03884057971014493,
+              -0.014202898550724638
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "hybrid_difficulty-hybrid_category": {
+          "sample": {
+            "mean": -0.0032850241545893744,
+            "ci95": [
+              -0.009471014492753626,
+              0.0030917874396135248
+            ]
+          },
+          "dataset_diff": -0.006560454771613378
+        },
+        "hybrid_category-knn_headtail": {
+          "sample": {
+            "mean": 0.005797101449275361,
+            "ci95": [
+              -0.0006787439613526583,
+              0.012270531400966182
+            ]
+          },
+          "dataset_diff": 0.005646723393664899
+        },
+        "hybrid_difficulty-knn_headtail": {
+          "sample": {
+            "mean": 0.0025120772946859884,
+            "ci95": [
+              -0.006282608695652178,
+              0.01082125603864734
+            ]
+          },
+          "dataset_diff": -0.000913731377948479
+        },
+        "hybrid_category-prefix_category": {
+          "sample": {
+            "mean": 0.02434782608695652,
+            "ci95": [
+              0.011301932367149761,
+              0.03681400966183575
+            ]
+          },
+          "dataset_diff": 0.03172513885676409
+        },
+        "hybrid_difficulty-prefix_category": {
+          "sample": {
+            "mean": 0.021062801932367148,
+            "ci95": [
+              0.009852657004830918,
+              0.03256280193236714
+            ]
+          },
+          "dataset_diff": 0.025164684085150713
+        },
+        "knn_headtail-prefix_category": {
+          "sample": {
+            "mean": 0.018550724637681162,
+            "ci95": [
+              0.005311594202898554,
+              0.0311135265700483
+            ]
+          },
+          "dataset_diff": 0.02607841546309919
+        }
+      },
+      "difficulty_minus_category_hybrid": {
+        "mean": -0.0032850241545893744,
+        "ci95": [
+          -0.009471014492753626,
+          0.0030917874396135248
+        ]
+      }
+    },
+    "2025": {
+      "n_train": 8033,
+      "n_test": 3448,
+      "fold_seed": 2025,
+      "weights": {
+        "hybrid_category": 0.75,
+        "hybrid_difficulty": 0.75
+      },
+      "inner_cv": {
+        "hybrid_category": [
+          0.7002365243371095,
+          0.7030997136810656,
+          0.7009004523009253,
+          0.6965434250383833,
+          0.6826424332959874
+        ],
+        "hybrid_difficulty": [
+          0.7002365243371095,
+          0.703722146147143,
+          0.7032656956720196,
+          0.7006514793144943,
+          0.6898626499024856
+        ]
+      },
+      "cv_strengths": {},
+      "metrics": {
+        "knn_headtail": {
+          "sample_avg": 0.6902552204176334,
+          "dataset_avg": 0.7146530051372916,
+          "diff_vs_prefix_category": {
+            "mean": 0.019334880123743237,
+            "ci95": [
+              0.006958139984532101,
+              0.03238592420726992
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "hybrid_category": {
+          "sample_avg": 0.7003093580819798,
+          "dataset_avg": 0.7129701983230182,
+          "diff_vs_prefix_category": {
+            "mean": 0.029389017788089715,
+            "ci95": [
+              0.017594740912606346,
+              0.04108662026295438
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.010054137664346478,
+            "ci95": [
+              0.004251256767208043,
+              0.015951276102088168
+            ]
+          }
+        },
+        "hybrid_difficulty": {
+          "sample_avg": 0.7008894044856923,
+          "dataset_avg": 0.7178783041833882,
+          "diff_vs_prefix_category": {
+            "mean": 0.029969064191802012,
+            "ci95": [
+              0.01836813611755608,
+              0.041669083526682124
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.010634184068058775,
+            "ci95": [
+              0.005027068832173239,
+              0.01604795050270688
+            ]
+          }
+        },
+        "prefix_category": {
+          "sample_avg": 0.6709203402938902,
+          "dataset_avg": 0.6927220849926898,
+          "diff_vs_prefix_category": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": -0.019334880123743237,
+            "ci95": [
+              -0.03238592420726992,
+              -0.006958139984532114
+            ]
+          }
+        },
+        "headtail_category": {
+          "sample_avg": 0.6710170146945088,
+          "dataset_avg": 0.6895191221429456,
+          "diff_vs_prefix_category": {
+            "mean": 9.667440061871582e-05,
+            "ci95": [
+              -0.002996906419180202,
+              0.003576952822892498
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": -0.019238205723124523,
+            "ci95": [
+              -0.031805877803557626,
+              -0.0065714423820572515
+            ]
+          }
+        },
+        "best_single": {
+          "sample_avg": 0.6627030162412993,
+          "dataset_avg": 0.6798845939970494,
+          "diff_vs_prefix_category": {
+            "mean": -0.008217324052590869,
+            "ci95": [
+              -0.017887180974477956,
+              0.001256767208043314
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": -0.027552204176334107,
+            "ci95": [
+              -0.04031322505800464,
+              -0.014791183294663572
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "hybrid_difficulty-hybrid_category": {
+          "sample": {
+            "mean": 0.0005800464037122966,
+            "ci95": [
+              -0.0018392304717710756,
+              0.0030959976798143715
+            ]
+          },
+          "dataset_diff": 0.004908105860369938
+        },
+        "hybrid_category-knn_headtail": {
+          "sample": {
+            "mean": 0.010054137664346478,
+            "ci95": [
+              0.004251256767208043,
+              0.015951276102088168
+            ]
+          },
+          "dataset_diff": -0.001682806814273352
+        },
+        "hybrid_difficulty-knn_headtail": {
+          "sample": {
+            "mean": 0.010634184068058775,
+            "ci95": [
+              0.005027068832173239,
+              0.01604795050270688
+            ]
+          },
+          "dataset_diff": 0.003225299046096586
+        },
+        "hybrid_category-prefix_category": {
+          "sample": {
+            "mean": 0.029389017788089715,
+            "ci95": [
+              0.017594740912606346,
+              0.04108662026295438
+            ]
+          },
+          "dataset_diff": 0.020248113330328388
+        },
+        "hybrid_difficulty-prefix_category": {
+          "sample": {
+            "mean": 0.029969064191802012,
+            "ci95": [
+              0.01836813611755608,
+              0.041669083526682124
+            ]
+          },
+          "dataset_diff": 0.025156219190698326
+        },
+        "knn_headtail-prefix_category": {
+          "sample": {
+            "mean": 0.019334880123743237,
+            "ci95": [
+              0.006958139984532101,
+              0.03238592420726992
+            ]
+          },
+          "dataset_diff": 0.02193092014460174
+        }
+      },
+      "difficulty_minus_category_hybrid": {
+        "mean": 0.0005800464037122966,
+        "ci95": [
+          -0.0018392304717710756,
+          0.0030959976798143715
+        ]
+      }
+    },
+    "3407": {
+      "n_train": 8032,
+      "n_test": 3449,
+      "fold_seed": 3407,
+      "weights": {
+        "hybrid_category": 0.75,
+        "hybrid_difficulty": 0.5
+      },
+      "inner_cv": {
+        "hybrid_category": [
+          0.6892430278884463,
+          0.6955511288180611,
+          0.6948871181938912,
+          0.68949203187251,
+          0.6770003320053121
+        ],
+        "hybrid_difficulty": [
+          0.6892430278884463,
+          0.6950946215139442,
+          0.6987881806108898,
+          0.6971696547144755,
+          0.6838064409030544
+        ]
+      },
+      "cv_strengths": {},
+      "metrics": {
+        "knn_headtail": {
+          "sample_avg": 0.6862858799652073,
+          "dataset_avg": 0.7019862197508188,
+          "diff_vs_prefix_category": {
+            "mean": -0.003092683869720687,
+            "ci95": [
+              -0.015949067362520532,
+              0.011307625398666284
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "hybrid_category": {
+          "sample_avg": 0.6974002126220159,
+          "dataset_avg": 0.7033782189043849,
+          "diff_vs_prefix_category": {
+            "mean": 0.008021648787088047,
+            "ci95": [
+              -0.004349086691794721,
+              0.02184207982990239
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.011114332656808735,
+            "ci95": [
+              0.004735672175509808,
+              0.01739634676717889
+            ]
+          }
+        },
+        "hybrid_difficulty": {
+          "sample_avg": 0.7001063110080216,
+          "dataset_avg": 0.7076186460895538,
+          "diff_vs_prefix_category": {
+            "mean": 0.010727747173093648,
+            "ci95": [
+              -0.0005822943848458506,
+              0.022905189910118876
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.01382043104281434,
+            "ci95": [
+              0.005119841499951673,
+              0.021842079829902387
+            ]
+          }
+        },
+        "prefix_category": {
+          "sample_avg": 0.6893785638349279,
+          "dataset_avg": 0.6963576505326057,
+          "diff_vs_prefix_category": {
+            "mean": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.003092683869720687,
+            "ci95": [
+              -0.011307625398666284,
+              0.01594906736252052
+            ]
+          }
+        },
+        "headtail_category": {
+          "sample_avg": 0.6879288682709965,
+          "dataset_avg": 0.6900931831288457,
+          "diff_vs_prefix_category": {
+            "mean": -0.001449695563931574,
+            "ci95": [
+              -0.004639025804581038,
+              0.001836281047646661
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": 0.001642988305789115,
+            "ci95": [
+              -0.012469798009084765,
+              0.014593602010244512
+            ]
+          }
+        },
+        "best_single": {
+          "sample_avg": 0.6816468541606263,
+          "dataset_avg": 0.698574821938538,
+          "diff_vs_prefix_category": {
+            "mean": -0.007731709674301726,
+            "ci95": [
+              -0.018266164105537833,
+              0.0023219290615637284
+            ]
+          },
+          "diff_vs_knn": {
+            "mean": -0.004639025804581038,
+            "ci95": [
+              -0.018853290808930123,
+              0.008118295158016816
+            ]
+          }
+        }
+      },
+      "comparisons": {
+        "hybrid_difficulty-hybrid_category": {
+          "sample": {
+            "mean": 0.0027060983860056043,
+            "ci95": [
+              -0.0032859766115782368,
+              0.008504880641731901
+            ]
+          },
+          "dataset_diff": 0.004240427185168927
+        },
+        "hybrid_category-knn_headtail": {
+          "sample": {
+            "mean": 0.011114332656808735,
+            "ci95": [
+              0.004735672175509808,
+              0.01739634676717889
+            ]
+          },
+          "dataset_diff": 0.001391999153566137
+        },
+        "hybrid_difficulty-knn_headtail": {
+          "sample": {
+            "mean": 0.01382043104281434,
+            "ci95": [
+              0.005119841499951673,
+              0.021842079829902387
+            ]
+          },
+          "dataset_diff": 0.005632426338735064
+        },
+        "hybrid_category-prefix_category": {
+          "sample": {
+            "mean": 0.008021648787088047,
+            "ci95": [
+              -0.004349086691794721,
+              0.02184207982990239
+            ]
+          },
+          "dataset_diff": 0.007020568371779223
+        },
+        "hybrid_difficulty-prefix_category": {
+          "sample": {
+            "mean": 0.010727747173093648,
+            "ci95": [
+              -0.0005822943848458506,
+              0.022905189910118876
+            ]
+          },
+          "dataset_diff": 0.01126099555694815
+        },
+        "knn_headtail-prefix_category": {
+          "sample": {
+            "mean": -0.003092683869720687,
+            "ci95": [
+              -0.015949067362520532,
+              0.011307625398666284
+            ]
+          },
+          "dataset_diff": 0.005628569218213086
+        }
+      },
+      "difficulty_minus_category_hybrid": {
+        "mean": 0.0027060983860056043,
+        "ci95": [
+          -0.0032859766115782368,
+          0.008504880641731901
+        ]
+      }
+    }
+  },
+  "transfer_dataset": "livecodebench",
+  "transfer": {
+    "n_train": 10426,
+    "n_test": 1055,
+    "fold_seed": 42,
+    "weights": {
+      "hybrid_category": 0.75,
+      "hybrid_difficulty": 0.25
+    },
+    "inner_cv": {
+      "hybrid_category": [
+        0.6965279109917514,
+        0.7033058379691797,
+        0.7017712129931581,
+        0.7032418952618454,
+        0.6945456870643903
+      ],
+      "hybrid_difficulty": [
+        0.6965279109917514,
+        0.7026664108958374,
+        0.7025385254811689,
+        0.7036255515058507,
+        0.6942259735277192
+      ]
+    },
+    "cv_strengths": {
+      "prefix": {
+        "selected": "category_only",
+        "mean_by_strength": {
+          "category_only": 0.692211778246691,
+          "300": 0.6901656116119956,
+          "100": 0.6921158641856896,
+          "30": 0.6911567235756761,
+          "0": 0.6909968668073406
+        }
+      },
+      "headtail": {
+        "selected": "category_only",
+        "mean_by_strength": {
+          "category_only": 0.6945456870643903,
+          "300": 0.694449773003389,
+          "100": 0.6942259735277192,
+          "30": 0.6942259735277192,
+          "0": 0.6940341454057165
+        }
+      }
+    },
+    "metrics": {
+      "knn_headtail": {
+        "sample_avg": 0.3127962085308057,
+        "dataset_avg": 0.3127962085308057,
+        "diff_vs_prefix_category": {
+          "mean": -0.1873617693522907,
+          "ci95": [
+            -0.21580568720379145,
+            -0.15859399684044242
+          ]
+        },
+        "diff_vs_knn": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "hybrid_category": {
+        "sample_avg": 0.3244865718799368,
+        "dataset_avg": 0.3244865718799368,
+        "diff_vs_prefix_category": {
+          "mean": -0.17567140600315953,
+          "ci95": [
+            -0.2022195892575039,
+            -0.14818325434439178
+          ]
+        },
+        "diff_vs_knn": {
+          "mean": 0.011690363349131117,
+          "ci95": [
+            -0.003791469194312798,
+            0.02748815165876777
+          ]
+        }
+      },
+      "hybrid_difficulty": {
+        "sample_avg": 0.38420221169036334,
+        "dataset_avg": 0.38420221169036334,
+        "diff_vs_prefix_category": {
+          "mean": -0.11595576619273301,
+          "ci95": [
+            -0.1365007898894155,
+            -0.0947867298578199
+          ]
+        },
+        "diff_vs_knn": {
+          "mean": 0.07140600315955765,
+          "ci95": [
+            0.04802527646129541,
+            0.09510268562401263
+          ]
+        }
+      },
+      "prefix_category": {
+        "sample_avg": 0.5001579778830965,
+        "dataset_avg": 0.5001579778830963,
+        "diff_vs_prefix_category": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "diff_vs_knn": {
+          "mean": 0.1873617693522907,
+          "ci95": [
+            0.15859399684044234,
+            0.21580568720379142
+          ]
+        }
+      },
+      "prefix_difficulty": {
+        "sample_avg": 0.5001579778830965,
+        "dataset_avg": 0.5001579778830963,
+        "diff_vs_prefix_category": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "diff_vs_knn": {
+          "mean": 0.1873617693522907,
+          "ci95": [
+            0.15859399684044234,
+            0.21580568720379142
+          ]
+        }
+      },
+      "headtail_category": {
+        "sample_avg": 0.37030015797788307,
+        "dataset_avg": 0.3703001579778831,
+        "diff_vs_prefix_category": {
+          "mean": -0.12985781990521328,
+          "ci95": [
+            -0.1503949447077409,
+            -0.10868878357030015
+          ]
+        },
+        "diff_vs_knn": {
+          "mean": 0.0575039494470774,
+          "ci95": [
+            0.03001579778830963,
+            0.08499210110584517
+          ]
+        }
+      },
+      "headtail_difficulty": {
+        "sample_avg": 0.37030015797788307,
+        "dataset_avg": 0.3703001579778831,
+        "diff_vs_prefix_category": {
+          "mean": -0.12985781990521328,
+          "ci95": [
+            -0.1503949447077409,
+            -0.10868878357030015
+          ]
+        },
+        "diff_vs_knn": {
+          "mean": 0.0575039494470774,
+          "ci95": [
+            0.03001579778830963,
+            0.08499210110584517
+          ]
+        }
+      },
+      "best_single": {
+        "sample_avg": 0.6767772511848341,
+        "dataset_avg": 0.6767772511848341,
+        "diff_vs_prefix_category": {
+          "mean": 0.17661927330173774,
+          "ci95": [
+            0.15196682464454978,
+            0.19936808846761456
+          ]
+        },
+        "diff_vs_knn": {
+          "mean": 0.3639810426540284,
+          "ci95": [
+            0.33175355450236965,
+            0.395260663507109
+          ]
+        }
+      }
+    },
+    "comparisons": {
+      "hybrid_difficulty-hybrid_category": {
+        "sample": {
+          "mean": 0.05971563981042653,
+          "ci95": [
+            0.03917851500789889,
+            0.07898894154818324
+          ]
+        },
+        "dataset_diff": 0.059715639810426546
+      },
+      "hybrid_category-knn_headtail": {
+        "sample": {
+          "mean": 0.011690363349131117,
+          "ci95": [
+            -0.003791469194312798,
+            0.02748815165876777
+          ]
+        },
+        "dataset_diff": 0.011690363349131094
+      },
+      "hybrid_difficulty-knn_headtail": {
+        "sample": {
+          "mean": 0.07140600315955765,
+          "ci95": [
+            0.04802527646129541,
+            0.09510268562401263
+          ]
+        },
+        "dataset_diff": 0.07140600315955764
+      },
+      "hybrid_category-prefix_category": {
+        "sample": {
+          "mean": -0.17567140600315953,
+          "ci95": [
+            -0.2022195892575039,
+            -0.14818325434439178
+          ]
+        },
+        "dataset_diff": -0.17567140600315956
+      },
+      "hybrid_difficulty-prefix_category": {
+        "sample": {
+          "mean": -0.11595576619273301,
+          "ci95": [
+            -0.1365007898894155,
+            -0.0947867298578199
+          ]
+        },
+        "dataset_diff": -0.11595576619273301
+      },
+      "knn_headtail-prefix_category": {
+        "sample": {
+          "mean": -0.1873617693522907,
+          "ci95": [
+            -0.21580568720379145,
+            -0.15859399684044242
+          ]
+        },
+        "dataset_diff": -0.18736176935229065
+      },
+      "prefix_difficulty-prefix_category": {
+        "sample": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "dataset_diff": 0.0
+      },
+      "headtail_difficulty-prefix_category": {
+        "sample": {
+          "mean": -0.12985781990521328,
+          "ci95": [
+            -0.1503949447077409,
+            -0.10868878357030015
+          ]
+        },
+        "dataset_diff": -0.12985781990521322
+      },
+      "headtail_difficulty-headtail_category": {
+        "sample": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "dataset_diff": 0.0
+      },
+      "headtail_category-prefix_category": {
+        "sample": {
+          "mean": -0.12985781990521328,
+          "ci95": [
+            -0.1503949447077409,
+            -0.10868878357030015
+          ]
+        },
+        "dataset_diff": -0.12985781990521322
+      }
+    },
+    "difficulty_minus_category_hybrid": {
+      "mean": 0.05971563981042653,
+      "ci95": [
+        0.03917851500789889,
+        0.07898894154818324
+      ]
+    }
+  }
+}

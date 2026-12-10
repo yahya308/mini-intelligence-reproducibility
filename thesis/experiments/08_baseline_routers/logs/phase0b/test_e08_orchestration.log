@@ -1,0 +1,21 @@
+test_stubs_and_clean_submodule (__main__.BenchUntouchedTest.test_stubs_and_clean_submodule) ... <LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+ok
+test_preregistered_descriptions (__main__.DescriptionsTest.test_preregistered_descriptions) ... ok
+test_dirty_tree_and_submodule_refused (__main__.GuardTest.test_dirty_tree_and_submodule_refused) ... ok
+test_exclusive_wait_and_release (__main__.LockTest.test_exclusive_wait_and_release) ... ok
+test_foreign_lock_is_not_removed (__main__.LockTest.test_foreign_lock_is_not_removed) ... ok
+test_live_or_unreadable_lock_is_kept (__main__.LockTest.test_live_or_unreadable_lock_is_kept) ... ok
+test_stale_lock_of_a_dead_process_is_removed (__main__.LockTest.test_stale_lock_of_a_dead_process_is_removed) ... ok
+test_cuts_of_degisiklik_1 (__main__.OrchestrationTest.test_cuts_of_degisiklik_1) ... ok
+test_embed_modal_imports_only_stdlib_and_modal (__main__.OrchestrationTest.test_embed_modal_imports_only_stdlib_and_modal) ... ok
+test_fair_and_controls_refuse_other_embeddings (__main__.OrchestrationTest.test_fair_and_controls_refuse_other_embeddings) ... ok
+test_run_e08_has_no_model_code (__main__.OrchestrationTest.test_run_e08_has_no_model_code) ... ok
+test_run_sources_exist_and_hash (__main__.OrchestrationTest.test_run_sources_exist_and_hash) ... ok
+test_done_requires_same_hash_and_outputs (__main__.RunSkipTest.test_done_requires_same_hash_and_outputs) ... [00:22:28] [m] 42: wrote results/runs/m/42.json
+ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 10.128s
+
+OK

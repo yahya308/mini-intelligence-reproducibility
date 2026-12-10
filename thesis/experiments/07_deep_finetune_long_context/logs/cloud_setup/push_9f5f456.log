@@ -1,0 +1,5 @@
+commit 9f5f456ecdf0ab517f79c66e8403ccf28a0f1ac5 (fix(e07): ignore the input file in the cloud checkout as locally)
+44 files, 4,621,668 bytes raw; 95 objects needed, 87 already on volume 'e07-src', 8 to upload (2,779 bytes packed)
+untracked input thesis/experiments/07_deep_finetune_long_context/inputs/e07_inputs.json.xz: 1,937,924 bytes, already on the volume
+uploaded /packs/pack-ff22e93d458a5ec36feef9e970bb9f9b70ae82a3.pack and /commits/9f5f456ecdf0ab517f79c66e8403ccf28a0f1ac5.json
+launch with: --commit 9f5f456ecdf0ab517f79c66e8403ccf28a0f1ac5

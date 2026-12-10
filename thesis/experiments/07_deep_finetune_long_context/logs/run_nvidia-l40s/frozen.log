@@ -1,0 +1,36 @@
+### 2026-11-20T04:35:50.829864+00:00 commit 1d834b2092e9dee353b2546961c130d8d31222e0 gpu NVIDIA L40S, 610.57.04, 46068 MiB, 350.00 W call fc-01M7VKTDZF9HKF3R4XGZH27WRG
+### /usr/local/bin/python -X utf8 run.py --stage frozen --deep full --amp bf16 --inputs /root/repo/thesis/experiments/07_deep_finetune_long_context/inputs/e07_inputs.json.xz --out /runs/l40s_full_bf16_gc2048 --log-dir /runs/l40s_full_bf16_gc2048/live_logs --vram-cap auto --gc-tokens 2048
+[frozen] 12653 rows from export, GPU NVIDIA L40S, amp bf16
+/usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[frozen] extracting view 423 for 12653 rows
+  encoded 2048/12639 unique inputs in 5.7s
+  encoded 4096/12639 unique inputs in 9.8s
+  encoded 6144/12639 unique inputs in 14.8s
+  encoded 8192/12639 unique inputs in 21.3s
+  encoded 10240/12639 unique inputs in 29.5s
+  encoded 12288/12639 unique inputs in 37.7s
+[frozen] extracting view full for 12653 rows
+  encoded 2048/12639 unique inputs in 4.1s
+  encoded 4096/12639 unique inputs in 8.3s
+  encoded 6144/12639 unique inputs in 13.4s
+  encoded 8192/12639 unique inputs in 20.0s
+  encoded 10240/12639 unique inputs in 30.1s
+  encoded 12288/12639 unique inputs in 51.5s
+[F423] 42: epoch 13, val BCE 0.5750, threshold 0.025, vs E06-A: 0.13503913581371307
+[F423] 999: epoch 14, val BCE 0.5649, threshold 0.01, vs E06-A: 0.24312570691108704
+[F423] 2024: epoch 8, val BCE 0.5732, threshold 0.1, vs E06-A: 0.09364688396453857
+[F423] 2025: epoch 14, val BCE 0.5709, threshold 0.1, vs E06-A: 0.3531293570995331
+[F423] 3407: epoch 13, val BCE 0.5791, threshold 0.01, vs E06-A: 0.2670643925666809
+[F423] livecodebench: epoch 12, val BCE 0.5778, threshold 0.05, vs E06-A: 0.07375127077102661
+[F423] arcc: epoch 15, val BCE 0.5681, threshold 0.0, vs E06-A: 0.17458117008209229
+[Ffull] 42: epoch 10, val BCE 0.5733, threshold 0.05
+[Ffull] 999: epoch 14, val BCE 0.5675, threshold 0.025
+[Ffull] 2024: epoch 8, val BCE 0.5729, threshold 0.1
+[Ffull] 2025: epoch 13, val BCE 0.5736, threshold 0.1
+[Ffull] 3407: epoch 15, val BCE 0.5809, threshold 0.05
+[Ffull] livecodebench: epoch 14, val BCE 0.5776, threshold 0.0
+[Ffull] arcc: epoch 14, val BCE 0.5687, threshold 0.05
+[F423] wrote probs_F423.npz: 1,417,577 bytes
+[Ffull] wrote probs_Ffull.npz: 1,417,423 bytes
+### exit code 0

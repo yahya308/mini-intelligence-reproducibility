@@ -1,0 +1,338 @@
+{
+ "note": "Aggregated from the raw Modal billing exports of the private repository (not published: account data). Amounts in USD as exported by `modal billing report`. Paper values: E07 cloud cost including set-up = sum over the E07 hourly export; E08 cloud cost = sum of the rows whose description starts with 'e08' in the two *_final.json exports.",
+ "source_commit": "6cc212a588c0f55cb19f88a275236bb4bb855744",
+ "source_files": {
+  "thesis/experiments/07_deep_finetune_long_context/logs/run_nvidia-l40s/modal_billing_hourly_20261120.json": "38bcd3f38a76d27505bda5ea0ddca14bf8e27d39ad3459c362e63f238c754257",
+  "thesis/experiments/08_baseline_routers/logs/eval/billing_dec_final.json": "fb42a3d5ab2769ed36aa28dd028f405eb7ab8d36365b34bacc075ff5a6484daf",
+  "thesis/experiments/08_baseline_routers/logs/eval/billing_nov_final.json": "4d39b828d6b8c80e79cb11404efa10f3035834a02e34a3837f1bba085aae1605",
+  "thesis/experiments/08_baseline_routers/logs/launch/billing_after_bench.json": "b0874b6002caca9141d7a241a2d615ed2f7c187a0debc65afa51acce0bef5368",
+  "thesis/experiments/08_baseline_routers/logs/launch/billing_after_embed.json": "b0874b6002caca9141d7a241a2d615ed2f7c187a0debc65afa51acce0bef5368",
+  "thesis/experiments/08_baseline_routers/logs/launch/billing_dec_after_embed.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "thesis/experiments/08_baseline_routers/logs/launch/billing_today_after_bench.json": "a9d1108e82f93fcfd71ab1be187dc03be78a1a18cfdcb8f0d023136f04a16619",
+  "thesis/experiments/08_baseline_routers/logs/launch/billing_today_after_embed.json": "6338a2bcf2cd6f180a6173c06adcd7efc9ed70c61cb347c4dae65b6f64fba4d6"
+ },
+ "e07_total_usd": "9.08362450",
+ "e08_total_usd_final_exports": "18.07857478",
+ "per_file_and_app_description_usd": [
+  {
+   "experiment": "E07",
+   "export_file": "modal_billing_hourly_20261120.json",
+   "app_description": "e07-laya",
+   "usd": "9.08362450"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_after_bench.json",
+   "app_description": "e08-gte",
+   "usd": "0.04935739"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_after_embed.json",
+   "app_description": "e08-gte",
+   "usd": "0.04935739"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-gte",
+   "usd": "0.76689280"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-logs",
+   "usd": "0.00008503"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-runs",
+   "usd": "17.26223956"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_nov_final.json",
+   "app_description": "e07-laya",
+   "usd": "9.35781701"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_nov_final.json",
+   "app_description": "e08-gte",
+   "usd": "0.04935739"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_bench.json",
+   "app_description": "e08-runs",
+   "usd": "0.39890958"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_embed.json",
+   "app_description": "e08-gte",
+   "usd": "0.75492548"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_embed.json",
+   "app_description": "e08-runs",
+   "usd": "0.50324968"
+  }
+ ],
+ "per_resource_usd": [
+  {
+   "experiment": "E07",
+   "export_file": "modal_billing_hourly_20261120.json",
+   "app_description": "e07-laya",
+   "resource": "A100-40GB",
+   "usd": "0.25513425"
+  },
+  {
+   "experiment": "E07",
+   "export_file": "modal_billing_hourly_20261120.json",
+   "app_description": "e07-laya",
+   "resource": "CPU",
+   "usd": "0.41732245"
+  },
+  {
+   "experiment": "E07",
+   "export_file": "modal_billing_hourly_20261120.json",
+   "app_description": "e07-laya",
+   "resource": "H100",
+   "usd": "0.39280547"
+  },
+  {
+   "experiment": "E07",
+   "export_file": "modal_billing_hourly_20261120.json",
+   "app_description": "e07-laya",
+   "resource": "L4",
+   "usd": "0.12293710"
+  },
+  {
+   "experiment": "E07",
+   "export_file": "modal_billing_hourly_20261120.json",
+   "app_description": "e07-laya",
+   "resource": "L40S",
+   "usd": "7.61992785"
+  },
+  {
+   "experiment": "E07",
+   "export_file": "modal_billing_hourly_20261120.json",
+   "app_description": "e07-laya",
+   "resource": "Memory",
+   "usd": "0.27484915"
+  },
+  {
+   "experiment": "E07",
+   "export_file": "modal_billing_hourly_20261120.json",
+   "app_description": "e07-laya",
+   "resource": "Network Egress",
+   "usd": "0.00064823"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_after_bench.json",
+   "app_description": "e08-gte",
+   "resource": "(not itemised)",
+   "usd": "0.04935739"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_after_embed.json",
+   "app_description": "e08-gte",
+   "resource": "(not itemised)",
+   "usd": "0.04935739"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-gte",
+   "resource": "CPU",
+   "usd": "0.05662967"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-gte",
+   "resource": "L40S",
+   "usd": "0.59537398"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-gte",
+   "resource": "Memory",
+   "usd": "0.11488623"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-gte",
+   "resource": "Network Egress",
+   "usd": "0.00000292"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-logs",
+   "resource": "CPU",
+   "usd": "0.00005156"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-logs",
+   "resource": "Memory",
+   "usd": "0.00003347"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-runs",
+   "resource": "CPU",
+   "usd": "2.25271731"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-runs",
+   "resource": "L4",
+   "usd": "13.32149340"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-runs",
+   "resource": "L40S",
+   "usd": "0.16583310"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-runs",
+   "resource": "Memory",
+   "usd": "1.52209382"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_dec_final.json",
+   "app_description": "e08-runs",
+   "resource": "Network Egress",
+   "usd": "0.00010193"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_nov_final.json",
+   "app_description": "e07-laya",
+   "resource": "(not itemised)",
+   "usd": "9.35781701"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_nov_final.json",
+   "app_description": "e08-gte",
+   "resource": "(not itemised)",
+   "usd": "0.04935739"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_bench.json",
+   "app_description": "e08-runs",
+   "resource": "CPU",
+   "usd": "0.05383198"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_bench.json",
+   "app_description": "e08-runs",
+   "resource": "L4",
+   "usd": "0.14800006"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_bench.json",
+   "app_description": "e08-runs",
+   "resource": "L40S",
+   "usd": "0.16249977"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_bench.json",
+   "app_description": "e08-runs",
+   "resource": "Memory",
+   "usd": "0.03447584"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_bench.json",
+   "app_description": "e08-runs",
+   "resource": "Network Egress",
+   "usd": "0.00010193"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_embed.json",
+   "app_description": "e08-gte",
+   "resource": "CPU",
+   "usd": "0.05662967"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_embed.json",
+   "app_description": "e08-gte",
+   "resource": "L40S",
+   "usd": "0.58340666"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_embed.json",
+   "app_description": "e08-gte",
+   "resource": "Memory",
+   "usd": "0.11488623"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_embed.json",
+   "app_description": "e08-gte",
+   "resource": "Network Egress",
+   "usd": "0.00000292"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_embed.json",
+   "app_description": "e08-runs",
+   "resource": "CPU",
+   "usd": "0.07150218"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_embed.json",
+   "app_description": "e08-runs",
+   "resource": "L4",
+   "usd": "0.22271549"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_embed.json",
+   "app_description": "e08-runs",
+   "resource": "L40S",
+   "usd": "0.16249977"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_embed.json",
+   "app_description": "e08-runs",
+   "resource": "Memory",
+   "usd": "0.04643031"
+  },
+  {
+   "experiment": "E08",
+   "export_file": "billing_today_after_embed.json",
+   "app_description": "e08-runs",
+   "resource": "Network Egress",
+   "usd": "0.00010193"
+  }
+ ]
+}

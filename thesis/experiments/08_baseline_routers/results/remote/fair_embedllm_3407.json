@@ -1,0 +1,11 @@
+{
+  "spec": {
+    "kind": "fair_embedllm",
+    "label": "3407"
+  },
+  "ok": true,
+  "seconds": 1706.4893292059999,
+  "finished_utc": "2026-12-04T18:42:14.053214+00:00",
+  "gpu": "NVIDIA L4",
+  "commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef"
+}

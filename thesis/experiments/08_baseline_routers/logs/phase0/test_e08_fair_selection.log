@@ -1,0 +1,273 @@
+test_masked_frame (__main__.RulesTest.test_masked_frame) ... ok
+test_tie_rules (__main__.RulesTest.test_tie_rules) ... ok
+test_avengers_grid (__main__.SelectionIgnoresTestTest.test_avengers_grid) ... Fallback to cl100k_base encoding for tokenization
+Generating embeddings:   0%|          | 0/75 [00:00<?, ?it/s]Generating embeddings: 100%|██████████| 75/75 [00:00<?, ?it/s]
+Computing cluster rankings:   0%|          | 0/2 [00:00<?, ?it/s]Computing cluster rankings: 100%|██████████| 2/2 [00:00<00:00, 2003.49it/s]
+Batch cluster routing:   0%|          | 0/30 [00:00<?, ?it/s]
+Generating embeddings:   0%|          | 0/30 [00:00<?, ?it/s][AGenerating embeddings: 100%|██████████| 30/30 [00:00<?, ?it/s]
+Batch cluster routing: 100%|██████████| 30/30 [00:00<00:00, 1933.69it/s]
+Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.8333]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7143]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7500]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7778]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6364]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5833]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6154]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6429]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6250]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6471]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6111]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6316]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6500]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6818]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6522]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6800]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6923]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7037]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7143]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7241]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7333]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7333]
+[00:21:26] [fair_avengers] grid k=2 top_k=1: validation Dataset-Avg 0.7333
+Batch cluster routing:   0%|          | 0/30 [00:00<?, ?it/s]
+Generating embeddings:   0%|          | 0/30 [00:00<?, ?it/s][AGenerating embeddings: 100%|██████████| 30/30 [00:00<?, ?it/s]
+Batch cluster routing: 100%|██████████| 30/30 [00:00<00:00, 2727.23it/s]
+Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.8000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5714]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6250]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5455]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.4615]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.4667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5294]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5263]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5500]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5714]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5909]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6087]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6250]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6400]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6538]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6786]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6897]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7000]
+[00:21:26] [fair_avengers] grid k=2 top_k=3: validation Dataset-Avg 0.7000
+Fallback to cl100k_base encoding for tokenization
+Generating embeddings:   0%|          | 0/75 [00:00<?, ?it/s]Generating embeddings: 100%|██████████| 75/75 [00:00<?, ?it/s]
+Computing cluster rankings:   0%|          | 0/4 [00:00<?, ?it/s]Computing cluster rankings: 100%|██████████| 4/4 [00:00<00:00, 4009.85it/s]
+Batch cluster routing:   0%|          | 0/30 [00:00<?, ?it/s]
+Generating embeddings:   0%|          | 0/30 [00:00<?, ?it/s][AGenerating embeddings: 100%|██████████| 30/30 [00:00<?, ?it/s]
+Batch cluster routing: 100%|██████████| 30/30 [00:00<00:00, 2726.64it/s]
+Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7500]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.8000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5714]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6250]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5455]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5385]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5714]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5333]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5625]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5294]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5263]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5500]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5714]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5909]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6087]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6250]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6400]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6538]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6786]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6552]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]
+[00:21:26] [fair_avengers] grid k=4 top_k=1: validation Dataset-Avg 0.6667
+Batch cluster routing:   0%|          | 0/30 [00:00<?, ?it/s]
+Generating embeddings:   0%|          | 0/30 [00:00<?, ?it/s][AGenerating embeddings: 100%|██████████| 30/30 [00:00<?, ?it/s]
+Batch cluster routing: 100%|██████████| 30/30 [00:00<00:00, 2499.78it/s]
+Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.8333]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7143]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7500]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7778]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6364]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5833]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5385]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5714]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5333]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5625]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5882]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5556]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5789]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6190]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6364]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6522]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6800]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6923]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7037]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7143]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6897]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7000]
+[00:21:26] [fair_avengers] grid k=4 top_k=3: validation Dataset-Avg 0.7000
+[00:21:26] [fair_avengers] selection: {'k': 2, 'top_k': 1, 'beta': 9.0}
+Fallback to cl100k_base encoding for tokenization
+Generating embeddings:   0%|          | 0/75 [00:00<?, ?it/s]Generating embeddings: 100%|██████████| 75/75 [00:00<?, ?it/s]
+Computing cluster rankings:   0%|          | 0/2 [00:00<?, ?it/s]Computing cluster rankings: 100%|██████████| 2/2 [00:00<00:00, 2000.14it/s]
+Batch cluster routing:   0%|          | 0/30 [00:00<?, ?it/s]
+Generating embeddings:   0%|          | 0/30 [00:00<?, ?it/s][AGenerating embeddings: 100%|██████████| 30/30 [00:00<?, ?it/s]
+Batch cluster routing: 100%|██████████| 30/30 [00:00<00:00, 2727.35it/s]
+Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.8333]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7143]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7500]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7778]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6364]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5833]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6154]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6429]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6250]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6471]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6111]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6316]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6500]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6818]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6522]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6800]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6923]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7037]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7143]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7241]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7333]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7333]
+[00:21:26] [fair_avengers] grid k=2 top_k=1: validation Dataset-Avg 0.7333
+Batch cluster routing:   0%|          | 0/30 [00:00<?, ?it/s]
+Generating embeddings:   0%|          | 0/30 [00:00<?, ?it/s][AGenerating embeddings: 100%|██████████| 30/30 [00:00<?, ?it/s]
+Batch cluster routing: 100%|██████████| 30/30 [00:00<00:00, 2727.35it/s]
+Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.8000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5714]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6250]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5455]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.4615]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.4667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5294]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5263]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5500]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5714]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5909]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6087]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6250]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6400]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6538]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6786]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6897]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7000]
+[00:21:26] [fair_avengers] grid k=2 top_k=3: validation Dataset-Avg 0.7000
+Fallback to cl100k_base encoding for tokenization
+Generating embeddings:   0%|          | 0/75 [00:00<?, ?it/s]Generating embeddings: 100%|██████████| 75/75 [00:00<?, ?it/s]
+Computing cluster rankings:   0%|          | 0/4 [00:00<?, ?it/s]Computing cluster rankings: 100%|██████████| 4/4 [00:00<00:00, 4001.24it/s]
+Batch cluster routing:   0%|          | 0/30 [00:00<?, ?it/s]
+Generating embeddings:   0%|          | 0/30 [00:00<?, ?it/s][AGenerating embeddings: 100%|██████████| 30/30 [00:00<?, ?it/s]
+Batch cluster routing: 100%|██████████| 30/30 [00:00<00:00, 2307.52it/s]
+Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7500]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.8000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5714]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6250]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5455]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5385]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5714]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5333]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5625]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5294]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5263]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5500]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5714]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5909]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6087]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6250]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6400]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6538]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6786]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6552]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]
+[00:21:26] [fair_avengers] grid k=4 top_k=1: validation Dataset-Avg 0.6667
+Batch cluster routing:   0%|          | 0/30 [00:00<?, ?it/s]
+Generating embeddings:   0%|          | 0/30 [00:00<?, ?it/s][AGenerating embeddings: 100%|██████████| 30/30 [00:00<00:00, 26978.80it/s]
+Batch cluster routing: 100%|██████████| 30/30 [00:00<00:00, 2307.48it/s]
+Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=1.0000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.8333]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7143]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7500]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7778]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6364]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5833]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5385]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5714]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5333]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5625]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5882]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5556]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.5789]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6190]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6364]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6522]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6667]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6800]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6923]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7037]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7143]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.6897]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7000]Evaluating results:   0%|          | 0/30 [00:00<?, ?it/s, accuracy=0.7000]
+[00:21:26] [fair_avengers] grid k=4 top_k=3: validation Dataset-Avg 0.7000
+[00:21:26] [fair_avengers] selection: {'k': 2, 'top_k': 1, 'beta': 9.0}
+ok
+test_embedllm_grid (__main__.SelectionIgnoresTestTest.test_embedllm_grid) ...   0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:01<?, ?it/s, dataset_acc=0.4, train_loss=0.693] 50%|█████     | 1/2 [00:01<00:01,  1.17s/it, dataset_acc=0.4, train_loss=0.693] 50%|█████     | 1/2 [00:01<00:01,  1.17s/it, dataset_acc=0.6, train_loss=0.691]100%|██████████| 2/2 [00:01<00:00,  1.52it/s, dataset_acc=0.6, train_loss=0.691]100%|██████████| 2/2 [00:01<00:00,  1.23it/s, dataset_acc=0.6, train_loss=0.691]
+[00:21:29] [fair_embedllm] grid d1024_lr1e-04: best validation Dataset-Avg 0.6000 at epoch 2
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s, dataset_acc=0.567, train_loss=0.693] 50%|█████     | 1/2 [00:00<00:00,  2.88it/s, dataset_acc=0.567, train_loss=0.693] 50%|█████     | 1/2 [00:00<00:00,  2.88it/s, dataset_acc=0.6, train_loss=0.681]  100%|██████████| 2/2 [00:00<00:00,  3.42it/s, dataset_acc=0.6, train_loss=0.681]100%|██████████| 2/2 [00:00<00:00,  2.60it/s, dataset_acc=0.6, train_loss=0.681]
+[00:21:30] [fair_embedllm] grid d1024_lr1e-03: best validation Dataset-Avg 0.6000 at epoch 2
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s, dataset_acc=0.4, train_loss=0.692] 50%|█████     | 1/2 [00:00<00:00,  1.19it/s, dataset_acc=0.4, train_loss=0.692] 50%|█████     | 1/2 [00:01<00:00,  1.19it/s, dataset_acc=0.5, train_loss=0.69] 100%|██████████| 2/2 [00:01<00:00,  1.24it/s, dataset_acc=0.5, train_loss=0.69]100%|██████████| 2/2 [00:02<00:00,  1.05s/it, dataset_acc=0.5, train_loss=0.69]
+[00:21:32] [fair_embedllm] grid d3584_lr1e-04: best validation Dataset-Avg 0.5000 at epoch 2
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s, dataset_acc=0.667, train_loss=0.692] 50%|█████     | 1/2 [00:00<00:00,  1.04it/s, dataset_acc=0.667, train_loss=0.692] 50%|█████     | 1/2 [00:01<00:00,  1.04it/s, dataset_acc=0.567, train_loss=0.67] 100%|██████████| 2/2 [00:01<00:00,  1.19it/s, dataset_acc=0.567, train_loss=0.67]100%|██████████| 2/2 [00:02<00:00,  1.09s/it, dataset_acc=0.567, train_loss=0.67]
+[00:21:35] [fair_embedllm] grid d3584_lr1e-03: best validation Dataset-Avg 0.6667 at epoch 1
+[00:21:35] [fair_embedllm] selection: {'dim': 3584, 'lr': 0.001, 'tag': 'd3584_lr1e-03'}
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s, dataset_acc=0.4, train_loss=0.693] 50%|█████     | 1/2 [00:00<00:00,  2.45it/s, dataset_acc=0.4, train_loss=0.693] 50%|█████     | 1/2 [00:00<00:00,  2.45it/s, dataset_acc=0.6, train_loss=0.691]100%|██████████| 2/2 [00:00<00:00,  2.77it/s, dataset_acc=0.6, train_loss=0.691]100%|██████████| 2/2 [00:00<00:00,  2.17it/s, dataset_acc=0.6, train_loss=0.691]
+[00:21:36] [fair_embedllm] grid d1024_lr1e-04: best validation Dataset-Avg 0.6000 at epoch 2
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s, dataset_acc=0.567, train_loss=0.693] 50%|█████     | 1/2 [00:00<00:00,  2.45it/s, dataset_acc=0.567, train_loss=0.693] 50%|█████     | 1/2 [00:00<00:00,  2.45it/s, dataset_acc=0.6, train_loss=0.681]  100%|██████████| 2/2 [00:00<00:00,  2.95it/s, dataset_acc=0.6, train_loss=0.681]100%|██████████| 2/2 [00:00<00:00,  2.28it/s, dataset_acc=0.6, train_loss=0.681]
+[00:21:37] [fair_embedllm] grid d1024_lr1e-03: best validation Dataset-Avg 0.6000 at epoch 2
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s, dataset_acc=0.4, train_loss=0.692] 50%|█████     | 1/2 [00:00<00:00,  1.10it/s, dataset_acc=0.4, train_loss=0.692] 50%|█████     | 1/2 [00:01<00:00,  1.10it/s, dataset_acc=0.5, train_loss=0.69] 100%|██████████| 2/2 [00:01<00:00,  1.14it/s, dataset_acc=0.5, train_loss=0.69]100%|██████████| 2/2 [00:02<00:00,  1.12s/it, dataset_acc=0.5, train_loss=0.69]
+[00:21:39] [fair_embedllm] grid d3584_lr1e-04: best validation Dataset-Avg 0.5000 at epoch 2
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:01<?, ?it/s, dataset_acc=0.667, train_loss=0.692] 50%|█████     | 1/2 [00:01<00:01,  1.08s/it, dataset_acc=0.667, train_loss=0.692] 50%|█████     | 1/2 [00:01<00:01,  1.08s/it, dataset_acc=0.567, train_loss=0.67] 100%|██████████| 2/2 [00:01<00:00,  1.02it/s, dataset_acc=0.567, train_loss=0.67]100%|██████████| 2/2 [00:02<00:00,  1.25s/it, dataset_acc=0.567, train_loss=0.67]
+[00:21:42] [fair_embedllm] grid d3584_lr1e-03: best validation Dataset-Avg 0.6667 at epoch 1
+[00:21:42] [fair_embedllm] selection: {'dim': 3584, 'lr': 0.001, 'tag': 'd3584_lr1e-03'}
+ok
+test_graphrouter_checkpoint (__main__.SelectionIgnoresTestTest.test_graphrouter_checkpoint) ... <LOCAL_WORKSPACE>\LLMRouterBench\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:132: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.train_mask = torch.tensor(data.train_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:133: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.valide_mask = torch.tensor(data.valide_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:134: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.test_mask = torch.tensor(data.test_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+
+======================================================================
+BEST TEST CHECKPOINT METRICS (used for model selection)
+======================================================================
+
+[Summary Metrics]
+  Dataset-Level Average Accuracy: 0.7333
+  Sample-Level Average Accuracy:  0.7333
+  Total Cost:                     0.0142
+  Cost Source:                    usd
+
+[Per-Task Metrics]
+  aime                           Acc: 1.0000  |  Total Cost: 0.0010
+  bbh                            Acc: 1.0000  |  Total Cost: 0.0011
+  emorynlp                       Acc: 0.5000  |  Total Cost: 0.0013
+  finqa                          Acc: 0.5000  |  Total Cost: 0.0009
+  gpqa                           Acc: 0.5000  |  Total Cost: 0.0007
+  humaneval                      Acc: 0.5000  |  Total Cost: 0.0004
+  kandk                          Acc: 0.5000  |  Total Cost: 0.0016
+  korbench                       Acc: 0.5000  |  Total Cost: 0.0006
+  livecodebench                  Acc: 0.5000  |  Total Cost: 0.0006
+  math500                        Acc: 1.0000  |  Total Cost: 0.0006
+  mathbench                      Acc: 1.0000  |  Total Cost: 0.0015
+  mbpp                           Acc: 1.0000  |  Total Cost: 0.0009
+  medqa                          Acc: 1.0000  |  Total Cost: 0.0002
+  meld                           Acc: 1.0000  |  Total Cost: 0.0009
+  mmlupro                        Acc: 0.5000  |  Total Cost: 0.0017
+======================================================================
+
+
+======================================================================
+LAST EPOCH METRICS
+======================================================================
+
+[Summary Metrics]
+  Dataset-Level Average Accuracy: 0.7000
+  Sample-Level Average Accuracy:  0.7000
+  Total Cost:                     0.0138
+  Cost Source:                    usd
+
+[Per-Task Metrics]
+  aime                           Acc: 1.0000  |  Total Cost: 0.0010
+  bbh                            Acc: 1.0000  |  Total Cost: 0.0011
+  emorynlp                       Acc: 0.5000  |  Total Cost: 0.0013
+  finqa                          Acc: 0.5000  |  Total Cost: 0.0009
+  gpqa                           Acc: 0.5000  |  Total Cost: 0.0007
+  humaneval                      Acc: 0.5000  |  Total Cost: 0.0004
+  kandk                          Acc: 1.0000  |  Total Cost: 0.0013
+  korbench                       Acc: 0.5000  |  Total Cost: 0.0006
+  livecodebench                  Acc: 0.5000  |  Total Cost: 0.0006
+  math500                        Acc: 1.0000  |  Total Cost: 0.0006
+  mathbench                      Acc: 1.0000  |  Total Cost: 0.0009
+  mbpp                           Acc: 0.5000  |  Total Cost: 0.0013
+  medqa                          Acc: 1.0000  |  Total Cost: 0.0002
+  meld                           Acc: 0.5000  |  Total Cost: 0.0011
+  mmlupro                        Acc: 0.5000  |  Total Cost: 0.0017
+======================================================================
+
+[00:21:45] [fair_graphrouter] 42: wrote results/runs/fair_graphrouter/42.json
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:132: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.train_mask = torch.tensor(data.train_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:133: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.valide_mask = torch.tensor(data.valide_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:134: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  self.test_mask = torch.tensor(data.test_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\external\LLMRouterBench\baselines\GraphRouter\model\graph_nn.py:158: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_test = torch.tensor(data_for_test.edge_mask, dtype=torch.bool)
+<LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experiments\08_baseline_routers\graphrouter_wrap.py:106: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(data.edge_mask, dtype=torch.bool)
+
+======================================================================
+BEST TEST CHECKPOINT METRICS (used for model selection)
+======================================================================
+
+[Summary Metrics]
+  Dataset-Level Average Accuracy: 0.7333
+  Sample-Level Average Accuracy:  0.7333
+  Total Cost:                     0.0142
+  Cost Source:                    usd
+
+[Per-Task Metrics]
+  aime                           Acc: 1.0000  |  Total Cost: 0.0010
+  bbh                            Acc: 1.0000  |  Total Cost: 0.0011
+  emorynlp                       Acc: 0.5000  |  Total Cost: 0.0013
+  finqa                          Acc: 0.5000  |  Total Cost: 0.0009
+  gpqa                           Acc: 0.5000  |  Total Cost: 0.0007
+  humaneval                      Acc: 0.5000  |  Total Cost: 0.0004
+  kandk                          Acc: 0.5000  |  Total Cost: 0.0016
+  korbench                       Acc: 0.5000  |  Total Cost: 0.0006
+  livecodebench                  Acc: 0.5000  |  Total Cost: 0.0006
+  math500                        Acc: 1.0000  |  Total Cost: 0.0006
+  mathbench                      Acc: 1.0000  |  Total Cost: 0.0015
+  mbpp                           Acc: 1.0000  |  Total Cost: 0.0009
+  medqa                          Acc: 1.0000  |  Total Cost: 0.0002
+  meld                           Acc: 1.0000  |  Total Cost: 0.0009
+  mmlupro                        Acc: 0.5000  |  Total Cost: 0.0017
+======================================================================
+
+
+======================================================================
+LAST EPOCH METRICS
+======================================================================
+
+[Summary Metrics]
+  Dataset-Level Average Accuracy: 0.7000
+  Sample-Level Average Accuracy:  0.7000
+  Total Cost:                     0.0138
+  Cost Source:                    usd
+
+[Per-Task Metrics]
+  aime                           Acc: 1.0000  |  Total Cost: 0.0010
+  bbh                            Acc: 1.0000  |  Total Cost: 0.0011
+  emorynlp                       Acc: 0.5000  |  Total Cost: 0.0013
+  finqa                          Acc: 0.5000  |  Total Cost: 0.0009
+  gpqa                           Acc: 0.5000  |  Total Cost: 0.0007
+  humaneval                      Acc: 0.5000  |  Total Cost: 0.0004
+  kandk                          Acc: 1.0000  |  Total Cost: 0.0013
+  korbench                       Acc: 0.5000  |  Total Cost: 0.0006
+  livecodebench                  Acc: 0.5000  |  Total Cost: 0.0006
+  math500                        Acc: 1.0000  |  Total Cost: 0.0006
+  mathbench                      Acc: 1.0000  |  Total Cost: 0.0009
+  mbpp                           Acc: 0.5000  |  Total Cost: 0.0013
+  medqa                          Acc: 1.0000  |  Total Cost: 0.0002
+  meld                           Acc: 0.5000  |  Total Cost: 0.0011
+  mmlupro                        Acc: 0.5000  |  Total Cost: 0.0017
+======================================================================
+
+[00:21:46] [fair_graphrouter] 42: wrote results/runs/fair_graphrouter/42.json
+ok
+test_knn_k (__main__.SelectionIgnoresTestTest.test_knn_k) ... [00:21:46] [ctrl_gte_knn] grid k=2: validation Dataset-Avg 0.7000
+[00:21:46] [ctrl_gte_knn] grid k=4: validation Dataset-Avg 0.7333
+[00:21:46] [ctrl_gte_knn] selection: {'k': 4}
+[00:21:46] [ctrl_gte_knn] 42: wrote results/runs/ctrl_gte_knn/42.json
+[00:21:46] [ctrl_gte_head] 42: wrote results/runs/ctrl_gte_head/42.json
+[00:21:46] [ctrl_gte_knn] grid k=2: validation Dataset-Avg 0.7000
+[00:21:46] [ctrl_gte_knn] grid k=4: validation Dataset-Avg 0.7333
+[00:21:46] [ctrl_gte_knn] selection: {'k': 4}
+[00:21:46] [ctrl_gte_knn] 42: wrote results/runs/ctrl_gte_knn/42.json
+[00:21:46] [ctrl_gte_head] 42: wrote results/runs/ctrl_gte_head/42.json
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 26.873s
+
+OK

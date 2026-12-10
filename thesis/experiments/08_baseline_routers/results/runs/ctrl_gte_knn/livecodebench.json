@@ -1,0 +1,21 @@
+{
+  "method": "ctrl_gte_knn",
+  "label": "livecodebench",
+  "run_hash": "ad53f14e6b0514767345a3ee62e6d5e70c0af9c0bf812e8a60fc03039ce3edbd",
+  "config": {
+    "control": "gte_knn",
+    "k": 64,
+    "split": {
+      "train": "522b78f8875198a5f58c2cdc6d402f6cd23cc4b68a55b3119725342b7f1aa215",
+      "test": "30315c9fffb3a0382b524ae16a7c1327c7462fd7fc2bd8939f4f1c71bdc8a209",
+      "fit": "f7b9cb8598fc53d4aed4060de39dfa5c41a6870b0b88f6ff01dccf889ae61bdf",
+      "valid": "c5d48ee2573d733052109fc462025511783fc204a06165c8e55767f9b7468b94"
+    }
+  },
+  "seconds": 1.9875016000587493,
+  "outputs": ".cache/runs/ctrl_gte_knn/livecodebench.npz",
+  "outputs_sha256": "8e194fbef7f0f980eaedb9eee31bca878d73e834c0a88a56985b6798321e8fcc",
+  "written_utc": "2026-12-04T16:52:58.470871+00:00",
+  "git_commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef",
+  "git_dirty": false
+}

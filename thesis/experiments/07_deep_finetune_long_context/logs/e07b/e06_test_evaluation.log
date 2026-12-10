@@ -1,0 +1,10 @@
+test_bootstrap_uses_paired_rows_and_equal_dataset_weights (__main__.EvaluationTests.test_bootstrap_uses_paired_rows_and_equal_dataset_weights) ... ok
+test_fallback_effect_distinguishes_trigger_from_changed_choice (__main__.EvaluationTests.test_fallback_effect_distinguishes_trigger_from_changed_choice) ... ok
+test_probabilities_are_paired_to_twenty_binary_outcomes (__main__.EvaluationTests.test_probabilities_are_paired_to_twenty_binary_outcomes) ... ok
+test_reordered_and_invalid_routes (__main__.EvaluationTests.test_reordered_and_invalid_routes) ... ok
+test_transfer_excludes_matching_training_text_and_other_transfer_targets (__main__.EvaluationTests.test_transfer_excludes_matching_training_text_and_other_transfer_targets) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.023s
+
+OK

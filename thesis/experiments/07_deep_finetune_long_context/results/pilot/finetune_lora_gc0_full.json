@@ -1,0 +1,78 @@
+{
+  "args": {
+    "mode": "lora",
+    "gc": 0,
+    "lengths": "2602",
+    "n": 480,
+    "logical": 16,
+    "maxb": 1,
+    "max_tokens": 65536,
+    "caps": "2048",
+    "gc_tokens": 2048,
+    "base_bf16": 0,
+    "tag": "full"
+  },
+  "memory": {
+    "free_at_start_gib": 6.90234375,
+    "total_gib": 7.99560546875,
+    "allocator_cap_gib": 6.755859375
+  },
+  "lora_modules": 112,
+  "trainable_encoder": 7196672,
+  "trainable_head": 135828,
+  "trainable_total": 7332500,
+  "realistic_sample_n": 481,
+  "realistic_sample_by_dataset": {
+    "aime": 3,
+    "bbh": 45,
+    "emorynlp": 29,
+    "finqa": 48,
+    "gpqa": 8,
+    "humaneval": 7,
+    "kandk": 30,
+    "korbench": 53,
+    "livecodebench": 44,
+    "math500": 21,
+    "mathbench": 6,
+    "mbpp": 40,
+    "medqa": 53,
+    "meld": 52,
+    "mmlupro": 42
+  },
+  "worst_case": [
+    {
+      "L": 2602,
+      "B": 1,
+      "ok": true,
+      "peak_alloc_gib": 5.656982898712158,
+      "peak_reserved_gib": 6.20703125,
+      "step_s": 0.41214859997853637,
+      "samples_per_s": 2.42630934583322,
+      "tokens_per_s": 6313.256917858038,
+      "loss": 0.6939268112182617
+    }
+  ],
+  "realistic": [
+    {
+      "L": 2602,
+      "token_cap": 2048,
+      "auto_cap": 2602,
+      "logical": 16,
+      "n": 481,
+      "seconds": 25.880134999984875,
+      "samples_per_s": 18.585683575463616,
+      "micro_batches": 139,
+      "optimizer_steps": 31,
+      "mean_len": 439.5945945945946,
+      "padding_overhead": 0.00799735155714254,
+      "peak_alloc_gib": 5.603050231933594,
+      "peak_reserved_gib": 6.748046875,
+      "loss_first": 0.6919156938791275,
+      "loss_last": 0.6653409101068973,
+      "finite": true,
+      "est_epoch_6825_s": 367.21813175654216,
+      "eval_seconds": 13.167160300072283,
+      "eval_samples_per_s": 36.53027600775541
+    }
+  ]
+}

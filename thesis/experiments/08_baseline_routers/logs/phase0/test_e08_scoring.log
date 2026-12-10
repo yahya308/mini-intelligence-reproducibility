@@ -1,0 +1,15 @@
+test_ci_and_robustness (__main__.BootstrapTest.test_ci_and_robustness) ... ok
+test_is_e07s (__main__.BootstrapTest.test_is_e07s) ... ok
+test_best_single (__main__.E07AScoresTest.test_best_single) ... ok
+test_e07a_official_means (__main__.E07AScoresTest.test_e07a_official_means) ... ok
+test_routes_have_no_prompt_text (__main__.E07AScoresTest.test_routes_have_no_prompt_text) ... ok
+test_transfer_runs_present (__main__.E07AScoresTest.test_transfer_runs_present) ... ok
+test_merged_prompt_maps_to_every_record (__main__.PromptToRecordTest.test_merged_prompt_maps_to_every_record) ... ok
+test_table11 (__main__.RulesTest.test_table11) ... ok
+test_verdict (__main__.RulesTest.test_verdict) ... ok
+test_wording (__main__.RulesTest.test_wording) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.247s
+
+OK

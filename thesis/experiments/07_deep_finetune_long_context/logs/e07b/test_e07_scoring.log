@@ -1,0 +1,11 @@
+test_contrasts_are_the_preregistered_ones (__main__.BootstrapTests.test_contrasts_are_the_preregistered_ones) ... ok
+test_decision_rule_needs_three_splits_in_one_direction (__main__.BootstrapTests.test_decision_rule_needs_three_splits_in_one_direction) ... ok
+test_paired_ci_reproduces_e06_paired_comparisons (__main__.BootstrapTests.test_paired_ci_reproduces_e06_paired_comparisons) ... ok
+test_gated_routing_is_e06s_rule (__main__.RoutingTests.test_gated_routing_is_e06s_rule) ... ok
+test_release_candidate_is_lowest_mean_validation_bce (__main__.RoutingTests.test_release_candidate_is_lowest_mean_validation_bce) ... ok
+test_input_differs_subset_on_a_toy_example (__main__.SubsetTests.test_input_differs_subset_on_a_toy_example) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.591s
+
+OK

@@ -1,0 +1,34 @@
+{
+  "method": "fair_embedllm",
+  "label": "42",
+  "run_hash": "dec1ef471809f7a7341fccb7ddb2c10711ccef671983dbe632dd9d283a0aee99",
+  "config": {
+    "arm": "fair",
+    "router": "embedllm",
+    "chosen": {
+      "dim": 3584,
+      "lr": 0.001,
+      "tag": "d3584_lr1e-03"
+    },
+    "epochs": 512,
+    "batch": 32768,
+    "split": {
+      "train": "61720b2125d952672e5e5a85ec32930c55258d876b21645302c10afcb2d32551",
+      "test": "7fcdfbde7d69dc4338a20475c2c43e591bde6073dcd5329033816d12f1a92a3f",
+      "fit": "3eb62877295b8892782b3b952bf07362b23b62c941a3fbe88c443ff4c55eb081",
+      "valid": "07cdd2c9563218b5bfed51ba876ba5e63a0528d40ba95baebb6ec0cc4bc06f35"
+    }
+  },
+  "seconds": 3.037721257000001,
+  "training": {
+    "reused_training_from": "selection run d3584_lr1e-03",
+    "best_epoch": 36
+  },
+  "best_state_sha256": "8b6b031a46e9dc9a3a372399a7b2b40c0a4bfa6f738a7ce50cb91098874ad893",
+  "gpu": "NVIDIA L4",
+  "outputs": ".cache/runs/fair_embedllm/42.npz",
+  "outputs_sha256": "afcb27a1e40fc87eb23ab1c71e38afff8a1f526d0db4ed2457415a65f8932741",
+  "written_utc": "2026-12-04T17:43:04.213919+00:00",
+  "git_commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef",
+  "git_dirty": false
+}

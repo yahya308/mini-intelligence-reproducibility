@@ -1,0 +1,18 @@
+{
+  "started_at_utc": "2026-11-13T22:51:13.652976+00:00",
+  "git": {
+    "commit": "c260942f136cff23ab30b4ebc19fc20678e983a0",
+    "dirty": true
+  },
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "pandas": "2.2.3",
+  "laya_source": "cached E03 inference, LAYA 0.3.20",
+  "sha256": {
+    "thesis/experiments/04_top_k_category_routing/evaluate.py": "7828f29f06c3291c66d92082d0949b2437db713a06497a8df4c53dc6a5cdcdd8",
+    "thesis/experiments/04_top_k_category_routing/routing.py": "f1aafcec4e15b73c71546282489a56412db99f95c19d3a600742dfa322df26ab",
+    "thesis/config/llmrouterbench_performance.yaml": "7d98ddfc7a5cee3f65ccae44eef0ac8dbc4ebf74ad011952b3688b158dc9903e",
+    "thesis/experiments/03_benchmark_informed/artifacts/e03_laya_types.csv": "571eef83072fd3880b201c633353d9d59067217022a00ac50e97a1e9f68f3b8e",
+    "thesis/experiments/03_benchmark_informed/artifacts/per_query_scores.csv": "098a45d8ca5a43fc4c177476c3353b0cef6dfaf5c204077a3e9ffb14b0f297a7"
+  }
+}

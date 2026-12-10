@@ -1,0 +1,10 @@
+test_fresh_export_reproduces_e06_and_is_byte_reproducible (__main__.ExportFileTests.test_fresh_export_reproduces_e06_and_is_byte_reproducible) ... Wrote <LOCAL_APPDATA>\Temp\tmppe3xx6ul\inputs1.json.xz (1,937,924 bytes, sha256 b10639fae6c7cb0ff30ead3f03323a67dfccd5d87de8d350ac5073983e3d4ce5; JSON 21,910,957 bytes, sha256 724f578edb64b3b9d61447b287595ba7584b4b916ea8dd624b867c6c1e7f34e0)
+Wrote <LOCAL_APPDATA>\Temp\tmppe3xx6ul\inputs2.json.xz (1,937,924 bytes, sha256 b10639fae6c7cb0ff30ead3f03323a67dfccd5d87de8d350ac5073983e3d4ce5; JSON 21,910,957 bytes, sha256 724f578edb64b3b9d61447b287595ba7584b4b916ea8dd624b867c6c1e7f34e0)
+ok
+test_provided_file_matches_the_manifest_and_e06 (__main__.ExportFileTests.test_provided_file_matches_the_manifest_and_e06) ... ok
+test_reader_rejects_a_tampered_prompt (__main__.ExportFileTests.test_reader_rejects_a_tampered_prompt) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 148.639s
+
+OK

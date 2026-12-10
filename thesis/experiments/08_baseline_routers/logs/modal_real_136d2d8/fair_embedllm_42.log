@@ -1,0 +1,9 @@
+### 2026-12-04T17:42:46 commit 136d2d80e7c2a7b80cfe186b792b1740571568ef {"nvidia_smi": "NVIDIA L4, 620.70.06, 23034 MiB", "modal_task_id": "ta-01M912DD5AJNZN86YBA9PZDJ0R", "region": "us-east", "function_call_id": "fc-01M911XQVABZ9MRWP9DZXJQFT2"}
+[17:42:56] [fair_embedllm] grid d1024_lr1e-04: done (same hash), skipped
+[17:42:57] [fair_embedllm] grid d1024_lr1e-03: done (same hash), skipped
+[17:42:59] [fair_embedllm] grid d3584_lr1e-04: done (same hash), skipped
+[17:43:00] [fair_embedllm] grid d3584_lr1e-03: done (same hash), skipped
+[17:43:00] [fair_embedllm] selection: {'dim': 3584, 'lr': 0.001, 'tag': 'd3584_lr1e-03'}
+[17:43:04] [fair_embedllm] 42: wrote results/runs/fair_embedllm/42.json
+E08_REMOTE_DONE {"spec": {"kind": "fair_embedllm", "label": "42"}, "ok": true, "seconds": 17.226591635000002, "finished_utc": "2026-12-04T17:43:04.225413+00:00", "gpu": "NVIDIA L4", "commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef"}
+### exit code 0

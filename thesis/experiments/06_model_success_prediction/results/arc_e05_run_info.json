@@ -1,0 +1,205 @@
+{
+  "stages": {
+    "fit": {
+      "script": "compare_e05_arc.py fit",
+      "started_utc": "2026-11-19T13:30:05.681863+00:00",
+      "git": {
+        "commit": "921daf1acddfae8c1e389ddf5622312f8fc9372e",
+        "dirty": false,
+        "dirty_scope": "tracked files only, captured at start; untracked paths are listed separately",
+        "tracked_changes": [],
+        "untracked": [
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2024_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2024_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2025_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2025_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/3407_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/3407_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/42_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/42_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/999_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/999_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/arcc_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/arcc_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/livecodebench_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/livecodebench_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/e06_probabilities.npz",
+          "thesis/experiments/06_model_success_prediction/artifacts/e06_routes.csv.gz",
+          "thesis/experiments/06_model_success_prediction/results/features_info.json",
+          "thesis/experiments/06_model_success_prediction/results/training_info.json"
+        ]
+      },
+      "python": "3.12.10",
+      "python_executable": "<LOCAL_WORKSPACE>\\LLMRouterBench\\.venv\\Scripts\\python.exe",
+      "tokenizer_revision": "7b928d828b7b0e022f929d9bd2e44165aa270148",
+      "tokenizer_sha256": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+      "finished_utc": "2026-11-19T13:30:35.890323+00:00",
+      "installed_versions": {
+        "laya": "0.3.20",
+        "torch": "2.14.0+cu130",
+        "numpy": "2.5.3",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.9.1",
+        "tokenizers": "0.23.2",
+        "huggingface-hub": "1.33.0"
+      },
+      "loaded_source_sha256": {
+        "thesis/experiments/02_profile_assisted_zero_shot/e02_design.py": "3f90ac33f2e28fe63c0b215ffca6065dd0b9d7eb7d187e9f6354a76e04ebb576",
+        "thesis/experiments/03_benchmark_informed/e03_design.py": "73fba9b0b587d373fcde4e1e1220b6f9ca560d3df0e9a8aa28dce9a259ccc7ae",
+        "thesis/experiments/05_difficulty_routing/bench_inputs.py": "92d7c1d56a94b539ec3894330616827855048de20b6f8ef86ee3499f5b0379ea",
+        "thesis/experiments/05_difficulty_routing/evaluate.py": "ae66acb0de11475ded08bdecc6cfa4862e1166620b815b99cec7793fe49f13cd",
+        "thesis/experiments/05_difficulty_routing/evaluate_secondary.py": "018422eddbbd4082034f7584034ae227160e1eefd915e2475b616e4e99ed1a9f",
+        "thesis/experiments/05_difficulty_routing/knn_baseline.py": "f8a09759045376e9f831ba3de53e28df9e4c3890a8d44084da0cd1424f3ee576",
+        "thesis/experiments/05_difficulty_routing/routing.py": "88c563d990b87cfc22b48fad8788281e58528d30666e235ad26176d9df20d08e",
+        "thesis/experiments/06_model_success_prediction/compare_e05_arc.py": "f94fa14a806a2b38c3f1f082a11a39f66aa268a7ff72841d714ffed55b8e9f16",
+        "thesis/experiments/06_model_success_prediction/data.py": "1d8928da61930c9fbc4d4f5ced6e2403ec35fe27bd52ba8cc148ad2a6fdda976",
+        "thesis/experiments/06_model_success_prediction/provenance.py": "867d90c8b890996434c5134cd3993fb8a765bdd961d384e6e5eb8753ccc75b8c",
+        "thesis/shared/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "thesis/shared/benchmark.py": "ee1598ddbc08c4deeb5075d4708ab5d3c2a1a3dc871bb15448d858ee2080c6aa",
+        "thesis/shared/metrics.py": "5f66d19edf9ff02b23ae67997de167766dbe79978beab67547408db0c50b522b"
+      },
+      "outputs_sha256": {
+        ".cache/arc_e05_fit.npz": "7a55054c14fef490d30e763ae03749f58f6b628128f201beb25833630c322833",
+        "results/arc_e05_fit.json": "2221c5e13408e6517da8bb22ef4910a1dabfda9edd3885236fce0d2a40f53f07"
+      }
+    },
+    "signals": {
+      "script": "compare_e05_arc.py signals",
+      "started_utc": "2026-11-19T13:30:36.146645+00:00",
+      "git": {
+        "commit": "921daf1acddfae8c1e389ddf5622312f8fc9372e",
+        "dirty": false,
+        "dirty_scope": "tracked files only, captured at start; untracked paths are listed separately",
+        "tracked_changes": [],
+        "untracked": [
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2024_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2024_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2025_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2025_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/3407_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/3407_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/42_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/42_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/999_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/999_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/arcc_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/arcc_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/livecodebench_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/livecodebench_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/e06_probabilities.npz",
+          "thesis/experiments/06_model_success_prediction/artifacts/e06_routes.csv.gz",
+          "thesis/experiments/06_model_success_prediction/results/arc_e05_fit.json",
+          "thesis/experiments/06_model_success_prediction/results/arc_e05_run_info.json",
+          "thesis/experiments/06_model_success_prediction/results/features_info.json",
+          "thesis/experiments/06_model_success_prediction/results/training_info.json"
+        ]
+      },
+      "python": "3.12.10",
+      "python_executable": "<LOCAL_WORKSPACE>\\LLMRouterBench\\.venv\\Scripts\\python.exe",
+      "laya_version": "0.3.20",
+      "laya_model_revision": "7b928d828b7b0e022f929d9bd2e44165aa270148",
+      "weights_sha256": "891102d372688fc2a094dac56a384bc537b87c63f21f9f3dac0be2b7cbc8d86c",
+      "fast_path": true,
+      "torch_version": "2.14.0+cu130",
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "finished_utc": "2026-11-19T13:31:29.352303+00:00",
+      "installed_versions": {
+        "laya": "0.3.20",
+        "torch": "2.14.0+cu130",
+        "numpy": "2.5.3",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.9.1",
+        "tokenizers": "0.23.2",
+        "huggingface-hub": "1.33.0"
+      },
+      "loaded_source_sha256": {
+        "thesis/experiments/02_profile_assisted_zero_shot/e02_design.py": "3f90ac33f2e28fe63c0b215ffca6065dd0b9d7eb7d187e9f6354a76e04ebb576",
+        "thesis/experiments/03_benchmark_informed/e03_design.py": "73fba9b0b587d373fcde4e1e1220b6f9ca560d3df0e9a8aa28dce9a259ccc7ae",
+        "thesis/experiments/05_difficulty_routing/bench_inputs.py": "92d7c1d56a94b539ec3894330616827855048de20b6f8ef86ee3499f5b0379ea",
+        "thesis/experiments/05_difficulty_routing/evaluate.py": "ae66acb0de11475ded08bdecc6cfa4862e1166620b815b99cec7793fe49f13cd",
+        "thesis/experiments/05_difficulty_routing/evaluate_secondary.py": "018422eddbbd4082034f7584034ae227160e1eefd915e2475b616e4e99ed1a9f",
+        "thesis/experiments/05_difficulty_routing/input_design.py": "1a08b97549e94b97ae6b41da4964355305d4576c1308210370b0ffc299b84dc8",
+        "thesis/experiments/05_difficulty_routing/knn_baseline.py": "f8a09759045376e9f831ba3de53e28df9e4c3890a8d44084da0cd1424f3ee576",
+        "thesis/experiments/05_difficulty_routing/routing.py": "88c563d990b87cfc22b48fad8788281e58528d30666e235ad26176d9df20d08e",
+        "thesis/experiments/05_difficulty_routing/run.py": "fd3e6358317df6bae4e72cc0045283f7a1f40406972c02645113405581e2946d",
+        "thesis/experiments/06_model_success_prediction/compare_e05_arc.py": "f94fa14a806a2b38c3f1f082a11a39f66aa268a7ff72841d714ffed55b8e9f16",
+        "thesis/experiments/06_model_success_prediction/data.py": "1d8928da61930c9fbc4d4f5ced6e2403ec35fe27bd52ba8cc148ad2a6fdda976",
+        "thesis/experiments/06_model_success_prediction/provenance.py": "867d90c8b890996434c5134cd3993fb8a765bdd961d384e6e5eb8753ccc75b8c",
+        "thesis/shared/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "thesis/shared/benchmark.py": "ee1598ddbc08c4deeb5075d4708ab5d3c2a1a3dc871bb15448d858ee2080c6aa",
+        "thesis/shared/laya_runner.py": "bec1f9f261af8a95586be821c3c866a9d0aca008852c3b68f97a528b048a2a00",
+        "thesis/shared/metrics.py": "5f66d19edf9ff02b23ae67997de167766dbe79978beab67547408db0c50b522b"
+      },
+      "outputs_sha256": {
+        "artifacts/arc_e05_signals.csv": "4045b9cbd5a38db637792da6623502efef8ef3ee542e627d8d1f5accc7c2b993"
+      }
+    },
+    "score": {
+      "script": "compare_e05_arc.py score",
+      "started_utc": "2026-11-19T13:31:30.070088+00:00",
+      "git": {
+        "commit": "921daf1acddfae8c1e389ddf5622312f8fc9372e",
+        "dirty": false,
+        "dirty_scope": "tracked files only, captured at start; untracked paths are listed separately",
+        "tracked_changes": [],
+        "untracked": [
+          "thesis/experiments/06_model_success_prediction/artifacts/arc_e05_signals.csv",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2024_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2024_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2025_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/2025_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/3407_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/3407_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/42_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/42_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/999_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/999_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/arcc_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/arcc_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/livecodebench_A.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/checkpoints/livecodebench_B.pt",
+          "thesis/experiments/06_model_success_prediction/artifacts/e06_probabilities.npz",
+          "thesis/experiments/06_model_success_prediction/artifacts/e06_routes.csv.gz",
+          "thesis/experiments/06_model_success_prediction/results/arc_e05_fit.json",
+          "thesis/experiments/06_model_success_prediction/results/arc_e05_run_info.json",
+          "thesis/experiments/06_model_success_prediction/results/features_info.json",
+          "thesis/experiments/06_model_success_prediction/results/training_info.json"
+        ]
+      },
+      "python": "3.12.10",
+      "python_executable": "<LOCAL_WORKSPACE>\\LLMRouterBench\\.venv\\Scripts\\python.exe",
+      "finished_utc": "2026-11-19T13:31:30.658129+00:00",
+      "installed_versions": {
+        "laya": "0.3.20",
+        "torch": "2.14.0+cu130",
+        "numpy": "2.5.3",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.9.1",
+        "tokenizers": "0.23.2",
+        "huggingface-hub": "1.33.0"
+      },
+      "loaded_source_sha256": {
+        "thesis/experiments/02_profile_assisted_zero_shot/e02_design.py": "3f90ac33f2e28fe63c0b215ffca6065dd0b9d7eb7d187e9f6354a76e04ebb576",
+        "thesis/experiments/03_benchmark_informed/e03_design.py": "73fba9b0b587d373fcde4e1e1220b6f9ca560d3df0e9a8aa28dce9a259ccc7ae",
+        "thesis/experiments/05_difficulty_routing/bench_inputs.py": "92d7c1d56a94b539ec3894330616827855048de20b6f8ef86ee3499f5b0379ea",
+        "thesis/experiments/05_difficulty_routing/evaluate.py": "ae66acb0de11475ded08bdecc6cfa4862e1166620b815b99cec7793fe49f13cd",
+        "thesis/experiments/05_difficulty_routing/evaluate_secondary.py": "018422eddbbd4082034f7584034ae227160e1eefd915e2475b616e4e99ed1a9f",
+        "thesis/experiments/05_difficulty_routing/input_design.py": "1a08b97549e94b97ae6b41da4964355305d4576c1308210370b0ffc299b84dc8",
+        "thesis/experiments/05_difficulty_routing/knn_baseline.py": "f8a09759045376e9f831ba3de53e28df9e4c3890a8d44084da0cd1424f3ee576",
+        "thesis/experiments/05_difficulty_routing/routing.py": "88c563d990b87cfc22b48fad8788281e58528d30666e235ad26176d9df20d08e",
+        "thesis/experiments/05_difficulty_routing/run.py": "fd3e6358317df6bae4e72cc0045283f7a1f40406972c02645113405581e2946d",
+        "thesis/experiments/06_model_success_prediction/compare_e05_arc.py": "f94fa14a806a2b38c3f1f082a11a39f66aa268a7ff72841d714ffed55b8e9f16",
+        "thesis/experiments/06_model_success_prediction/data.py": "1d8928da61930c9fbc4d4f5ced6e2403ec35fe27bd52ba8cc148ad2a6fdda976",
+        "thesis/experiments/06_model_success_prediction/provenance.py": "867d90c8b890996434c5134cd3993fb8a765bdd961d384e6e5eb8753ccc75b8c",
+        "thesis/shared/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "thesis/shared/benchmark.py": "ee1598ddbc08c4deeb5075d4708ab5d3c2a1a3dc871bb15448d858ee2080c6aa",
+        "thesis/shared/laya_runner.py": "bec1f9f261af8a95586be821c3c866a9d0aca008852c3b68f97a528b048a2a00",
+        "thesis/shared/metrics.py": "5f66d19edf9ff02b23ae67997de167766dbe79978beab67547408db0c50b522b"
+      },
+      "outputs_sha256": {
+        "artifacts/arc_e05_hybrid.csv": "65f8181b0b10a31feeb19b82d1e3e271cfbcc260586e438758655946e91ad4cb",
+        "results/arc_e05_summary.json": "318d2e58b39643a8b141ea088109a13bd0ecc5f19e17d32e14373912b21ea83f"
+      }
+    }
+  }
+}

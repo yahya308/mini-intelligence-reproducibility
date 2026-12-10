@@ -1,0 +1,21 @@
+# E07 on a Linux CUDA GPU box (see CLOUD.md). Versions are those of the local .venv that ran E06 and the E07 pilot
+# (Python 3.12.10; `pip freeze`, 19.11.2026; E06 results/env_new_pip_freeze.txt).
+#
+# Install PyTorch FIRST, as the CUDA build that matches the box's driver, e.g.
+#   pip install torch==2.14.0 --index-url https://download.pytorch.org/whl/cu130   # the local build (+cu130)
+# If the driver is too old for CUDA 13.0, use the same torch version from the newest CUDA index the driver supports.
+# Then: pip install -r requirements-cloud.txt
+torch==2.14.0
+transformers==5.17.0
+tokenizers==0.23.2
+safetensors==0.8.0
+huggingface_hub==1.33.0
+numpy==2.5.3
+pandas==2.2.3
+scikit-learn==1.9.1
+scipy==1.18.1
+PyYAML==6.0.3
+# Laya, pinned to the GitHub commit E06/E07 use (version 0.4.37) and its runtime dependencies
+vegaml==0.16.5
+cryptography==50.0.2
+laya @ git+https://github.com/NandhaKishorM/laya.git@d1282e791d71e92f24f816ff3836e4fd1c2ded4a

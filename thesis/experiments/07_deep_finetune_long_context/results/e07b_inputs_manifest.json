@@ -1,0 +1,413 @@
+{
+  "written_utc": "2026-11-20T08:08:39.808800+00:00",
+  "git": {
+    "commit": "51068b89866a76c0fbaff2a87c2f539c37651bd8",
+    "dirty": false,
+    "dirty_scope": "tracked files only, captured at start; untracked paths are listed separately",
+    "tracked_changes": [],
+    "untracked": []
+  },
+  "source": "Modal Volume e07-runs:/l40s_full_bf16_gc2048/.cache/runs/<arm>/<split>.npz, downloaded to %TEMP%/e07_cache_runs/<arm>/<split>.npz (20 Kas\u0131m 2026)",
+  "local_copy": ".cache/runs/<arm>/<split>.npz (gitignored)",
+  "files": [
+    {
+      "arm": "F423",
+      "split_id": "42",
+      "path": ".cache/runs/F423/42.npz",
+      "sha256": "e571d7f2f7d693516ea24cb46b494ba2d14ec584f81a1e1a6d4e7349b00810a8",
+      "bytes": 337932,
+      "run_record": "results/runs/F423/42.json",
+      "run_hash": "ad8832edbbe7d1b6e8f2bd699592e77982187de149a201ad721e94aa0347d801",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "F423",
+      "split_id": "999",
+      "path": ".cache/runs/F423/999.npz",
+      "sha256": "93ca185dce3e8df12e206ef18c3952a6f3c4803e2981ec664b544db7be596fbd",
+      "bytes": 339027,
+      "run_record": "results/runs/F423/999.json",
+      "run_hash": "bb66f792fa4ec259cae39000dcc1b0163e9078800c4d565eca3fddc5f0198149",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "F423",
+      "split_id": "2024",
+      "path": ".cache/runs/F423/2024.npz",
+      "sha256": "4d7a8858dab830573a191224bd900c804199bde43dd3479bbf1ec9aeb17afe56",
+      "bytes": 338576,
+      "run_record": "results/runs/F423/2024.json",
+      "run_hash": "f05342042708b32f8362e8ed1fcbb6aa8e030398cce1a08ce6192567f13e1883",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "F423",
+      "split_id": "2025",
+      "path": ".cache/runs/F423/2025.npz",
+      "sha256": "4c950f3a059ddeccbbca438e1cc693965e30f2abb12b73f7e05408acba8bc9f1",
+      "bytes": 337910,
+      "run_record": "results/runs/F423/2025.json",
+      "run_hash": "7258fb761e91641bbc017d3a11eb2d26f8f1b5d54264ffe6197b3e7c614b5267",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "F423",
+      "split_id": "3407",
+      "path": ".cache/runs/F423/3407.npz",
+      "sha256": "678f88603600527cda19e254f843659ca96c63b4a53bc3b6dff7efce42d5188a",
+      "bytes": 338401,
+      "run_record": "results/runs/F423/3407.json",
+      "run_hash": "c8877352d069a0918eb7882baab41454279487f83ad96839584f95c53fc8e2ff",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "F423",
+      "split_id": "livecodebench",
+      "path": ".cache/runs/F423/livecodebench.npz",
+      "sha256": "4afe07cc93beb4cad428d66cb0c2961956cb3aa7f6e306825e5bf33d47cbcb5f",
+      "bytes": 190873,
+      "run_record": "results/runs/F423/livecodebench.json",
+      "run_hash": "ac851aff775e08a82b0e4654eba5a5fa5877be8cbc62d64fe5d8bfbb6747d290",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "F423",
+      "split_id": "arcc",
+      "path": ".cache/runs/F423/arcc.npz",
+      "sha256": "26afd36459be8b15d375e0ac3d941f296bf8a013a8f2d2620a264338e40b1d42",
+      "bytes": 209739,
+      "run_record": "results/runs/F423/arcc.json",
+      "run_hash": "278dd79c0a432f42cef97396918edcc547d9870bd2e95d2b4be495ab049edaa9",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "42",
+      "path": ".cache/runs/Ffull/42.npz",
+      "sha256": "026167ed05ed89699145b352630ae43ea0cf4776eb5e48dde4336b5494836b42",
+      "bytes": 337485,
+      "run_record": "results/runs/Ffull/42.json",
+      "run_hash": "edfebfe7b7801ad8aeb6d9a62a8f9cc11ae7c0574336de9a03db391e004f3e70",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "999",
+      "path": ".cache/runs/Ffull/999.npz",
+      "sha256": "e1d970c578cce099f1f2322b01ba66d54d0f65fef94501c990732727d008835d",
+      "bytes": 339262,
+      "run_record": "results/runs/Ffull/999.json",
+      "run_hash": "672f240a292b6a7f02a9c5a886f8687a76b185b5e2dc42d8831f1c7b5422eeda",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "2024",
+      "path": ".cache/runs/Ffull/2024.npz",
+      "sha256": "57bad2d28f37d0064b08dc999d4752fcc5196d3a5215d4cc17799e9e55ce2e44",
+      "bytes": 338130,
+      "run_record": "results/runs/Ffull/2024.json",
+      "run_hash": "a7722a7f7a04587c57d1ef4650ade6fdf2935891b81deb6ec62669526e7d5547",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "2025",
+      "path": ".cache/runs/Ffull/2025.npz",
+      "sha256": "da5ded5aedd70f24df0485eb3cde688339b3308a9082be3b00da4bf9216be241",
+      "bytes": 337781,
+      "run_record": "results/runs/Ffull/2025.json",
+      "run_hash": "1241ebefa84ec1bf6e9cfcbe201aeb20ccc0b458c8fd74a4e5d903142e4f30e9",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "3407",
+      "path": ".cache/runs/Ffull/3407.npz",
+      "sha256": "7b206eb35c519f6b7f67888e01d49f41139a2196ac1d82c625da60092ca9a1c0",
+      "bytes": 339450,
+      "run_record": "results/runs/Ffull/3407.json",
+      "run_hash": "47ef354bc2b8988f25ea10df3f4195d5865e163ffdd704efd9f879cf0609f8db",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "livecodebench",
+      "path": ".cache/runs/Ffull/livecodebench.npz",
+      "sha256": "af93c0b48941b0d18009a79508bf1f9683203f49a33626ab70742d2223e7ffd8",
+      "bytes": 190723,
+      "run_record": "results/runs/Ffull/livecodebench.json",
+      "run_hash": "ad8ec9afe474f7dd045339e148e209f55893b3336bd1508e986408268d99fd95",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Ffull",
+      "split_id": "arcc",
+      "path": ".cache/runs/Ffull/arcc.npz",
+      "sha256": "a0d1a5c7231acebbe3cab23f9dce1a43e5bce03292cba8a2ed5b99adab7c0d45",
+      "bytes": 209505,
+      "run_record": "results/runs/Ffull/arcc.json",
+      "run_hash": "7e7e66a66320b8c65e5fa95e9c2dfcb8e51afd0e80000d87d828f2ef66ae9e25",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "D423",
+      "split_id": "42",
+      "path": ".cache/runs/D423/42.npz",
+      "sha256": "b2ec3e6ecd3bf2cbc27a5078685b5b9f4f9da92a031f3c7c03870f8ae43bfd29",
+      "bytes": 338995,
+      "run_record": "results/runs/D423/42.json",
+      "run_hash": "c4f94e75c652206dae4186e2cce022d7778e5dd8491ff69887332fc1abb1abb8",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "D423",
+      "split_id": "999",
+      "path": ".cache/runs/D423/999.npz",
+      "sha256": "0dc0f709a961ebe264e37d96fd6961198b956fb1ae24633b7860657e3eba3d32",
+      "bytes": 339199,
+      "run_record": "results/runs/D423/999.json",
+      "run_hash": "aadccf9af770f414f5af94d232e6cb4167268334034377dfc3c11bab7a0c9d9e",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "D423",
+      "split_id": "2024",
+      "path": ".cache/runs/D423/2024.npz",
+      "sha256": "c1ab94b00489c5ff7dc0d755968219c19845cac0de092abdf0197966c8c815b5",
+      "bytes": 341237,
+      "run_record": "results/runs/D423/2024.json",
+      "run_hash": "eea5435802a84b336773efabe3a74b884e1187ed433a5235f050daa0c8d24cc5",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "D423",
+      "split_id": "2025",
+      "path": ".cache/runs/D423/2025.npz",
+      "sha256": "9b846bc4756823817d808f1080c697b9a2763016dd9eff4616559785b004fde6",
+      "bytes": 339482,
+      "run_record": "results/runs/D423/2025.json",
+      "run_hash": "d1f539e32ab29fa5b28d85c0d7685cdfb030998c3634697c319007eee0e4c431",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "D423",
+      "split_id": "3407",
+      "path": ".cache/runs/D423/3407.npz",
+      "sha256": "072a99aa8059130d2b8c3bee10381e2dcba92a5d4ab19c331875353b39bf8f55",
+      "bytes": 336318,
+      "run_record": "results/runs/D423/3407.json",
+      "run_hash": "c9759b7bd56b8355d0a8c9427f0bf8bff9427d44c83612719b3271634d5121e5",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "D423",
+      "split_id": "livecodebench",
+      "path": ".cache/runs/D423/livecodebench.npz",
+      "sha256": "3d97690d7ca542103e39064ae4329a6bb7f5a060e5ae5ce9e6e9fdb46647f38b",
+      "bytes": 190281,
+      "run_record": "results/runs/D423/livecodebench.json",
+      "run_hash": "c00337c37b34557b08ea6eaee68ceae725c0f4abea6800d8cd22a19c089b8dd7",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "D423",
+      "split_id": "arcc",
+      "path": ".cache/runs/D423/arcc.npz",
+      "sha256": "729f5639d7ff20cb079906d2529cef20d9da1101e9510ba4a894efff71e6a4ee",
+      "bytes": 208872,
+      "run_record": "results/runs/D423/arcc.json",
+      "run_hash": "f4c604823b36f39da5e9b44705e1f33d7bd7d752d083d73d81cdda5cb387eb09",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "42",
+      "path": ".cache/runs/Dfull/42.npz",
+      "sha256": "3c41a020771794026226934c0c68084afdbcc6764496c97074d6ab8de21499eb",
+      "bytes": 337872,
+      "run_record": "results/runs/Dfull/42.json",
+      "run_hash": "392bb70a889f13df5b54e74c6e71e25a74190d40ee863e728ab91164ce06a4f4",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "999",
+      "path": ".cache/runs/Dfull/999.npz",
+      "sha256": "a125c2277681bd9de54b53a83fff653decf39929a89321b742328e4e7a966c74",
+      "bytes": 340511,
+      "run_record": "results/runs/Dfull/999.json",
+      "run_hash": "d514145513ef03c9fc9cc769be54bd899d1053c5c8beaec8b5985df95ff1433a",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "2024",
+      "path": ".cache/runs/Dfull/2024.npz",
+      "sha256": "b066f9e2eb83537a2b6ecaee8ce3cf301aaca139201c7f534e637028323a7459",
+      "bytes": 336548,
+      "run_record": "results/runs/Dfull/2024.json",
+      "run_hash": "842d39b3670731b325b2218bd581db5ddc46746f65bdad2359847ca3c90ae286",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "2025",
+      "path": ".cache/runs/Dfull/2025.npz",
+      "sha256": "bfaa64a549d789fa2e9fac0dc9bbbe281313b3c25caa6642e6ed5aa3ff95d21d",
+      "bytes": 337287,
+      "run_record": "results/runs/Dfull/2025.json",
+      "run_hash": "41ff1bc25fec981f66e37368a6439d371011f410bf6307f7358d3754c85c61ce",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "3407",
+      "path": ".cache/runs/Dfull/3407.npz",
+      "sha256": "cbfe46154c8de98cda6c34b268c0690e4aedde7ccfcec46e583b4f99f27568bb",
+      "bytes": 335193,
+      "run_record": "results/runs/Dfull/3407.json",
+      "run_hash": "b6bec8fff789bb1f63ae0e55f8bf030b6d36ac85ad2c4231a0f3055428603310",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "livecodebench",
+      "path": ".cache/runs/Dfull/livecodebench.npz",
+      "sha256": "92c700f63e79952ab95953a01fbe1c299fb6f238180cbd5ed722dc7f48ab697c",
+      "bytes": 190723,
+      "run_record": "results/runs/Dfull/livecodebench.json",
+      "run_hash": "0a6a142fbe2eee0bd04f66754d97c9fe90f66de366d4b4341b4300d8831368d3",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    },
+    {
+      "arm": "Dfull",
+      "split_id": "arcc",
+      "path": ".cache/runs/Dfull/arcc.npz",
+      "sha256": "191f76a75c879a1c1614ac17e2deb91ba74da1a74caef577ad1180e256e684c2",
+      "bytes": 207336,
+      "run_record": "results/runs/Dfull/arcc.json",
+      "run_hash": "e3af3aca70229c4ac06e41c70b66ee29fd1d50bfce76c5218d63919b109b1892",
+      "equals_run_record_sha256": true,
+      "copied_now": true
+    }
+  ],
+  "probs_D423_npz": {
+    "path": "artifacts/probs_D423.npz",
+    "sha256": "93110bfbca9c735ccf371a02b5038f9874d5bb2c743f83e0e3bc883f0c01e4e8"
+  },
+  "d423_checks": {
+    "42": {
+      "valid_rows_equal_inner_partition": true,
+      "test_rows_equal_split": true,
+      "valid_index_sha256_equal_record": true,
+      "test_index_sha256_equal_record": true,
+      "fit_index_sha256_equal_record": true,
+      "counts_equal_record": true,
+      "shapes": true,
+      "test_probabilities_equal_probs_D423": true,
+      "probs_D423_rows_in_test_order": true,
+      "pool_excludes_target_dataset": null
+    },
+    "999": {
+      "valid_rows_equal_inner_partition": true,
+      "test_rows_equal_split": true,
+      "valid_index_sha256_equal_record": true,
+      "test_index_sha256_equal_record": true,
+      "fit_index_sha256_equal_record": true,
+      "counts_equal_record": true,
+      "shapes": true,
+      "test_probabilities_equal_probs_D423": true,
+      "probs_D423_rows_in_test_order": true,
+      "pool_excludes_target_dataset": null
+    },
+    "2024": {
+      "valid_rows_equal_inner_partition": true,
+      "test_rows_equal_split": true,
+      "valid_index_sha256_equal_record": true,
+      "test_index_sha256_equal_record": true,
+      "fit_index_sha256_equal_record": true,
+      "counts_equal_record": true,
+      "shapes": true,
+      "test_probabilities_equal_probs_D423": true,
+      "probs_D423_rows_in_test_order": true,
+      "pool_excludes_target_dataset": null
+    },
+    "2025": {
+      "valid_rows_equal_inner_partition": true,
+      "test_rows_equal_split": true,
+      "valid_index_sha256_equal_record": true,
+      "test_index_sha256_equal_record": true,
+      "fit_index_sha256_equal_record": true,
+      "counts_equal_record": true,
+      "shapes": true,
+      "test_probabilities_equal_probs_D423": true,
+      "probs_D423_rows_in_test_order": true,
+      "pool_excludes_target_dataset": null
+    },
+    "3407": {
+      "valid_rows_equal_inner_partition": true,
+      "test_rows_equal_split": true,
+      "valid_index_sha256_equal_record": true,
+      "test_index_sha256_equal_record": true,
+      "fit_index_sha256_equal_record": true,
+      "counts_equal_record": true,
+      "shapes": true,
+      "test_probabilities_equal_probs_D423": true,
+      "probs_D423_rows_in_test_order": true,
+      "pool_excludes_target_dataset": null
+    },
+    "livecodebench": {
+      "valid_rows_equal_inner_partition": true,
+      "test_rows_equal_split": true,
+      "valid_index_sha256_equal_record": true,
+      "test_index_sha256_equal_record": true,
+      "fit_index_sha256_equal_record": true,
+      "counts_equal_record": true,
+      "shapes": true,
+      "test_probabilities_equal_probs_D423": true,
+      "probs_D423_rows_in_test_order": true,
+      "pool_excludes_target_dataset": true
+    },
+    "arcc": {
+      "valid_rows_equal_inner_partition": true,
+      "test_rows_equal_split": true,
+      "valid_index_sha256_equal_record": true,
+      "test_index_sha256_equal_record": true,
+      "fit_index_sha256_equal_record": true,
+      "counts_equal_record": true,
+      "shapes": true,
+      "test_probabilities_equal_probs_D423": true,
+      "probs_D423_rows_in_test_order": true,
+      "pool_excludes_target_dataset": true
+    }
+  },
+  "note": "SHA-256 of every file equals outputs.sha256 of its run record; D423's test part equals artifacts/probs_D423.npz bit for bit; validation/test rows equal E06 inner_partition / build_splits (index hashes and counts as in results/runs/D423/<split>.json)"
+}

@@ -1,0 +1,385 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-ym8ICs00yo9sAE3S8fgoBD
+✓ Created objects.
+├── ✓ Uploaded <LOCAL_APPDATA>\Temp\e07_modal\modal_e07.py
+├── ✓ Created Function download_model.
+├── ✓ Created Function run_stage.
+├── ✓ Created Function plan_remote.
+└── ✓ Created Function bench_gpu.
+/usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+/usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+/usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+/usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+423 {
+ "train_seconds": 120.036610702,
+ "rows": 13138,
+ "steps": 822,
+ "micro_batches": 2411,
+ "checkpointed_micro_batches": 0,
+ "padded_tokens": 3914350,
+ "real_tokens": 3896660,
+ "train_samples_per_s": 109.449941340114,
+ "train_padded_tokens_per_s": 32609.634486579023,
+ "steps_per_s": 6.84791077649366,
+ "epoch_fraction_measured": 1.924981684981685,
+ "est_epoch_train_s_by_tokens": 62.32228701724412,
+ "est_epoch_train_s_by_samples": 62.357274169671946,
+ "peak_allocated_gib": 9.067072868347168,
+ "peak_reserved_gib": 9.791015625,
+ "eval_valid_seconds": 3.030817190999983,
+ "eval_samples_per_s": 397.91248498300035,
+ "eval_padded_tokens_per_s": 116783.68495831922,
+ "restore_pretrained_s": 0.44373345375061035,
+ "trainable_state_copy_s": 0.6280846550000092,
+ "worst_case": {
+  "configured": {
+   "seconds": 2.1319146720000006,
+   "micro_batches": 4,
+   "checkpointed": 0,
+   "padded_tokens": 6800
+  },
+  "gc_on_all": {
+   "seconds": 0.38598247799999896,
+   "micro_batches": 4,
+   "checkpointed": 4,
+   "padded_tokens": 6800
+  },
+  "configured_again": {
+   "seconds": 0.2187442670000017,
+   "micro_batches": 4,
+   "checkpointed": 0,
+   "padded_tokens": 6800
+  },
+  "peak_allocated_gib": 8.657190799713135,
+  "peak_reserved_gib": 9.4921875,
+  "longest_input_tokens": 425
+ }
+}
+423 {
+ "train_seconds": 120.10968123200001,
+ "rows": 8185,
+ "steps": 512,
+ "micro_batches": 1500,
+ "checkpointed_micro_batches": 0,
+ "padded_tokens": 2440002,
+ "real_tokens": 2429039,
+ "train_samples_per_s": 68.14604714660858,
+ "train_padded_tokens_per_s": 20314.782080613222,
+ "steps_per_s": 4.262770450710273,
+ "epoch_fraction_measured": 1.1992673992673992,
+ "est_epoch_train_s_by_tokens": 100.04079748113413,
+ "est_epoch_train_s_by_samples": 100.15254421605376,
+ "peak_allocated_gib": 9.067072868347168,
+ "peak_reserved_gib": 9.791015625,
+ "eval_valid_seconds": 4.4214610929999765,
+ "eval_samples_per_s": 272.7605139191047,
+ "eval_padded_tokens_per_s": 80052.72296987323,
+ "restore_pretrained_s": 0.3009355068206787,
+ "trainable_state_copy_s": 0.6399982780000073,
+ "worst_case": {
+  "configured": {
+   "seconds": 2.1409322390000014,
+   "micro_batches": 4,
+   "checkpointed": 0,
+   "padded_tokens": 6800
+  },
+  "gc_on_all": {
+   "seconds": 0.5617970780000014,
+   "micro_batches": 4,
+   "checkpointed": 4,
+   "padded_tokens": 6800
+  },
+  "configured_again": {
+   "seconds": 0.3245245160000003,
+   "micro_batches": 4,
+   "checkpointed": 0,
+   "padded_tokens": 6800
+  },
+  "peak_allocated_gib": 8.657190799713135,
+  "peak_reserved_gib": 9.4921875,
+  "longest_input_tokens": 425
+ }
+}
+423 {
+ "train_seconds": 120.235710452,
+ "rows": 7417,
+ "steps": 464,
+ "micro_batches": 1359,
+ "checkpointed_micro_batches": 0,
+ "padded_tokens": 2211110,
+ "real_tokens": 2201053,
+ "train_samples_per_s": 61.68716408891669,
+ "train_padded_tokens_per_s": 18389.794443662475,
+ "steps_per_s": 3.8590864415878854,
+ "epoch_fraction_measured": 1.0867399267399267,
+ "est_epoch_train_s_by_tokens": 110.51276327345667,
+ "est_epoch_train_s_by_samples": 110.63890034176892,
+ "peak_allocated_gib": 9.066841125488281,
+ "peak_reserved_gib": 9.732421875,
+ "eval_valid_seconds": 5.304434765999986,
+ "eval_samples_per_s": 227.35692928681843,
+ "eval_padded_tokens_per_s": 66727.18500917859,
+ "restore_pretrained_s": 0.492861270904541,
+ "trainable_state_copy_s": 0.5319162650000067,
+ "worst_case": {
+  "configured": {
+   "seconds": 3.3184729379999993,
+   "micro_batches": 4,
+   "checkpointed": 0,
+   "padded_tokens": 6800
+  },
+  "gc_on_all": {
+   "seconds": 0.5955848989999986,
+   "micro_batches": 4,
+   "checkpointed": 4,
+   "padded_tokens": 6800
+  },
+  "configured_again": {
+   "seconds": 0.3632956159999985,
+   "micro_batches": 4,
+   "checkpointed": 0,
+   "padded_tokens": 6800
+  },
+  "peak_allocated_gib": 8.6505708694458,
+  "peak_reserved_gib": 9.5703125,
+  "longest_input_tokens": 425
+ }
+}
+423 {
+ "train_seconds": 120.746395089,
+ "rows": 3417,
+ "steps": 214,
+ "micro_batches": 624,
+ "checkpointed_micro_batches": 0,
+ "padded_tokens": 1015948,
+ "real_tokens": 1011158,
+ "train_samples_per_s": 28.298981493247815,
+ "train_padded_tokens_per_s": 8413.899224495795,
+ "steps_per_s": 1.7723096399048968,
+ "epoch_fraction_measured": 0.5006593406593407,
+ "est_epoch_train_s_by_tokens": 241.54163792255147,
+ "est_epoch_train_s_by_samples": 241.17475753070676,
+ "peak_allocated_gib": 9.0667405128479,
+ "peak_reserved_gib": 9.76171875,
+ "eval_valid_seconds": 11.79735684900001,
+ "eval_samples_per_s": 102.22628809454257,
+ "eval_padded_tokens_per_s": 30002.48314350194,
+ "restore_pretrained_s": 0.5749258995056152,
+ "trainable_state_copy_s": 0.6108704199999977,
+ "worst_case": {
+  "configured": {
+   "seconds": 4.477185748000004,
+   "micro_batches": 4,
+   "checkpointed": 0,
+   "padded_tokens": 6800
+  },
+  "gc_on_all": {
+   "seconds": 0.9742199229999997,
+   "micro_batches": 4,
+   "checkpointed": 4,
+   "padded_tokens": 6800
+  },
+  "configured_again": {
+   "seconds": 0.7490178249999957,
+   "micro_batches": 4,
+   "checkpointed": 0,
+   "padded_tokens": 6800
+  },
+  "peak_allocated_gib": 8.651739120483398,
+  "peak_reserved_gib": 9.50390625,
+  "longest_input_tokens": 425
+ }
+}
+full {
+ "train_seconds": 120.77383691200001,
+ "rows": 5673,
+ "steps": 355,
+ "micro_batches": 1705,
+ "checkpointed_micro_batches": 0,
+ "padded_tokens": 2610275,
+ "real_tokens": 2599729,
+ "train_samples_per_s": 46.97209383298424,
+ "train_padded_tokens_per_s": 21612.917720763784,
+ "steps_per_s": 2.939378337865222,
+ "epoch_fraction_measured": 0.8312087912087912,
+ "est_epoch_train_s_by_tokens": 141.0028039422113,
+ "est_epoch_train_s_by_samples": 145.2990370041248,
+ "peak_allocated_gib": 10.006898403167725,
+ "peak_reserved_gib": 11.583984375,
+ "eval_valid_seconds": 4.344769472000053,
+ "eval_samples_per_s": 277.57514127552435,
+ "eval_padded_tokens_per_s": 123780.10006418897,
+ "restore_pretrained_s": 0.469083309173584,
+ "trainable_state_copy_s": 0.4479208509999921,
+ "worst_case": {
+  "configured": {
+   "seconds": 3.879848737000003,
+   "micro_batches": 16,
+   "checkpointed": 0,
+   "padded_tokens": 40553
+  },
+  "gc_on_all": {
+   "seconds": 4.065479826000001,
+   "micro_batches": 16,
+   "checkpointed": 16,
+   "padded_tokens": 40553
+  },
+  "configured_again": {
+   "seconds": 3.6975452789999963,
+   "micro_batches": 16,
+   "checkpointed": 0,
+   "padded_tokens": 40553
+  },
+  "peak_allocated_gib": 10.021719932556152,
+  "peak_reserved_gib": 11.447265625,
+  "longest_input_tokens": 2602
+ }
+}
+full {
+ "train_seconds": 120.11237548900002,
+ "rows": 4105,
+ "steps": 257,
+ "micro_batches": 1291,
+ "checkpointed_micro_batches": 0,
+ "padded_tokens": 1947373,
+ "real_tokens": 1939637,
+ "train_samples_per_s": 34.17632848645091,
+ "train_padded_tokens_per_s": 16212.92553803785,
+ "steps_per_s": 2.139662952744917,
+ "epoch_fraction_measured": 0.6014652014652014,
+ "est_epoch_train_s_by_tokens": 187.96619973675755,
+ "est_epoch_train_s_by_samples": 199.69962550850795,
+ "peak_allocated_gib": 10.006898403167725,
+ "peak_reserved_gib": 11.583984375,
+ "eval_valid_seconds": 6.860525590000009,
+ "eval_samples_per_s": 175.7882809675517,
+ "eval_padded_tokens_per_s": 78389.91239736769,
+ "restore_pretrained_s": 0.28619384765625,
+ "trainable_state_copy_s": 0.5425173970000401,
+ "worst_case": {
+  "configured": {
+   "seconds": 3.7051690699999824,
+   "micro_batches": 16,
+   "checkpointed": 0,
+   "padded_tokens": 40553
+  },
+  "gc_on_all": {
+   "seconds": 4.219436637000001,
+   "micro_batches": 16,
+   "checkpointed": 16,
+   "padded_tokens": 40553
+  },
+  "configured_again": {
+   "seconds": 3.6511275659999853,
+   "micro_batches": 16,
+   "checkpointed": 0,
+   "padded_tokens": 40553
+  },
+  "peak_allocated_gib": 10.021719932556152,
+  "peak_reserved_gib": 11.447265625,
+  "longest_input_tokens": 2602
+ }
+}
+full {
+ "train_seconds": 122.08561204799997,
+ "rows": 3545,
+ "steps": 222,
+ "micro_batches": 1080,
+ "checkpointed_micro_batches": 0,
+ "padded_tokens": 1628205,
+ "real_tokens": 1621587,
+ "train_samples_per_s": 29.037000679541375,
+ "train_padded_tokens_per_s": 13336.583833972543,
+ "steps_per_s": 1.8183960933309409,
+ "epoch_fraction_measured": 0.5194139194139195,
+ "est_epoch_train_s_by_tokens": 228.5054432183067,
+ "est_epoch_train_s_by_samples": 235.04493715870234,
+ "peak_allocated_gib": 9.984667301177979,
+ "peak_reserved_gib": 11.71875,
+ "eval_valid_seconds": 7.716945285000008,
+ "eval_samples_per_s": 156.27945455881235,
+ "eval_padded_tokens_per_s": 69690.269936908,
+ "restore_pretrained_s": 0.6881866455078125,
+ "trainable_state_copy_s": 0.4882104389999995,
+ "worst_case": {
+  "configured": {
+   "seconds": 5.3297306320000075,
+   "micro_batches": 16,
+   "checkpointed": 0,
+   "padded_tokens": 40553
+  },
+  "gc_on_all": {
+   "seconds": 5.8889637199999925,
+   "micro_batches": 16,
+   "checkpointed": 16,
+   "padded_tokens": 40553
+  },
+  "configured_again": {
+   "seconds": 5.280115931000012,
+   "micro_batches": 16,
+   "checkpointed": 0,
+   "padded_tokens": 40553
+  },
+  "peak_allocated_gib": 9.994434356689453,
+  "peak_reserved_gib": 11.583984375,
+  "longest_input_tokens": 2602
+ }
+}
+A100-40GB: FAILED Deserialization failed because the 'torch' module is not available in the local environment.
+L40S: FAILED Deserialization failed because the 'torch' module is not available in the local environment.
+H100!: FAILED Deserialization failed because the 'torch' module is not available in the local environment.
+full {
+ "train_seconds": 123.062210454,
+ "rows": 1833,
+ "steps": 115,
+ "micro_batches": 614,
+ "checkpointed_micro_batches": 0,
+ "padded_tokens": 928553,
+ "real_tokens": 925303,
+ "train_samples_per_s": 14.894905537920316,
+ "train_padded_tokens_per_s": 7545.395101992648,
+ "steps_per_s": 0.9344867085983832,
+ "epoch_fraction_measured": 0.26857142857142857,
+ "est_epoch_train_s_by_tokens": 403.88633846293834,
+ "est_epoch_train_s_by_samples": 458.2103580734043,
+ "peak_allocated_gib": 9.914170265197754,
+ "peak_reserved_gib": 11.880859375,
+ "eval_valid_seconds": 20.945223174999967,
+ "eval_samples_per_s": 57.578761034137415,
+ "eval_padded_tokens_per_s": 25676.307934589524,
+ "restore_pretrained_s": 0.9165754318237305,
+ "trainable_state_copy_s": 0.45786194400000113,
+ "worst_case": {
+  "configured": {
+   "seconds": 7.1621468419999985,
+   "micro_batches": 16,
+   "checkpointed": 0,
+   "padded_tokens": 40553
+  },
+  "gc_on_all": {
+   "seconds": 8.539741415999998,
+   "micro_batches": 16,
+   "checkpointed": 16,
+   "padded_tokens": 40553
+  },
+  "configured_again": {
+   "seconds": 7.135995829999985,
+   "micro_batches": 16,
+   "checkpointed": 0,
+   "padded_tokens": 40553
+  },
+  "peak_allocated_gib": 9.978903770446777,
+  "peak_reserved_gib": 11.74609375,
+  "longest_input_tokens": 2602
+ }
+}
+L4: FAILED Deserialization failed because the 'torch' module is not available in the local environment.
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-ym8ICs00yo9sAE3S8fgoBD
+exit 0

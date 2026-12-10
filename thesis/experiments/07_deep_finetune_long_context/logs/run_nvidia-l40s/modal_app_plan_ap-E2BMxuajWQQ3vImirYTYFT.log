@@ -1,0 +1,57 @@
+2026-11-20 07:35:46+03:00 launching frozen on L40S
+2026-11-20 07:35:46+03:00 launching lr on L40S
+2026-11-20 07:36:04+03:00 [frozen] 12653 rows from export, GPU NVIDIA L40S, amp bf16
+2026-11-20 07:36:06+03:00 /usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+2026-11-20 07:36:06+03:00   return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+2026-11-20 07:36:07+03:00 [frozen] extracting view 423 for 12653 rows
+2026-11-20 07:36:07+03:00 [lr] 12653 rows from export, GPU NVIDIA L40S, amp bf16
+2026-11-20 07:36:10+03:00 /usr/local/lib/python3.12/site-packages/laya/agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+2026-11-20 07:36:10+03:00   return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+2026-11-20 07:36:11+03:00 [lr] full lr 1e-05: fit 6825, validation 1206
+2026-11-20 07:36:13+03:00   encoded 2048/12639 unique inputs in 5.7s
+2026-11-20 07:36:17+03:00   encoded 4096/12639 unique inputs in 9.8s
+2026-11-20 07:36:22+03:00   encoded 6144/12639 unique inputs in 14.8s
+2026-11-20 07:36:28+03:00   encoded 8192/12639 unique inputs in 21.3s
+2026-11-20 07:36:36+03:00   encoded 10240/12639 unique inputs in 29.5s
+2026-11-20 07:36:45+03:00   encoded 12288/12639 unique inputs in 37.7s
+2026-11-20 07:36:47+03:00 [frozen] extracting view full for 12653 rows
+2026-11-20 07:36:51+03:00   encoded 2048/12639 unique inputs in 4.1s
+2026-11-20 07:36:56+03:00   encoded 4096/12639 unique inputs in 8.3s
+2026-11-20 07:37:01+03:00   encoded 6144/12639 unique inputs in 13.4s
+2026-11-20 07:37:07+03:00   encoded 8192/12639 unique inputs in 20.0s
+2026-11-20 07:37:17+03:00   encoded 10240/12639 unique inputs in 30.1s
+2026-11-20 07:37:39+03:00   encoded 12288/12639 unique inputs in 51.5s
+2026-11-20 07:37:49+03:00 [F423] 42: epoch 13, val BCE 0.5750, threshold 0.025, vs E06-A: 0.13503913581371307
+2026-11-20 07:37:53+03:00 [F423] 999: epoch 14, val BCE 0.5649, threshold 0.01, vs E06-A: 0.24312570691108704
+2026-11-20 07:37:55+03:00 [F423] 2024: epoch 8, val BCE 0.5732, threshold 0.1, vs E06-A: 0.09364688396453857
+2026-11-20 07:37:56+03:00 [modal-client] 2026-11-20T04:37:56+0000 Received a cancellation signal while processing input ('in-01M7VKTA7HQCNWV2X71JYFHGC8:1795149342961-0',)
+2026-11-20 07:37:56+03:00 [modal-client] 2026-11-20T04:37:56+0000 Successfully canceled input ('in-01M7VKTA7HQCNWV2X71JYFHGC8:1795149342961-0',)
+2026-11-20 07:37:56+03:00 [F423] 2025: epoch 14, val BCE 0.5709, threshold 0.1, vs E06-A: 0.3531293570995331
+2026-11-20 07:37:57+03:00 [F423] 3407: epoch 13, val BCE 0.5791, threshold 0.01, vs E06-A: 0.2670643925666809
+2026-11-20 07:37:58+03:00 [F423] livecodebench: epoch 12, val BCE 0.5778, threshold 0.05, vs E06-A: 0.07375127077102661
+2026-11-20 07:37:59+03:00 [F423] arcc: epoch 15, val BCE 0.5681, threshold 0.0, vs E06-A: 0.17458117008209229
+2026-11-20 07:38:00+03:00 [Ffull] 42: epoch 10, val BCE 0.5733, threshold 0.05
+2026-11-20 07:38:01+03:00 [Ffull] 999: epoch 14, val BCE 0.5675, threshold 0.025
+2026-11-20 07:38:03+03:00   epoch 1: train BCE 0.6164, val BCE 0.58578 *, 63.7 fit/s, 266.1 val/s, micro 1251 (GC 0), peak 9.07 GiB
+2026-11-20 07:38:04+03:00 [Ffull] 2024: epoch 8, val BCE 0.5729, threshold 0.1
+2026-11-20 07:38:05+03:00 [Ffull] 2025: epoch 13, val BCE 0.5736, threshold 0.1
+2026-11-20 07:38:07+03:00 [Ffull] 3407: epoch 15, val BCE 0.5809, threshold 0.05
+2026-11-20 07:38:09+03:00 [Ffull] livecodebench: epoch 14, val BCE 0.5776, threshold 0.0
+2026-11-20 07:38:12+03:00 [Ffull] arcc: epoch 14, val BCE 0.5687, threshold 0.05
+2026-11-20 07:38:13+03:00 [F423] wrote probs_F423.npz: 1,417,577 bytes
+2026-11-20 07:38:13+03:00 [Ffull] wrote probs_Ffull.npz: 1,417,423 bytes
+2026-11-20 07:39:53+03:00   epoch 2: train BCE 0.5579, val BCE 0.57384 *, 64.9 fit/s, 270.6 val/s, micro 1253 (GC 0), peak 9.06 GiB
+2026-11-20 07:41:41+03:00   epoch 3: train BCE 0.4800, val BCE 0.58431, 66.0 fit/s, 268.7 val/s, micro 1252 (GC 0), peak 9.06 GiB
+2026-11-20 07:43:27+03:00   epoch 4: train BCE 0.4169, val BCE 0.62057, 67.3 fit/s, 270.7 val/s, micro 1251 (GC 0), peak 9.06 GiB
+2026-11-20 07:43:33+03:00 [lr] full lr 2e-05: fit 6825, validation 1206
+2026-11-20 07:45:20+03:00   epoch 1: train BCE 0.6168, val BCE 0.58378 *, 66.3 fit/s, 272.6 val/s, micro 1251 (GC 0), peak 9.07 GiB
+2026-11-20 07:47:09+03:00   epoch 2: train BCE 0.5623, val BCE 0.56759 *, 66.0 fit/s, 271.2 val/s, micro 1253 (GC 0), peak 9.06 GiB
+2026-11-20 07:48:58+03:00   epoch 3: train BCE 0.4885, val BCE 0.57214, 65.6 fit/s, 269.1 val/s, micro 1252 (GC 0), peak 9.06 GiB
+2026-11-20 07:50:47+03:00   epoch 4: train BCE 0.4137, val BCE 0.60008, 65.4 fit/s, 270.0 val/s, micro 1251 (GC 0), peak 9.06 GiB
+2026-11-20 07:50:52+03:00 [lr] full lr 5e-05: fit 6825, validation 1206
+2026-11-20 07:52:43+03:00   epoch 1: train BCE 0.6194, val BCE 0.58783 *, 64.5 fit/s, 272.9 val/s, micro 1251 (GC 0), peak 9.07 GiB
+2026-11-20 07:54:32+03:00   epoch 2: train BCE 0.5846, val BCE 0.57932 *, 65.2 fit/s, 268.4 val/s, micro 1253 (GC 0), peak 9.06 GiB
+2026-11-20 07:56:19+03:00   epoch 3: train BCE 0.5437, val BCE 0.56380 *, 67.2 fit/s, 268.2 val/s, micro 1252 (GC 0), peak 9.06 GiB
+2026-11-20 07:58:05+03:00   epoch 4: train BCE 0.4603, val BCE 0.58208, 67.2 fit/s, 273.6 val/s, micro 1251 (GC 0), peak 9.06 GiB
+2026-11-20 07:59:51+03:00   epoch 5: train BCE 0.3938, val BCE 0.59475, 66.8 fit/s, 271.6 val/s, micro 1251 (GC 0), peak 9.06 GiB
+2026-11-20 07:59:56+03:00 [lr] chosen encoder lr 5e-05 (full)

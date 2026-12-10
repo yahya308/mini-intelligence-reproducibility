@@ -1,0 +1,44 @@
+phase 1:
+  run_embedllm     L4     2 run(s)  0.75 h  $0.84  ['rep_embedllm_42_1024', 'rep_embedllm_999_1024']
+  run_embedllm     L4     2 run(s)  0.75 h  $0.84  ['rep_embedllm_2024_1024', 'rep_embedllm_2025_1024']
+  run_embedllm     L4     2 run(s)  0.75 h  $0.84  ['rep_embedllm_3407_1024', 'embedllm_grid_3584_1e-04']
+  run_embedllm     L4     2 run(s)  0.66 h  $0.74  ['embedllm_grid_3584_1e-03', 'embedllm_grid_1024_1e-04']
+  run_embedllm     L4     1 run(s)  0.55 h  $0.62  ['embedllm_grid_1024_1e-03']
+  run_graphrouter  L4     1 run(s)  1.36 h  $1.30  ['rep_graphrouter_42']
+  run_graphrouter  L4     1 run(s)  1.36 h  $1.30  ['rep_graphrouter_999']
+  run_graphrouter  L4     1 run(s)  1.36 h  $1.30  ['rep_graphrouter_2024']
+  run_graphrouter  L4     1 run(s)  1.36 h  $1.30  ['rep_graphrouter_2025']
+  run_graphrouter  L4     1 run(s)  1.36 h  $1.30  ['rep_graphrouter_3407']
+  run_graphrouter  L4     1 run(s)  1.36 h  $1.30  ['fair_graphrouter_42']
+  run_graphrouter  L4     1 run(s)  1.36 h  $1.30  ['fair_graphrouter_999']
+  run_graphrouter  L4     1 run(s)  1.36 h  $1.30  ['fair_graphrouter_2024']
+  run_graphrouter  L4     1 run(s)  1.36 h  $1.30  ['fair_graphrouter_2025']
+  run_graphrouter  L4     1 run(s)  1.36 h  $1.30  ['fair_graphrouter_3407']
+  run_graphrouter  L4     1 run(s)  0.14 h  $0.14  ['determinism_300_graphrouter']
+  run_embedllm     L4     1 run(s)  0.89 h  $0.99  ['determinism_300_embedllm']
+  estimated total: $18.01
+phase 2:
+  run_embedllm     L4     2 run(s)  0.54 h  $0.61  ['fair_embedllm_42', 'fair_embedllm_999']
+  run_embedllm     L4     2 run(s)  0.54 h  $0.61  ['fair_embedllm_2024', 'fair_embedllm_2025']
+  run_embedllm     L4     1 run(s)  0.55 h  $0.62  ['fair_embedllm_3407']
+  estimated total: $1.83
+{"cap": 24.0, "spent": 1.71, "left": 22.29, "estimate": 19.842677977868203, "margin": 1.1, "estimate_with_margin": 21.826945775655023}
+spawned run_embedllm on L4: ['rep_embedllm_42_1024', 'rep_embedllm_999_1024'] -> fc-01M90ZKN1YW1RERJ551FVZK4VE
+spawned run_embedllm on L4: ['rep_embedllm_2024_1024', 'rep_embedllm_2025_1024'] -> fc-01M90ZKP2KVPQA8FYGJDTRP7F2
+spawned run_embedllm on L4: ['rep_embedllm_3407_1024', 'embedllm_grid_3584_1e-04'] -> fc-01M90ZKQ7GFQATDBVGZXZBHN2Z
+spawned run_embedllm on L4: ['embedllm_grid_3584_1e-03', 'embedllm_grid_1024_1e-04'] -> fc-01M90ZKR7MZJFDHA49X1VN7FF9
+spawned run_embedllm on L4: ['embedllm_grid_1024_1e-03'] -> fc-01M90ZKS8JW90Y3RVPT17827K4
+spawned run_graphrouter on L4: ['rep_graphrouter_42'] -> fc-01M90ZKT9WXTZP1WRK9CWSAJ2T
+spawned run_graphrouter on L4: ['rep_graphrouter_999'] -> fc-01M90ZKVADJ5A8F17GYXCCTH6A
+spawned run_graphrouter on L4: ['rep_graphrouter_2024'] -> fc-01M90ZKWA3RCDAP0TET07H1XPD
+spawned run_graphrouter on L4: ['rep_graphrouter_2025'] -> fc-01M90ZKXHPV5CGKERR8KWJA2A5
+spawned run_graphrouter on L4: ['rep_graphrouter_3407'] -> fc-01M90ZKYGD67CYV72RFJNRAV82
+spawned run_graphrouter on L4: ['fair_graphrouter_42'] -> fc-01M90ZKZG5HZH68R6W4CBRFPBC
+spawned run_graphrouter on L4: ['fair_graphrouter_999'] -> fc-01M90ZM0GBXX72KS930QZ1DA94
+spawned run_graphrouter on L4: ['fair_graphrouter_2024'] -> fc-01M90ZM1GHWX14GK08ZMK4Z4SS
+spawned run_graphrouter on L4: ['fair_graphrouter_2025'] -> fc-01M90ZM2GAZ341R591F05PPTC2
+spawned run_graphrouter on L4: ['fair_graphrouter_3407'] -> fc-01M90ZM3FAHKFKZKR9568C7JH3
+spawned run_graphrouter on L4: ['determinism_300_graphrouter'] -> fc-01M90ZM4GY9P9RCKDN5HWF3EYK
+spawned run_embedllm on L4: ['determinism_300_embedllm'] -> fc-01M90ZM5FF9KEFZQ2CSEZVGCK3
+spawned phase2_watch -> fc-01M90ZM64JY88ZYJ6ACE4NC5NN
+Bulutta, bu bilgisayardan baðýmsýz çalýþýyor; bilgisayar kapatýlabilir.

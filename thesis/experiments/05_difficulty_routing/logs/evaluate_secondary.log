@@ -1,0 +1,45 @@
+Completed official split 42 {'hybrid_category': 0.75, 'hybrid_difficulty': 0.5}
+Completed official split 999 {'hybrid_category': 0.75, 'hybrid_difficulty': 0.5}
+Completed official split 2024 {'hybrid_category': 0.75, 'hybrid_difficulty': 0.5}
+Completed official split 2025 {'hybrid_category': 0.75, 'hybrid_difficulty': 0.75}
+Completed official split 3407 {'hybrid_category': 0.75, 'hybrid_difficulty': 0.5}
+Completed LiveCodeBench transfer {'hybrid_category': 0.75, 'hybrid_difficulty': 0.25} {'prefix': {'selected': 'category_only', 'mean_by_strength': {'category_only': 0.692211778246691, '300': 0.6901656116119956, '100': 0.6921158641856896, '30': 0.6911567235756761, '0': 0.6909968668073406}}, 'headtail': {'selected': 'category_only', 'mean_by_strength': {'category_only': 0.6945456870643903, '300': 0.694449773003389, '100': 0.6942259735277192, '30': 0.6942259735277192, '0': 0.6940341454057165}}}
+{
+  "knn_headtail": {
+    "sample_avg": 0.6903227128301913,
+    "dataset_avg": 0.7033469084197949,
+    "sample_std": 0.004167302986433093,
+    "dataset_std": 0.007481354247938542
+  },
+  "hybrid_category": {
+    "sample_avg": 0.696855923802635,
+    "dataset_avg": 0.7045854380959247,
+    "sample_std": 0.005051696481959587,
+    "dataset_std": 0.007901489570749346
+  },
+  "hybrid_difficulty": {
+    "sample_avg": 0.6973005923741051,
+    "dataset_avg": 0.7047619824259108,
+    "sample_std": 0.004074282133541044,
+    "dataset_std": 0.008634143581179258
+  },
+  "prefix_category": {
+    "sample_avg": 0.6768906987001598,
+    "dataset_avg": 0.6846508430301007,
+    "sample_std": 0.007675810768385944,
+    "dataset_std": 0.008800511472966214
+  },
+  "headtail_category": {
+    "sample_avg": 0.6764655050955165,
+    "dataset_avg": 0.6817199543531522,
+    "sample_std": 0.0073584110999701455,
+    "dataset_std": 0.00857166401559477
+  },
+  "best_single": {
+    "sample_avg": 0.6671888146600953,
+    "dataset_avg": 0.680124905200927,
+    "sample_std": 0.00871183204031997,
+    "dataset_std": 0.010760057063771162
+  }
+}
+Saved E05 secondary results in 103 s

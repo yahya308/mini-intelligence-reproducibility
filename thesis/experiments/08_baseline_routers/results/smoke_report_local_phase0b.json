@@ -1,0 +1,503 @@
+{
+  "root": "<LOCAL_APPDATA>\\Temp\\e08_smoke_a2g9bmsm",
+  "git": {
+    "commit": "cabfaa4528f6500058f6e5d310a051b1a25b17f8",
+    "dirty": false,
+    "dirty_scope": "tracked files only, captured at start; untracked paths are listed separately",
+    "tracked_changes": [],
+    "untracked": []
+  },
+  "submodule": {
+    "commit": "c77cb0506949d8f959e97967d2fefca0e8ff1b05",
+    "expected": "c77cb0506949d8f959e97967d2fefca0e8ff1b05",
+    "clean": true,
+    "status": []
+  },
+  "rows": 150,
+  "parts": {
+    "42": {
+      "fit": 75,
+      "valid": 30,
+      "test": 45,
+      "train": 105
+    },
+    "livecodebench": {
+      "test": 10,
+      "fit": 70,
+      "valid": 28,
+      "train": 98
+    }
+  },
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "embeddings": "stand-in random unit vectors (3584)",
+  "costs": "real cost file",
+  "timings_s": {
+    "replicate:avengers": 12.19542929995805,
+    "replicate:embedllm": 5.366083600034472,
+    "replicate:graphrouter": 25.871117000002414,
+    "fair:avengers": 0.30716010002652183,
+    "fair:embedllm": 3.128218800004106,
+    "fair:graphrouter": 7.0639818999916315,
+    "fair:graphrouter_const": 6.919807799975388,
+    "controls": 0.25410100002773106,
+    "eval": 0.3309777999529615
+  },
+  "total_s": 70.429020999989,
+  "outputs": {
+    "routes_e08.csv.gz": "53fc5e5acca980684af835abd7181b98ba5e38a0f87ea613de8898bba0641698",
+    "summary.json": "c0e2b9da7d2ab2c0ebfdadecd90862058db67c8688903ef35de2e29fb1609245",
+    "tables.md": "4f226663f1cad3cf134469d901024c0e08e469015bb1467293ecc7eea5716db1"
+  },
+  "methods": {
+    "42": {
+      "best_outer": 0.7556,
+      "E07A": 0.8,
+      "fair_avengers": 0.7111,
+      "fair_embedllm": 0.7556,
+      "fair_graphrouter": 0.7111,
+      "fair_graphrouter_const": 0.7556,
+      "ctrl_gte_knn": 0.6889,
+      "ctrl_gte_head": 0.5556,
+      "rep_avengers:routed": 0.6667,
+      "rep_embedllm_d1024:peak": 0.6,
+      "rep_embedllm_d1024:last": 0.6,
+      "rep_embedllm_d1024:peak_noisefree": 0.5556,
+      "rep_embedllm_d1024:last_noisefree": 0.5556,
+      "rep_embedllm_d3584:peak": 0.7333,
+      "rep_embedllm_d3584:last": 0.6222,
+      "rep_embedllm_d3584:peak_noisefree": 0.5778,
+      "rep_embedllm_d3584:last_noisefree": 0.6667,
+      "rep_graphrouter:peak": 0.6889,
+      "rep_graphrouter:last": 0.6222
+    },
+    "livecodebench": {
+      "best_outer": 0.9,
+      "E07A": 0.2,
+      "fair_avengers": 0.6,
+      "fair_embedllm": 0.8,
+      "fair_graphrouter": 0.8,
+      "fair_graphrouter_const": 0.8,
+      "ctrl_gte_knn": 0.8,
+      "ctrl_gte_head": 0.6
+    }
+  },
+  "replication": {
+    "rep_avengers": {
+      "router": "Avengers",
+      "paper_dataset_avg": 71.94,
+      "selection": "choice",
+      "code_prompt_level": {
+        "dataset_avg_mean": 66.66666666666666,
+        "dataset_avg_sd": 0.0,
+        "sample_avg_mean": 66.66666666666666,
+        "diff_points": -5.2733333333333405,
+        "verdict": "\u00fcretilemedi"
+      },
+      "record_level": {
+        "dataset_avg_mean": 66.66666865348816,
+        "diff_points": -5.2733313465118385
+      },
+      "per_dataset_code": {
+        "aime": {
+          "ours": 100.0,
+          "paper": 71.11,
+          "diff": 28.89
+        },
+        "math500": {
+          "ours": 100.0,
+          "paper": 93.2,
+          "diff": 6.799999999999997
+        },
+        "mathbench": {
+          "ours": 66.66666666666666,
+          "paper": 94.22,
+          "diff": -27.55333333333334
+        },
+        "mbpp": {
+          "ours": 33.33333333333333,
+          "paper": 76.04,
+          "diff": -42.70666666666668
+        },
+        "humaneval": {
+          "ours": 0.0,
+          "paper": 75.2,
+          "diff": -75.2
+        },
+        "livecodebench": {
+          "ours": 66.66666666666666,
+          "paper": 65.17,
+          "diff": 1.4966666666666555
+        },
+        "korbench": {
+          "ours": 100.0,
+          "paper": 61.49,
+          "diff": 38.51
+        },
+        "kandk": {
+          "ours": 66.66666666666666,
+          "paper": 77.25,
+          "diff": -10.583333333333343
+        },
+        "bbh": {
+          "ours": 66.66666666666666,
+          "paper": 90.31,
+          "diff": -23.643333333333345
+        },
+        "mmlupro": {
+          "ours": 100.0,
+          "paper": 70.0,
+          "diff": 30.0
+        },
+        "gpqa": {
+          "ours": 33.33333333333333,
+          "paper": 59.33,
+          "diff": -25.99666666666667
+        },
+        "finqa": {
+          "ours": 33.33333333333333,
+          "paper": 73.98,
+          "diff": -40.646666666666675
+        },
+        "medqa": {
+          "ours": 100.0,
+          "paper": 79.42,
+          "diff": 20.58
+        },
+        "emorynlp": {
+          "ours": 33.33333333333333,
+          "paper": 37.8,
+          "diff": -4.466666666666669
+        },
+        "meld": {
+          "ours": 100.0,
+          "paper": 54.54,
+          "diff": 45.46
+        }
+      }
+    },
+    "rep_embedllm_d1024": {
+      "router": "EmbedLLM",
+      "paper_dataset_avg": 71.24,
+      "selection": "choice_peak",
+      "code_prompt_level": {
+        "dataset_avg_mean": 60.00000000000001,
+        "dataset_avg_sd": 0.0,
+        "sample_avg_mean": 60.0,
+        "diff_points": -11.239999999999988,
+        "verdict": "\u00fcretilemedi"
+      },
+      "record_level": {
+        "dataset_avg_mean": 59.99999642372131,
+        "diff_points": -11.240003576278681
+      },
+      "per_dataset_code": {
+        "aime": {
+          "ours": 100.0,
+          "paper": 81.11,
+          "diff": 18.89
+        },
+        "math500": {
+          "ours": 66.66666666666666,
+          "paper": 94.67,
+          "diff": -28.003333333333345
+        },
+        "mathbench": {
+          "ours": 100.0,
+          "paper": 93.78,
+          "diff": 6.219999999999999
+        },
+        "mbpp": {
+          "ours": 66.66666666666666,
+          "paper": 69.42,
+          "diff": -2.7533333333333445
+        },
+        "humaneval": {
+          "ours": 66.66666666666666,
+          "paper": 73.2,
+          "diff": -6.533333333333346
+        },
+        "livecodebench": {
+          "ours": 0.0,
+          "paper": 64.16,
+          "diff": -64.16
+        },
+        "korbench": {
+          "ours": 33.33333333333333,
+          "paper": 57.76,
+          "diff": -24.42666666666667
+        },
+        "kandk": {
+          "ours": 0.0,
+          "paper": 77.35,
+          "diff": -77.35
+        },
+        "bbh": {
+          "ours": 100.0,
+          "paper": 88.03,
+          "diff": 11.969999999999999
+        },
+        "mmlupro": {
+          "ours": 33.33333333333333,
+          "paper": 69.2,
+          "diff": -35.866666666666674
+        },
+        "gpqa": {
+          "ours": 0.0,
+          "paper": 63.0,
+          "diff": -63.0
+        },
+        "finqa": {
+          "ours": 33.33333333333333,
+          "paper": 71.11,
+          "diff": -37.77666666666667
+        },
+        "medqa": {
+          "ours": 100.0,
+          "paper": 75.81,
+          "diff": 24.189999999999998
+        },
+        "emorynlp": {
+          "ours": 100.0,
+          "paper": 38.37,
+          "diff": 61.63
+        },
+        "meld": {
+          "ours": 100.0,
+          "paper": 51.62,
+          "diff": 48.38
+        }
+      },
+      "code_last_dataset_avg_mean": 60.00000000000001,
+      "test_peak_optimism_points": 0.0
+    },
+    "rep_embedllm_d3584": {
+      "router": "EmbedLLM",
+      "paper_dataset_avg": 71.24,
+      "selection": "choice_peak",
+      "code_prompt_level": {
+        "dataset_avg_mean": 73.33333333333333,
+        "dataset_avg_sd": 0.0,
+        "sample_avg_mean": 73.33333333333333,
+        "diff_points": 2.0933333333333337,
+        "verdict": "\u00fcretilemedi"
+      },
+      "record_level": {
+        "dataset_avg_mean": 73.33333492279053,
+        "diff_points": 2.0933349227905325
+      },
+      "per_dataset_code": {
+        "aime": {
+          "ours": 33.33333333333333,
+          "paper": 81.11,
+          "diff": -47.77666666666667
+        },
+        "math500": {
+          "ours": 100.0,
+          "paper": 94.67,
+          "diff": 5.329999999999998
+        },
+        "mathbench": {
+          "ours": 66.66666666666666,
+          "paper": 93.78,
+          "diff": -27.113333333333344
+        },
+        "mbpp": {
+          "ours": 33.33333333333333,
+          "paper": 69.42,
+          "diff": -36.08666666666667
+        },
+        "humaneval": {
+          "ours": 33.33333333333333,
+          "paper": 73.2,
+          "diff": -39.866666666666674
+        },
+        "livecodebench": {
+          "ours": 100.0,
+          "paper": 64.16,
+          "diff": 35.84
+        },
+        "korbench": {
+          "ours": 66.66666666666666,
+          "paper": 57.76,
+          "diff": 8.90666666666666
+        },
+        "kandk": {
+          "ours": 33.33333333333333,
+          "paper": 77.35,
+          "diff": -44.016666666666666
+        },
+        "bbh": {
+          "ours": 100.0,
+          "paper": 88.03,
+          "diff": 11.969999999999999
+        },
+        "mmlupro": {
+          "ours": 100.0,
+          "paper": 69.2,
+          "diff": 30.799999999999997
+        },
+        "gpqa": {
+          "ours": 100.0,
+          "paper": 63.0,
+          "diff": 37.0
+        },
+        "finqa": {
+          "ours": 66.66666666666666,
+          "paper": 71.11,
+          "diff": -4.443333333333342
+        },
+        "medqa": {
+          "ours": 100.0,
+          "paper": 75.81,
+          "diff": 24.189999999999998
+        },
+        "emorynlp": {
+          "ours": 66.66666666666666,
+          "paper": 38.37,
+          "diff": 28.29666666666666
+        },
+        "meld": {
+          "ours": 100.0,
+          "paper": 51.62,
+          "diff": 48.38
+        }
+      },
+      "code_last_dataset_avg_mean": 62.22222222222222,
+      "test_peak_optimism_points": 11.111111111111107
+    },
+    "rep_graphrouter": {
+      "router": "GraphRouter",
+      "paper_dataset_avg": 70.29,
+      "selection": "choice_peak",
+      "code_prompt_level": {
+        "dataset_avg_mean": 68.88888888888887,
+        "dataset_avg_sd": 0.0,
+        "sample_avg_mean": 68.88888888888889,
+        "diff_points": -1.4011111111111347,
+        "verdict": "k\u0131smen"
+      },
+      "record_level": {
+        "dataset_avg_mean": 68.88888478279114,
+        "diff_points": -1.4011152172088686
+      },
+      "per_dataset_code": {
+        "aime": {
+          "ours": 100.0,
+          "paper": 77.78,
+          "diff": 22.22
+        },
+        "math500": {
+          "ours": 100.0,
+          "paper": 92.93,
+          "diff": 7.069999999999993
+        },
+        "mathbench": {
+          "ours": 66.66666666666666,
+          "paper": 93.78,
+          "diff": -27.113333333333344
+        },
+        "mbpp": {
+          "ours": 66.66666666666666,
+          "paper": 66.62,
+          "diff": 0.046666666666652645
+        },
+        "humaneval": {
+          "ours": 0.0,
+          "paper": 74.0,
+          "diff": -74.0
+        },
+        "livecodebench": {
+          "ours": 33.33333333333333,
+          "paper": 65.49,
+          "diff": -32.156666666666666
+        },
+        "korbench": {
+          "ours": 66.66666666666666,
+          "paper": 58.83,
+          "diff": 7.836666666666659
+        },
+        "kandk": {
+          "ours": 100.0,
+          "paper": 80.76,
+          "diff": 19.239999999999995
+        },
+        "bbh": {
+          "ours": 66.66666666666666,
+          "paper": 85.74,
+          "diff": -19.073333333333338
+        },
+        "mmlupro": {
+          "ours": 66.66666666666666,
+          "paper": 66.73,
+          "diff": -0.06333333333334679
+        },
+        "gpqa": {
+          "ours": 66.66666666666666,
+          "paper": 53.33,
+          "diff": 13.336666666666659
+        },
+        "finqa": {
+          "ours": 66.66666666666666,
+          "paper": 73.1,
+          "diff": -6.433333333333337
+        },
+        "medqa": {
+          "ours": 100.0,
+          "paper": 74.66,
+          "diff": 25.340000000000003
+        },
+        "emorynlp": {
+          "ours": 33.33333333333333,
+          "paper": 39.23,
+          "diff": -5.896666666666668
+        },
+        "meld": {
+          "ours": 100.0,
+          "paper": 51.3,
+          "diff": 48.7
+        }
+      },
+      "code_last_dataset_avg_mean": 62.22222222222222,
+      "test_peak_optimism_points": 6.66666666666665
+    }
+  },
+  "repeats": {
+    "rep_avengers": {
+      "agreement": 1.0,
+      "identical": true,
+      "dataset_avg_42": 0.6666666666666665,
+      "dataset_avg_repeat": 0.6666666666666665,
+      "centers_identical": true
+    },
+    "rep_embedllm_d1024": {
+      "agreement": 1.0,
+      "identical": true,
+      "dataset_avg_42": 0.6000000000000001,
+      "dataset_avg_repeat": 0.6000000000000001,
+      "centers_identical": null
+    },
+    "rep_graphrouter": {
+      "agreement": 1.0,
+      "identical": true,
+      "dataset_avg_42": 0.6888888888888888,
+      "dataset_avg_repeat": 0.6888888888888888,
+      "centers_identical": null
+    }
+  },
+  "selections": {
+    "fair_avengers": {
+      "k": 2,
+      "top_k": 1,
+      "beta": 9.0
+    },
+    "fair_embedllm": {
+      "dim": 3584,
+      "lr": 0.001,
+      "tag": "d3584_lr1e-03"
+    },
+    "ctrl_gte_knn": {
+      "k": 4
+    }
+  }
+}

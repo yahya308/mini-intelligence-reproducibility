@@ -1,0 +1,12 @@
+{
+  "spec": {
+    "kind": "determinism",
+    "router": "graphrouter",
+    "epochs": 300
+  },
+  "ok": true,
+  "seconds": 305.3078939400002,
+  "finished_utc": "2026-12-04T18:13:09.510010+00:00",
+  "gpu": "NVIDIA L4",
+  "commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef"
+}

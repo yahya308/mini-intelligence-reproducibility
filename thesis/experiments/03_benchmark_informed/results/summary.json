@@ -1,0 +1,887 @@
+{
+    "protocol": {
+        "queries": 11481,
+        "candidate_models": 20,
+        "split": "split_by_dataset_then_prompt, train_ratio=0.7",
+        "split_seeds": [
+            42,
+            999,
+            2024,
+            2025,
+            3407
+        ],
+        "option_orders": 3,
+        "n_min": 30,
+        "cv_folds": 5,
+        "bootstrap_samples": 2000,
+        "main_variant": "e03_123_soft_gated",
+        "notes": [
+            "Tum tablolar ve kararlar yalnizca egitim bolmesinden (%70) ogrenildi; sonuclar test bolmesinde (%30).",
+            "E03 skorlari 3 secenek sirasinin ortalamasi (E02a ile ayni).",
+            "Analiz satirlari dataset etiketini kullanir; yalnizca tavan olcmek icindir.",
+            "Best Single (test icinde secilen) ve Dataset Oracle E01/E02 ile ayni tanimdir."
+        ]
+    },
+    "test_split_mean_over_seeds": {
+        "e01_strict_zero_shot": {
+            "sample_avg_mean": 0.47759012604595713,
+            "sample_avg_std": 0.003177142968369464,
+            "dataset_avg_mean": 0.4469712580713271
+        },
+        "e02a_recorded": {
+            "sample_avg_mean": 0.5681263939298729,
+            "sample_avg_std": 0.0040485735796995615,
+            "dataset_avg_mean": 0.5808302732120298
+        },
+        "e02a_same_laya": {
+            "sample_avg_mean": 0.5681272636254648,
+            "sample_avg_std": 0.004048665363327444,
+            "dataset_avg_mean": 0.5808310241883715
+        },
+        "e03_1_hard": {
+            "sample_avg_mean": 0.6768906987001598,
+            "sample_avg_std": 0.007675810768385944,
+            "dataset_avg_mean": 0.6846508430301007
+        },
+        "e03_12_soft": {
+            "sample_avg_mean": 0.6746298683895076,
+            "sample_avg_std": 0.008587954548387703,
+            "dataset_avg_mean": 0.6862123816568184
+        },
+        "e03_13_hard_gated": {
+            "sample_avg_mean": 0.6746103541681155,
+            "sample_avg_std": 0.008147495581975054,
+            "dataset_avg_mean": 0.6828088689509191
+        },
+        "e03_123_soft_gated": {
+            "sample_avg_mean": 0.673953276508751,
+            "sample_avg_std": 0.00733904826989413,
+            "dataset_avg_mean": 0.6851106752290366
+        },
+        "best_single_train": {
+            "sample_avg_mean": 0.6671888146600953,
+            "sample_avg_std": 0.00871183204031997,
+            "dataset_avg_mean": 0.680124905200927
+        },
+        "random_expected": {
+            "sample_avg_mean": 0.4909693172638292,
+            "sample_avg_std": 0.004869945037267914,
+            "dataset_avg_mean": 0.48218090110762163
+        },
+        "best_single": {
+            "sample_avg_mean": 0.6671888146600953,
+            "sample_avg_std": 0.00871183204031997,
+            "dataset_avg_mean": 0.680124905200927
+        },
+        "dataset_oracle": {
+            "sample_avg_mean": 0.7129931786751562,
+            "sample_avg_std": 0.005962358600487611,
+            "dataset_avg_mean": 0.7373912771879902
+        },
+        "query_oracle": {
+            "sample_avg_mean": 0.9017217474837699,
+            "sample_avg_std": 0.004979319671340072,
+            "dataset_avg_mean": 0.9163693931287448
+        },
+        "analysis_type_oracle": {
+            "sample_avg_mean": 0.6793642239820448,
+            "sample_avg_std": 0.005668159057803317,
+            "dataset_avg_mean": 0.6919809137466906
+        },
+        "analysis_dataset_router": {
+            "sample_avg_mean": 0.7034260112071378,
+            "sample_avg_std": 0.005662313972131914,
+            "dataset_avg_mean": 0.7178859923651599
+        }
+    },
+    "test_split_per_seed": {
+        "42": {
+            "test_queries": 3450,
+            "best_single_model_train": "Qwen3-8B",
+            "best_single_model_test": "Qwen3-8B",
+            "e01_strict_zero_shot": {
+                "sample_avg": 0.4771014492753623,
+                "dataset_avg": 0.4501116325012465
+            },
+            "e02a_recorded": {
+                "sample_avg": 0.5665721739130435,
+                "dataset_avg": 0.5751973070877386
+            },
+            "e02a_same_laya": {
+                "sample_avg": 0.5665732689210949,
+                "dataset_avg": 0.5751983138074183
+            },
+            "e03_1_hard": {
+                "sample_avg": 0.6772946859903382,
+                "dataset_avg": 0.6723764029567493
+            },
+            "e03_12_soft": {
+                "sample_avg": 0.672367149758454,
+                "dataset_avg": 0.6723546147936064
+            },
+            "e03_13_hard_gated": {
+                "sample_avg": 0.6718840579710145,
+                "dataset_avg": 0.670249277453819
+            },
+            "e03_123_soft_gated": {
+                "sample_avg": 0.6700483091787439,
+                "dataset_avg": 0.6698319503784502
+            },
+            "best_single_train": {
+                "sample_avg": 0.6623188405797101,
+                "dataset_avg": 0.667280273666335
+            },
+            "random_expected": {
+                "sample_avg": 0.48789855072463767,
+                "dataset_avg": 0.47482051870013275
+            },
+            "best_single": {
+                "sample_avg": 0.6623188405797101,
+                "dataset_avg": 0.667280273666335
+            },
+            "dataset_oracle": {
+                "sample_avg": 0.711304347826087,
+                "dataset_avg": 0.727148743106655
+            },
+            "query_oracle": {
+                "sample_avg": 0.8953623188405797,
+                "dataset_avg": 0.9049778495984796
+            },
+            "analysis_type_oracle": {
+                "sample_avg": 0.6791304347826087,
+                "dataset_avg": 0.680696913462456
+            },
+            "analysis_dataset_router": {
+                "sample_avg": 0.7060869565217391,
+                "dataset_avg": 0.7147440527019645
+            }
+        },
+        "999": {
+            "test_queries": 3450,
+            "best_single_model_train": "Qwen3-8B",
+            "best_single_model_test": "Qwen3-8B",
+            "e01_strict_zero_shot": {
+                "sample_avg": 0.4782608695652174,
+                "dataset_avg": 0.4468068020419133
+            },
+            "e02a_recorded": {
+                "sample_avg": 0.5666176521739131,
+                "dataset_avg": 0.5727343001806244
+            },
+            "e02a_same_laya": {
+                "sample_avg": 0.5666183574879228,
+                "dataset_avg": 0.5727349178138345
+            },
+            "e03_1_hard": {
+                "sample_avg": 0.6671497584541063,
+                "dataset_avg": 0.6791331439229658
+            },
+            "e03_12_soft": {
+                "sample_avg": 0.6619323671497586,
+                "dataset_avg": 0.6824341697265222
+            },
+            "e03_13_hard_gated": {
+                "sample_avg": 0.6642512077294686,
+                "dataset_avg": 0.6754734470608386
+            },
+            "e03_123_soft_gated": {
+                "sample_avg": 0.6654106280193236,
+                "dataset_avg": 0.6859826614922263
+            },
+            "best_single_train": {
+                "sample_avg": 0.6571014492753623,
+                "dataset_avg": 0.6720082241160572
+            },
+            "random_expected": {
+                "sample_avg": 0.48675362318840576,
+                "dataset_avg": 0.477393075777208
+            },
+            "best_single": {
+                "sample_avg": 0.6571014492753623,
+                "dataset_avg": 0.6720082241160572
+            },
+            "dataset_oracle": {
+                "sample_avg": 0.7069565217391305,
+                "dataset_avg": 0.7267473523478388
+            },
+            "query_oracle": {
+                "sample_avg": 0.9014492753623189,
+                "dataset_avg": 0.9111564707838012
+            },
+            "analysis_type_oracle": {
+                "sample_avg": 0.6727536231884058,
+                "dataset_avg": 0.6870257563839819
+            },
+            "analysis_dataset_router": {
+                "sample_avg": 0.697391304347826,
+                "dataset_avg": 0.7076102726844434
+            }
+        },
+        "2024": {
+            "test_queries": 3450,
+            "best_single_model_train": "Qwen3-8B",
+            "best_single_model_test": "Qwen3-8B",
+            "e01_strict_zero_shot": {
+                "sample_avg": 0.476231884057971,
+                "dataset_avg": 0.44171756051308697
+            },
+            "e02a_recorded": {
+                "sample_avg": 0.5749749855072464,
+                "dataset_avg": 0.5917142541858715
+            },
+            "e02a_same_laya": {
+                "sample_avg": 0.574975845410628,
+                "dataset_avg": 0.5917149977626418
+            },
+            "e03_1_hard": {
+                "sample_avg": 0.6797101449275362,
+                "dataset_avg": 0.6826649327454931
+            },
+            "e03_12_soft": {
+                "sample_avg": 0.6789371980676328,
+                "dataset_avg": 0.686728156164245
+            },
+            "e03_13_hard_gated": {
+                "sample_avg": 0.6785507246376812,
+                "dataset_avg": 0.6837224906725726
+            },
+            "e03_123_soft_gated": {
+                "sample_avg": 0.6773913043478261,
+                "dataset_avg": 0.684493418575073
+            },
+            "best_single_train": {
+                "sample_avg": 0.6721739130434783,
+                "dataset_avg": 0.6828766122866561
+            },
+            "random_expected": {
+                "sample_avg": 0.49594202898550727,
+                "dataset_avg": 0.48534548051150955
+            },
+            "best_single": {
+                "sample_avg": 0.6721739130434783,
+                "dataset_avg": 0.6828766122866561
+            },
+            "dataset_oracle": {
+                "sample_avg": 0.721159420289855,
+                "dataset_avg": 0.7576977037328125
+            },
+            "query_oracle": {
+                "sample_avg": 0.9101449275362319,
+                "dataset_avg": 0.9302387191551049
+            },
+            "analysis_type_oracle": {
+                "sample_avg": 0.6855072463768116,
+                "dataset_avg": 0.6940013349830606
+            },
+            "analysis_dataset_router": {
+                "sample_avg": 0.7115942028985507,
+                "dataset_avg": 0.7241242655013046
+            }
+        },
+        "2025": {
+            "test_queries": 3448,
+            "best_single_model_train": "Qwen3-8B",
+            "best_single_model_test": "Qwen3-8B",
+            "e01_strict_zero_shot": {
+                "sample_avg": 0.4733178654292343,
+                "dataset_avg": 0.44756152446451125
+            },
+            "e02a_recorded": {
+                "sample_avg": 0.56282813225058,
+                "dataset_avg": 0.5790879908257682
+            },
+            "e02a_same_laya": {
+                "sample_avg": 0.5628286929621037,
+                "dataset_avg": 0.579088593257355
+            },
+            "e03_1_hard": {
+                "sample_avg": 0.6709203402938902,
+                "dataset_avg": 0.6927220849926898
+            },
+            "e03_12_soft": {
+                "sample_avg": 0.671983758700696,
+                "dataset_avg": 0.6893726462987853
+            },
+            "e03_13_hard_gated": {
+                "sample_avg": 0.6702436194895591,
+                "dataset_avg": 0.6888250971637304
+            },
+            "e03_123_soft_gated": {
+                "sample_avg": 0.6704369682907967,
+                "dataset_avg": 0.6882699971586858
+            },
+            "best_single_train": {
+                "sample_avg": 0.6627030162412993,
+                "dataset_avg": 0.6798845939970494
+            },
+            "random_expected": {
+                "sample_avg": 0.48647041763341065,
+                "dataset_avg": 0.4814661693329168
+            },
+            "best_single": {
+                "sample_avg": 0.6627030162412993,
+                "dataset_avg": 0.6798845939970494
+            },
+            "dataset_oracle": {
+                "sample_avg": 0.7067865429234339,
+                "dataset_avg": 0.7300549382140342
+            },
+            "query_oracle": {
+                "sample_avg": 0.898491879350348,
+                "dataset_avg": 0.9154418699466047
+            },
+            "analysis_type_oracle": {
+                "sample_avg": 0.6734338747099768,
+                "dataset_avg": 0.6962240760915075
+            },
+            "analysis_dataset_router": {
+                "sample_avg": 0.6966357308584686,
+                "dataset_avg": 0.7193736349011519
+            }
+        },
+        "3407": {
+            "test_queries": 3449,
+            "best_single_model_train": "Qwen3-8B",
+            "best_single_model_test": "Qwen3-8B",
+            "e01_strict_zero_shot": {
+                "sample_avg": 0.48303856190200056,
+                "dataset_avg": 0.4486587708358775
+            },
+            "e02a_recorded": {
+                "sample_avg": 0.569639025804581,
+                "dataset_avg": 0.5854175137801465
+            },
+            "e02a_same_laya": {
+                "sample_avg": 0.5696401533455752,
+                "dataset_avg": 0.5854182983006087
+            },
+            "e03_1_hard": {
+                "sample_avg": 0.6893785638349279,
+                "dataset_avg": 0.6963576505326057
+            },
+            "e03_12_soft": {
+                "sample_avg": 0.6879288682709964,
+                "dataset_avg": 0.700172321300933
+            },
+            "e03_13_hard_gated": {
+                "sample_avg": 0.6881221610128541,
+                "dataset_avg": 0.6957740324036348
+            },
+            "e03_123_soft_gated": {
+                "sample_avg": 0.6864791727070648,
+                "dataset_avg": 0.6969753485407476
+            },
+            "best_single_train": {
+                "sample_avg": 0.6816468541606263,
+                "dataset_avg": 0.698574821938538
+            },
+            "random_expected": {
+                "sample_avg": 0.49778196578718475,
+                "dataset_avg": 0.4918792612163413
+            },
+            "best_single": {
+                "sample_avg": 0.6816468541606263,
+                "dataset_avg": 0.698574821938538
+            },
+            "dataset_oracle": {
+                "sample_avg": 0.7187590605972746,
+                "dataset_avg": 0.745307648538611
+            },
+            "query_oracle": {
+                "sample_avg": 0.9031603363293709,
+                "dataset_avg": 0.9200320561597325
+            },
+            "analysis_type_oracle": {
+                "sample_avg": 0.685995940852421,
+                "dataset_avg": 0.7019564878124468
+            },
+            "analysis_dataset_router": {
+                "sample_avg": 0.7054218614091041,
+                "dataset_avg": 0.723577736036935
+            }
+        }
+    },
+    "comparisons_paired_bootstrap": {
+        "e03_123_soft_gated_minus_e02a_recorded": {
+            "mean_over_seeds": 0.10582688257887825,
+            "seeds_ci_above_zero": 5,
+            "seeds_ci_below_zero": 0,
+            "per_seed": {
+                "42": {
+                    "mean": 0.10347613526570047,
+                    "ci95": [
+                        0.09042373623188407,
+                        0.11710468164251206
+                    ]
+                },
+                "999": {
+                    "mean": 0.09879297584541064,
+                    "ci95": [
+                        0.08538241400966183,
+                        0.11251388357487924
+                    ]
+                },
+                "2024": {
+                    "mean": 0.10241631884057972,
+                    "ci95": [
+                        0.08895723429951691,
+                        0.11635985821256035
+                    ]
+                },
+                "2025": {
+                    "mean": 0.10760883604021654,
+                    "ci95": [
+                        0.09471768126450117,
+                        0.12081200478538283
+                    ]
+                },
+                "3407": {
+                    "mean": 0.11684014690248382,
+                    "ci95": [
+                        0.10363161786024935,
+                        0.1289643087368319
+                    ]
+                }
+            }
+        },
+        "e03_123_soft_gated_minus_best_single_train": {
+            "mean_over_seeds": 0.006764461848655772,
+            "seeds_ci_above_zero": 3,
+            "seeds_ci_below_zero": 0,
+            "per_seed": {
+                "42": {
+                    "mean": 0.007729468599033814,
+                    "ci95": [
+                        0.0019299516908212536,
+                        0.01343236714975844
+                    ]
+                },
+                "999": {
+                    "mean": 0.008309178743961351,
+                    "ci95": [
+                        0.002125603864734297,
+                        0.014879227053140095
+                    ]
+                },
+                "2024": {
+                    "mean": 0.005217391304347824,
+                    "ci95": [
+                        -0.0029975845410628046,
+                        0.01333574879227052
+                    ]
+                },
+                "2025": {
+                    "mean": 0.007733952049497292,
+                    "ci95": [
+                        0.002320185614849187,
+                        0.013341067285382827
+                    ]
+                },
+                "3407": {
+                    "mean": 0.004832318546438579,
+                    "ci95": [
+                        -0.00222286653136175,
+                        0.012564028220740308
+                    ]
+                }
+            }
+        },
+        "e03_123_soft_gated_minus_e01_strict_zero_shot": {
+            "mean_over_seeds": 0.19636315046279387,
+            "seeds_ci_above_zero": 5,
+            "seeds_ci_below_zero": 0,
+            "per_seed": {
+                "42": {
+                    "mean": 0.19294685990338162,
+                    "ci95": [
+                        0.17584541062801934,
+                        0.21130434782608695
+                    ]
+                },
+                "999": {
+                    "mean": 0.18714975845410628,
+                    "ci95": [
+                        0.16801207729468598,
+                        0.20464251207729467
+                    ]
+                },
+                "2024": {
+                    "mean": 0.20115942028985506,
+                    "ci95": [
+                        0.18328260869565216,
+                        0.22000724637681154
+                    ]
+                },
+                "2025": {
+                    "mean": 0.19711910286156226,
+                    "ci95": [
+                        0.1798119682907966,
+                        0.21423530549110592
+                    ]
+                },
+                "3407": {
+                    "mean": 0.20344061080506426,
+                    "ci95": [
+                        0.1849811539576689,
+                        0.22093360394317194
+                    ]
+                }
+            }
+        },
+        "e03_123_soft_gated_minus_random_expected": {
+            "mean_over_seeds": 0.18298395924492178,
+            "seeds_ci_above_zero": 5,
+            "seeds_ci_below_zero": 0,
+            "per_seed": {
+                "42": {
+                    "mean": 0.18214975845410628,
+                    "ci95": [
+                        0.17070434782608696,
+                        0.19389951690821253
+                    ]
+                },
+                "999": {
+                    "mean": 0.17865700483091787,
+                    "ci95": [
+                        0.16708115942028984,
+                        0.19006763285024156
+                    ]
+                },
+                "2024": {
+                    "mean": 0.18144927536231883,
+                    "ci95": [
+                        0.17022584541062802,
+                        0.19290833333333332
+                    ]
+                },
+                "2025": {
+                    "mean": 0.1839665506573859,
+                    "ci95": [
+                        0.17279316511987622,
+                        0.19542355471771072
+                    ]
+                },
+                "3407": {
+                    "mean": 0.18869720691988015,
+                    "ci95": [
+                        0.17778087851551178,
+                        0.19943002802744755
+                    ]
+                }
+            }
+        },
+        "e03_1_hard_minus_e02a_recorded": {
+            "mean_over_seeds": 0.10876430477028695,
+            "seeds_ci_above_zero": 5,
+            "seeds_ci_below_zero": 0,
+            "per_seed": {
+                "42": {
+                    "mean": 0.11072251207729468,
+                    "ci95": [
+                        0.09774874927536233,
+                        0.12327080217391304
+                    ]
+                },
+                "999": {
+                    "mean": 0.10053210628019323,
+                    "ci95": [
+                        0.08718154468599033,
+                        0.11440028236714976
+                    ]
+                },
+                "2024": {
+                    "mean": 0.10473515942028987,
+                    "ci95": [
+                        0.09136171666666666,
+                        0.11850179855072462
+                    ]
+                },
+                "2025": {
+                    "mean": 0.10809220804331011,
+                    "ci95": [
+                        0.09503684478924979,
+                        0.12103363060711525
+                    ]
+                },
+                "3407": {
+                    "mean": 0.11973953803034697,
+                    "ci95": [
+                        0.10685448511645888,
+                        0.1329918531941625
+                    ]
+                }
+            }
+        },
+        "e03_1_hard_minus_best_single_train": {
+            "mean_over_seeds": 0.009701884040064508,
+            "seeds_ci_above_zero": 1,
+            "seeds_ci_below_zero": 0,
+            "per_seed": {
+                "42": {
+                    "mean": 0.014975845410628014,
+                    "ci95": [
+                        0.005311594202898548,
+                        0.02444444444444444
+                    ]
+                },
+                "999": {
+                    "mean": 0.01004830917874396,
+                    "ci95": [
+                        -0.0005797101449275396,
+                        0.021161835748792254
+                    ]
+                },
+                "2024": {
+                    "mean": 0.007536231884057968,
+                    "ci95": [
+                        -0.0026111111111111144,
+                        0.017391304347826084
+                    ]
+                },
+                "2025": {
+                    "mean": 0.008217324052590869,
+                    "ci95": [
+                        -0.001256767208043314,
+                        0.017887180974477942
+                    ]
+                },
+                "3407": {
+                    "mean": 0.007731709674301726,
+                    "ci95": [
+                        -0.0023219290615637414,
+                        0.018266164105537833
+                    ]
+                }
+            }
+        },
+        "e03_123_soft_gated_minus_e03_1_hard": {
+            "mean_over_seeds": -0.0029374221914087372,
+            "seeds_ci_above_zero": 0,
+            "seeds_ci_below_zero": 0,
+            "per_seed": {
+                "42": {
+                    "mean": -0.007246376811594202,
+                    "ci95": [
+                        -0.014685990338164248,
+                        0.0006763285024154596
+                    ]
+                },
+                "999": {
+                    "mean": -0.0017391304347826088,
+                    "ci95": [
+                        -0.00995169082125604,
+                        0.006379227053140083
+                    ]
+                },
+                "2024": {
+                    "mean": -0.002318840579710145,
+                    "ci95": [
+                        -0.007055555555555556,
+                        0.003091787439613526
+                    ]
+                },
+                "2025": {
+                    "mean": -0.0004833720030935791,
+                    "ci95": [
+                        -0.007443928847641144,
+                        0.00628383604021655
+                    ]
+                },
+                "3407": {
+                    "mean": -0.0028993911278631496,
+                    "ci95": [
+                        -0.00889388228472021,
+                        0.0031917463999226697
+                    ]
+                }
+            }
+        }
+    },
+    "table_stability": {
+        "math": {
+            "most_common_final_model": "GLM-Z1-9B-0414",
+            "share": 0.5333333333333333,
+            "gate_passed_share": 0.8,
+            "all_final_models": {
+                "NVIDIA-Nemotron-Nano-9B-v2": 4,
+                "Qwen3-8B": 3,
+                "GLM-Z1-9B-0414": 8
+            }
+        },
+        "code": {
+            "most_common_final_model": "GLM-Z1-9B-0414",
+            "share": 0.7333333333333333,
+            "gate_passed_share": 0.7333333333333333,
+            "all_final_models": {
+                "GLM-Z1-9B-0414": 11,
+                "Qwen3-8B": 4
+            }
+        },
+        "medical": {
+            "most_common_final_model": "DeepSeek-R1-0528-Qwen3-8B",
+            "share": 1.0,
+            "gate_passed_share": 1.0,
+            "all_final_models": {
+                "DeepSeek-R1-0528-Qwen3-8B": 15
+            }
+        },
+        "finance": {
+            "most_common_final_model": "Qwen3-8B",
+            "share": 1.0,
+            "gate_passed_share": 0.0,
+            "all_final_models": {
+                "Qwen3-8B": 15
+            }
+        },
+        "science": {
+            "most_common_final_model": "DeepSeek-R1-0528-Qwen3-8B",
+            "share": 1.0,
+            "gate_passed_share": 1.0,
+            "all_final_models": {
+                "DeepSeek-R1-0528-Qwen3-8B": 15
+            }
+        },
+        "logic": {
+            "most_common_final_model": "Qwen3-8B",
+            "share": 1.0,
+            "gate_passed_share": 0.0,
+            "all_final_models": {
+                "Qwen3-8B": 15
+            }
+        },
+        "emotion": {
+            "most_common_final_model": "Qwen3-8B",
+            "share": 0.7333333333333333,
+            "gate_passed_share": 0.26666666666666666,
+            "all_final_models": {
+                "Qwen3-8B": 11,
+                "glm-4-9b-chat": 4
+            }
+        },
+        "general": {
+            "most_common_final_model": "Qwen3-8B",
+            "share": 1.0,
+            "gate_passed_share": 0.0,
+            "all_final_models": {
+                "Qwen3-8B": 15
+            }
+        }
+    },
+    "main_variant_routing_share": {
+        "Qwen3-8B": 0.7159892541698073,
+        "DeepSeek-R1-0528-Qwen3-8B": 0.13295065808546414,
+        "GLM-Z1-9B-0414": 0.10100307299820259,
+        "glm-4-9b-chat": 0.028140159641290272,
+        "NVIDIA-Nemotron-Nano-9B-v2": 0.021916855105235694
+    },
+    "decision_diagnostics": {
+        "changed_vs_hard_share": {
+            "e03_12_soft": 0.2160382909775795,
+            "e03_13_hard_gated": 0.16507801574610811,
+            "e03_123_soft_gated": 0.2672581307866502
+        },
+        "laya_type_max_probability_mean": 0.7722796417269111,
+        "laya_type_max_probability_median": 0.8359,
+        "laya_type_max_probability_below_0_5_share": 0.13761867433150424,
+        "laya_type_max_probability_above_0_9_share": 0.39473913422175766
+    },
+    "reproducibility_vs_e02a": {
+        "order_0_same_type_as_e02a": 1.0,
+        "order_1_same_type_as_e02a": 1.0,
+        "order_2_same_type_as_e02a": 1.0,
+        "order_0_max_abs_probability_diff": 0.0,
+        "order_0_mean_abs_probability_diff": 0.0
+    },
+    "by_dataset_mean_over_seeds": {
+        "aime": {
+            "e02a": 0.4717,
+            "e03": 0.7074,
+            "best_single": 0.7333,
+            "dataset_oracle": 0.8222
+        },
+        "bbh": {
+            "e02a": 0.7045,
+            "e03": 0.8403,
+            "best_single": 0.8383,
+            "dataset_oracle": 0.8907
+        },
+        "emorynlp": {
+            "e02a": 0.3646,
+            "e03": 0.3917,
+            "best_single": 0.3958,
+            "dataset_oracle": 0.414
+        },
+        "finqa": {
+            "e02a": 0.6871,
+            "e03": 0.7451,
+            "best_single": 0.7451,
+            "dataset_oracle": 0.7451
+        },
+        "gpqa": {
+            "e02a": 0.4454,
+            "e03": 0.5511,
+            "best_single": 0.54,
+            "dataset_oracle": 0.5933
+        },
+        "humaneval": {
+            "e02a": 0.7148,
+            "e03": 0.584,
+            "best_single": 0.584,
+            "dataset_oracle": 0.776
+        },
+        "kandk": {
+            "e02a": 0.4491,
+            "e03": 0.7536,
+            "best_single": 0.7536,
+            "dataset_oracle": 0.7962
+        },
+        "korbench": {
+            "e02a": 0.4181,
+            "e03": 0.5506,
+            "best_single": 0.5428,
+            "dataset_oracle": 0.5854
+        },
+        "livecodebench": {
+            "e02a": 0.3929,
+            "e03": 0.6612,
+            "best_single": 0.6757,
+            "dataset_oracle": 0.6776
+        },
+        "math500": {
+            "e02a": 0.869,
+            "e03": 0.9436,
+            "best_single": 0.9347,
+            "dataset_oracle": 0.9587
+        },
+        "mathbench": {
+            "e02a": 0.8043,
+            "e03": 0.9467,
+            "best_single": 0.9289,
+            "dataset_oracle": 0.9733
+        },
+        "mbpp": {
+            "e02a": 0.6514,
+            "e03": 0.5804,
+            "best_single": 0.5392,
+            "dataset_oracle": 0.7549
+        },
+        "medqa": {
+            "e02a": 0.7029,
+            "e03": 0.7984,
+            "best_single": 0.778,
+            "dataset_oracle": 0.799
+        },
+        "meld": {
+            "e02a": 0.4891,
+            "e03": 0.5346,
+            "best_single": 0.5351,
+            "dataset_oracle": 0.5611
+        },
+        "mmlupro": {
+            "e02a": 0.5475,
+            "e03": 0.688,
+            "best_single": 0.6773,
+            "dataset_oracle": 0.7133
+        }
+    }
+}

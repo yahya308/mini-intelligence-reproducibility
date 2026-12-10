@@ -1,0 +1,159 @@
+{
+  "script": "export_inputs.py",
+  "started_utc": "2026-11-20T04:06:34.477047+00:00",
+  "git": {
+    "commit": "e88831033a2c7c84b6497173c2f005332bb3b7ee",
+    "dirty": false,
+    "dirty_scope": "tracked files only, captured at start; untracked paths are listed separately",
+    "tracked_changes": [],
+    "untracked": []
+  },
+  "python": "3.12.10",
+  "python_executable": "<LOCAL_WORKSPACE>\\adaptive-llm-routing\\.venv\\Scripts\\python.exe",
+  "file": "e07_inputs.json.xz",
+  "file_sha256": "b10639fae6c7cb0ff30ead3f03323a67dfccd5d87de8d350ac5073983e3d4ce5",
+  "file_bytes": 1937924,
+  "json_sha256": "724f578edb64b3b9d61447b287595ba7584b4b916ea8dd624b867c6c1e7f34e0",
+  "json_bytes": 21910957,
+  "serialization": "json.dumps(sort_keys=True, separators=(',', ':'), ensure_ascii=False), UTF-8",
+  "compression": "lzma.compress(FORMAT_XZ, CHECK_CRC64, preset 9 | PRESET_EXTREME), Python 3.12.10",
+  "reference_hash": "json_sha256 (xz bytes may differ between liblzma versions)",
+  "rows": 12653,
+  "models": [
+    "DeepHermes-3-Llama-3-8B-Preview",
+    "DeepSeek-R1-0528-Qwen3-8B",
+    "DeepSeek-R1-Distill-Qwen-7B",
+    "Fin-R1",
+    "GLM-Z1-9B-0414",
+    "Intern-S1-mini",
+    "Llama-3.1-8B-Instruct",
+    "Llama-3.1-8B-UltraMedical",
+    "Llama-3.1-Nemotron-Nano-8B-v1",
+    "MiMo-7B-RL-0530",
+    "MiniCPM4.1-8B",
+    "NVIDIA-Nemotron-Nano-9B-v2",
+    "OpenThinker3-7B",
+    "Qwen2.5-Coder-7B-Instruct",
+    "Qwen3-8B",
+    "cogito-v1-preview-llama-8B",
+    "gemma-2-9b-it",
+    "glm-4-9b-chat",
+    "granite-3.3-8b-instruct",
+    "internlm3-8b-instruct"
+  ],
+  "checks": {
+    "keys_sha256": "d1f3da93edfe7a37b981f30764293985cc4238c84a9c7b75fdbabd2d6074d934",
+    "score_matrix_sha256": "c0e85ce808d2a3d7dd67a280f421bc375c5666a239bd1f724211127410c1f131",
+    "prompts_sha256": "10366436c4aa7baf47c14399224f776e426f110285e6917f8657702f7ed0540c",
+    "index_sha256": {
+      "42": {
+        "train": "61720b2125d952672e5e5a85ec32930c55258d876b21645302c10afcb2d32551",
+        "test": "7fcdfbde7d69dc4338a20475c2c43e591bde6073dcd5329033816d12f1a92a3f",
+        "fit": "3eb62877295b8892782b3b952bf07362b23b62c941a3fbe88c443ff4c55eb081",
+        "valid": "07cdd2c9563218b5bfed51ba876ba5e63a0528d40ba95baebb6ec0cc4bc06f35"
+      },
+      "999": {
+        "train": "eb94ceb4b6d370aeadd24bf1e691a30aba26ed82e22ebc844405916db73a29ff",
+        "test": "161df627e7a67966da3bc81380b2055b55250a86ee4a928b6029a161c003311c",
+        "fit": "48a1087e9ca0e7bee93c9ac5ef4da2ee1d2bc82c959044642984ebf053ba6e8f",
+        "valid": "892a9cf3fee6f930cf1adc193474e64e4e28c7e7ec555be04a9e737a43c4b989"
+      },
+      "2024": {
+        "train": "6aca11c46ee1b16264ebe4e1be8161d81da696e1a593ed0943427177b3af2f6b",
+        "test": "ed57e92d2d2a6f9ff2efe2c8e8bf3993c6e541a709f1bd2768917f53faa08dea",
+        "fit": "a629c762bca740c08ab612ea564032cba07f132cacb484a2be1cf9e3857476fd",
+        "valid": "86a1e5bb691d6674b9eed0db8f866ae5c3e76b266360ca9aa47d446af0195eac"
+      },
+      "2025": {
+        "train": "34d92d5141e09d71520ed7d454b306c650ee18d9fba611a6939198bf476fb7ca",
+        "test": "d55572f438a1204cc843b86d05c124e12f21be09171c77676b45014e8304c141",
+        "fit": "a6685895f66581a68acf726335e0a5832a576d8e536959f7c3d7dea3a4f16d7b",
+        "valid": "1e34e444c726f7544ac879a33ad2d61be7775241adde6cbd3465a5c464b6d861"
+      },
+      "3407": {
+        "train": "08228fc911fd878832f97a14ae7e53f813f25a7f97321eca793b56426890454f",
+        "test": "1be5b2bdacc07cfc8cfc657fc6c78b6fa6bdbfb824342a5272ad2fc1bdd1fa73",
+        "fit": "8389e6d56c8adcca1447e30091516f5fbe59f78afb8b728c5fbc876cedf6a242",
+        "valid": "04583a3322b4f821c9b18f97ac7580eb742e399195428a625ef8116c01f7e4b4"
+      },
+      "livecodebench": {
+        "train": "522b78f8875198a5f58c2cdc6d402f6cd23cc4b68a55b3119725342b7f1aa215",
+        "test": "30315c9fffb3a0382b524ae16a7c1327c7462fd7fc2bd8939f4f1c71bdc8a209",
+        "fit": "f7b9cb8598fc53d4aed4060de39dfa5c41a6870b0b88f6ff01dccf889ae61bdf",
+        "valid": "c5d48ee2573d733052109fc462025511783fc204a06165c8e55767f9b7468b94"
+      },
+      "arcc": {
+        "train": "c5dd77435c7cce789acded6b9f3dd8073c43365383557a04f77016fa2cc21be6",
+        "test": "16fb967564ce707330370664beafb7e71cacde1b2a9a528f91d650066f7de4b0",
+        "fit": "a9ed0a11ecaf098d1276d9f1e96b57c961d91f21f7f8a4e17568e7386a4a35fd",
+        "valid": "4d98b5850aa7071b2b77e0a792895747e8831fb4d25488e19aaf00e8858343a0"
+      }
+    }
+  },
+  "e06_checks": {
+    "keys_sha256": true,
+    "score_matrix_sha256": true,
+    "models": true,
+    "split_labels": true,
+    "42_indices": true,
+    "42_best_single": true,
+    "999_indices": true,
+    "999_best_single": true,
+    "2024_indices": true,
+    "2024_best_single": true,
+    "2025_indices": true,
+    "2025_best_single": true,
+    "3407_indices": true,
+    "3407_best_single": true,
+    "livecodebench_indices": true,
+    "livecodebench_best_single": true,
+    "arcc_indices": true,
+    "arcc_best_single": true
+  },
+  "split_sizes": {
+    "42": {
+      "train": 8031,
+      "test": 3450,
+      "fit": 6825,
+      "valid": 1206
+    },
+    "999": {
+      "train": 8031,
+      "test": 3450,
+      "fit": 6828,
+      "valid": 1203
+    },
+    "2024": {
+      "train": 8031,
+      "test": 3450,
+      "fit": 6825,
+      "valid": 1206
+    },
+    "2025": {
+      "train": 8033,
+      "test": 3448,
+      "fit": 6830,
+      "valid": 1203
+    },
+    "3407": {
+      "train": 8032,
+      "test": 3449,
+      "fit": 6828,
+      "valid": 1204
+    },
+    "livecodebench": {
+      "train": 10426,
+      "test": 1055,
+      "fit": 8862,
+      "valid": 1564
+    },
+    "arcc": {
+      "train": 11481,
+      "test": 1172,
+      "fit": 9759,
+      "valid": 1722
+    }
+  },
+  "privacy": "contains benchmark prompt text: never committed; move only by private transfer",
+  "finished_utc": "2026-11-20T04:06:52.049714+00:00"
+}

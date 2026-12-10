@@ -1,0 +1,198 @@
+[smoke] 12653 rows from export, GPU NVIDIA GeForce RTX 4070 Laptop GPU, amp bf16
+<LOCAL_WORKSPACE>\adaptive-llm-routing\.venv\Lib\site-packages\laya\agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[frozen] extracting view 423 for 160 rows
+[frozen] extracting view full for 160 rows
+[F423] 42: epoch 9, val BCE 0.6594, threshold always_fallback, vs E06-A: not comparable
+[Ffull] 42: epoch 9, val BCE 0.6594, threshold always_fallback
+[F423] wrote probs_F423.npz: 4,139 bytes
+[Ffull] wrote probs_Ffull.npz: 4,139 bytes
+<LOCAL_WORKSPACE>\adaptive-llm-routing\.venv\Lib\site-packages\laya\agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[lr] full lr 1e-05: fit 96, validation 32
+  epoch 1: train BCE 0.6714, val BCE 0.66585 *, 14.2 fit/s, 119.8 val/s, micro 44 (GC 44), peak 6.66 GiB
+[lr] full lr 2e-05: fit 96, validation 32
+  epoch 1: train BCE 0.6712, val BCE 0.66658 *, 14.5 fit/s, 118.9 val/s, micro 44 (GC 44), peak 6.66 GiB
+[lr] full lr 5e-05: fit 96, validation 32
+  epoch 1: train BCE 0.6731, val BCE 0.66163 *, 13.4 fit/s, 118.9 val/s, micro 44 (GC 44), peak 6.66 GiB
+[lr] chosen encoder lr 5e-05 (full)
+[D423] 42: fit 96, validation 32, test 32, lr 5e-05
+  epoch 1: train BCE 0.6731, val BCE 0.66163 *, 9.3 fit/s, 74.2 val/s, micro 44 (GC 44), peak 6.66 GiB
+[D423] 42: retrained twin of the stage-0 run: identical (val BCE diff 0, max val prob diff 0, epochs 1/1)
+[D423] 42: best epoch 1, val BCE 0.66163, threshold always_fallback, train 0.2 min, test 107.8/s
+[D423] wrote probs_D423.npz: 4,142 bytes
+<LOCAL_WORKSPACE>\adaptive-llm-routing\.venv\Lib\site-packages\laya\agent.py:2259: RuntimeWarning: laya: this checkpoint ships invalid temperatures or values outside [0.5, 5]; using choice:11+=0.10058280825614929 -> 0.5. Treat confidence from the affected entries as uncalibrated.
+  return Agent(model_id_or_path, device=device, token=token, subfolder=subfolder, fast=fast,
+[Dfull] 42: fit 96, validation 32, test 32, lr 5e-05
+  epoch 1: train BCE 0.6731, val BCE 0.66163 *, 9.3 fit/s, 73.8 val/s, micro 44 (GC 44), peak 6.66 GiB
+[Dfull] 42: best epoch 1, val BCE 0.66163, threshold always_fallback, train 0.2 min, test 107.7/s
+[Dfull] wrote probs_Dfull.npz: 4,142 bytes
+evaluated 42: F423 0.7500, Ffull 0.7500, D423 0.7188, Dfull 0.7188
+[smoke] done in 75 s; outputs in <LOCAL_APPDATA>\Temp\e07_smoke_full_bf16
+{
+  "started_utc": "2026-11-20T04:11:58.910436+00:00",
+  "options": {
+    "stage": "smoke",
+    "deep": "full",
+    "amp": "bf16",
+    "inputs": "inputs/e07_inputs.json.xz",
+    "out": "None",
+    "log_dir": "<LOCAL_APPDATA>\\Temp\\e07_runs",
+    "log_subdir": "None",
+    "vram_cap": "none",
+    "gc_tokens": "0",
+    "save_checkpoint_for": "42",
+    "micro_cap": "512",
+    "smoke_max_content": "256",
+    "smoke_lr": "None"
+  },
+  "rows": {
+    "fit": 96,
+    "valid": 32,
+    "test": 32,
+    "content_over_423": 0,
+    "content_over_2046": 0,
+    "longest_content": 256
+  },
+  "timings": {
+    "frozen_seconds": 6.347613800084218,
+    "lr_seconds": 26.79742710001301,
+    "D423_seconds": 16.893391099991277,
+    "Dfull_seconds": 17.0043959999457,
+    "eval_seconds": 1.4665912999771535,
+    "wall_seconds": 74.95258000004105
+  },
+  "torch": {
+    "deterministic": true,
+    "cublas_workspace_config": ":4096:8",
+    "float32_matmul_precision": "highest",
+    "torch_threads": 4,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "gpu_capability": "8.9",
+    "bf16_supported": true,
+    "vram_total_bytes": 8585216000,
+    "vram_free_at_start_bytes": 7411335168,
+    "allocator_cap_bytes": null,
+    "allocator_cap_rule": "no cap",
+    "torch_cuda": "13.0",
+    "cudnn": 92400,
+    "sdpa": {
+      "flash_enabled": true,
+      "mem_efficient_enabled": true,
+      "math_enabled": true,
+      "cudnn_enabled": true,
+      "selected": {
+        "bfloat16_eval_masked": "EFFICIENT_ATTENTION",
+        "bfloat16_eval_unmasked": "EFFICIENT_ATTENTION",
+        "bfloat16_train_masked": "EFFICIENT_ATTENTION",
+        "bfloat16_train_unmasked": "EFFICIENT_ATTENTION",
+        "float16_eval_masked": "EFFICIENT_ATTENTION",
+        "float16_eval_unmasked": "EFFICIENT_ATTENTION",
+        "float16_train_masked": "EFFICIENT_ATTENTION",
+        "float16_train_unmasked": "EFFICIENT_ATTENTION"
+      }
+    }
+  },
+  "e06_batch_parity": {
+    "batch_0": {
+      "width": 66,
+      "bitwise_equal": true,
+      "max_abs_diff": 0.0
+    },
+    "batch_1": {
+      "width": 68,
+      "bitwise_equal": true,
+      "max_abs_diff": 0.0
+    },
+    "batch_1578": {
+      "width": 425,
+      "bitwise_equal": true,
+      "max_abs_diff": 0.0
+    },
+    "batch_1579": {
+      "width": 425,
+      "bitwise_equal": true,
+      "max_abs_diff": 0.0
+    }
+  },
+  "peak_vram_frozen_bytes": 1779520000,
+  "lr_selection_check": true,
+  "D423": {
+    "train_samples_per_s": 9.342684711974137,
+    "eval_samples_per_s": 74.24177110305178,
+    "test_samples_per_s": 107.78547996038827,
+    "peak_allocated_bytes": 7149373440,
+    "peak_reserved_bytes": 7795113984,
+    "micro_batches": 44,
+    "checkpointed_micro_batches": 44,
+    "skipped_steps": 0,
+    "val_bce": 0.6616282859702646,
+    "reused_stage0": null,
+    "stage0_comparison": {
+      "stage0_record_train_hash": "9371ca05e9d6e7a659d4b05c4af38cb2fcd06962ea51d2da757eb85fe96b546a",
+      "stage0_min_val_bce": 0.6616282859702646,
+      "min_val_bce": 0.6616282859702646,
+      "val_bce_diff": 0.0,
+      "stage0_best_epoch": 1,
+      "best_epoch": 1,
+      "max_abs_val_prob_diff": 0.0,
+      "identical": true
+    },
+    "parameters": {
+      "encoder": 394781696,
+      "head": 135828,
+      "trainable": 394917524
+    },
+    "checkpoint": {
+      "path": "artifacts/checkpoints/D423/42.safetensors",
+      "sha256": "48034a84ef1be8c0d843b9e2536cd4d202b6c1b10bddc375bcc1837539184ef7",
+      "bytes": 1579690080,
+      "format": "safetensors fp32: encoder (canonical ModernBERT names) + head",
+      "reload_check_max_abs_logit_diff": 0.0,
+      "reload_check_seconds": 2.943729699938558
+    },
+    "checkpoint_note": null
+  },
+  "Dfull": {
+    "train_samples_per_s": 9.311760777077671,
+    "eval_samples_per_s": 73.82040189568508,
+    "test_samples_per_s": 107.69127738912773,
+    "peak_allocated_bytes": 7149373440,
+    "peak_reserved_bytes": 7795113984,
+    "micro_batches": 44,
+    "checkpointed_micro_batches": 44,
+    "skipped_steps": 0,
+    "val_bce": 0.6616282859702646,
+    "reused_stage0": null,
+    "stage0_comparison": null,
+    "parameters": {
+      "encoder": 394781696,
+      "head": 135828,
+      "trainable": 394917524
+    },
+    "checkpoint": {
+      "path": "artifacts/checkpoints/Dfull/42.safetensors",
+      "sha256": "bec06beafc897a5188882dad1359e8ed179c6126671bd413e4fc146a77b3b653",
+      "bytes": 1579690088,
+      "format": "safetensors fp32: encoder (canonical ModernBERT names) + head",
+      "reload_check_max_abs_logit_diff": 0.0,
+      "reload_check_seconds": 3.122407899936661
+    },
+    "checkpoint_note": null
+  },
+  "lr": 5e-05,
+  "contrasts": {
+    "C1_raw": -0.03125,
+    "C2_raw": 0.0,
+    "C3_raw": 0.0,
+    "C4_raw": 0.0,
+    "C5_raw": -0.03125,
+    "C1_gate": 0.0,
+    "C2_gate": 0.0,
+    "C3_gate": 0.0,
+    "C4_gate": -0.0625,
+    "C5_gate": 0.0
+  },
+  "finished_utc": "2026-11-20T04:13:13.863510+00:00"
+}
+

@@ -1,0 +1,9 @@
+posthoc_analysis.py started 2026-11-20T08:34:55.890987+00:00
+git {"commit": "dae4bbcd671b23a01a1686cefa993fa9937a2022", "dirty": false, "dirty_scope": "tracked files only, captured at start; untracked paths are listed separately", "tracked_changes": [], "untracked": ["thesis/experiments/07_deep_finetune_long_context/posthoc_analysis.py"]}
+rows 19474; models 20
+1. D423 - E06-B / E06-A: equal to e07b_summary.json
+2. F423 vs E06-A: 3524 changed raw routes
+5. Oracle values equal to E03 results/summary.json
+wrote posthoc.json: sha256 d95a07779cb9e81ac8be20d9068eb6f11918d46ec8c6ab8d2baff2675d1be072
+wrote posthoc.md: sha256 f3ba8f70c224b1724756ded16636d24dbabf267a9d46dbc3cf45d34782820cc5
+finished in 3.05 s

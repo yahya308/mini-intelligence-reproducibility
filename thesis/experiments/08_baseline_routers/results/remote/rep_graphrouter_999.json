@@ -1,0 +1,11 @@
+{
+  "spec": {
+    "kind": "rep_graphrouter",
+    "label": "999"
+  },
+  "ok": true,
+  "seconds": 4413.860828946,
+  "finished_utc": "2026-12-04T19:22:07.730189+00:00",
+  "gpu": "NVIDIA L4",
+  "commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef"
+}

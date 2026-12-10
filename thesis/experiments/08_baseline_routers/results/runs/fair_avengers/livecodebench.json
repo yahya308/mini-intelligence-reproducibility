@@ -1,0 +1,40 @@
+{
+  "method": "fair_avengers",
+  "label": "livecodebench",
+  "run_hash": "4355698655ce228f6dcbe81d19da7263889f372f5cd20ce63ee456c6fa31e317",
+  "config": {
+    "arm": "fair",
+    "router": "avengers",
+    "chosen": {
+      "k": 128,
+      "top_k": 3,
+      "beta": 9.0
+    },
+    "seed": 42,
+    "split": {
+      "train": "522b78f8875198a5f58c2cdc6d402f6cd23cc4b68a55b3119725342b7f1aa215",
+      "test": "30315c9fffb3a0382b524ae16a7c1327c7462fd7fc2bd8939f4f1c71bdc8a209",
+      "fit": "f7b9cb8598fc53d4aed4060de39dfa5c41a6870b0b88f6ff01dccf889ae61bdf",
+      "valid": "c5d48ee2573d733052109fc462025511783fc204a06165c8e55767f9b7468b94"
+    }
+  },
+  "seconds": 40.18859130004421,
+  "validation": {
+    "dataset_avg": 0.7243910760959281,
+    "sample_avg": 0.7122762148337596
+  },
+  "cluster": {
+    "n_clusters": 128,
+    "centers_sha256": "404c3f60b0d806d6c44693459efe5a67c87431e3debbf07d6eff3f20a92cde19",
+    "clusters_with_data": 128,
+    "size_min": 7,
+    "size_max": 342,
+    "kmeans_n_iter": 40,
+    "kmeans_inertia": 2092.683441402707
+  },
+  "outputs": ".cache/runs/fair_avengers/livecodebench.npz",
+  "outputs_sha256": "e8ac4a4461f792b5d131b762c16b958680cc6a06e673bc5b89933dda0956f726",
+  "written_utc": "2026-12-04T16:51:32.006689+00:00",
+  "git_commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef",
+  "git_dirty": false
+}

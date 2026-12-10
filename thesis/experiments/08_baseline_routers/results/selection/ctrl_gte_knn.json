@@ -1,0 +1,22 @@
+{
+  "method": "ctrl_gte_knn",
+  "selection_hash": "87a975032d96dbcfcb3f48a03f87da16c9413e9b80c14a9d9726a6a2de2033e3",
+  "split": "42",
+  "grid": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "scores": {
+    "8": 0.7284643503048558,
+    "16": 0.7312336738112816,
+    "32": 0.7509866852742311,
+    "64": 0.7561808868924944
+  },
+  "chosen": {
+    "k": 64
+  },
+  "rule": "highest validation Dataset-Avg; ties: smaller k",
+  "written_utc": "2026-12-04T16:52:26.220766+00:00"
+}

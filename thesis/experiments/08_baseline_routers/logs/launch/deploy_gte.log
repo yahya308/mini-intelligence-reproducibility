@@ -1,0 +1,10 @@
+✓ Created objects.
+├── ✓ Uploaded 
+│   <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experi
+│   ments\08_baseline_routers\embed_modal.py
+├── ✓ Created Function download.
+├── ✓ Created Function embed.
+└── ✓ Created Function sensitivity.
+✓ App deployed in 3.469s! 🎉
+
+View Deployment: https://modal.com/apps/<modal-workspace>/main/deployed/e08-gte

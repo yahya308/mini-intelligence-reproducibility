@@ -1,0 +1,101 @@
+{
+  "method": "rep_graphrouter",
+  "label": "42",
+  "run_hash": "1a3a0e65b08cdcd3795d82c46e16cc6d0145b181ff64ecbb38cb1bd0469dea80",
+  "config": {
+    "arm": "replication",
+    "router": "graphrouter",
+    "task_mode": "task",
+    "overrides": {
+      "train_epoch": 10000
+    },
+    "base_config_sha256": "924acacfafd4227f2e1de450a51671aeb74755bb18658e5ec401157a744b6de1",
+    "split": {
+      "train": "61720b2125d952672e5e5a85ec32930c55258d876b21645302c10afcb2d32551",
+      "test": "7fcdfbde7d69dc4338a20475c2c43e591bde6073dcd5329033816d12f1a92a3f",
+      "fit": "3eb62877295b8892782b3b952bf07362b23b62c941a3fbe88c443ff4c55eb081",
+      "valid": "07cdd2c9563218b5bfed51ba876ba5e63a0528d40ba95baebb6ec0cc4bc06f35"
+    }
+  },
+  "config_used": {
+    "llm_description_path": "data/LLM_Descriptions.json",
+    "llm_embedding_path": "data/llm_description_embedding.pkl",
+    "saved_router_data_path": "data/router_data.csv",
+    "query_response_length": 512,
+    "seed": 1881,
+    "wandb_key": "",
+    "model_path": "/runs/out/real_136d2d8/.cache/work/rep_graphrouter/42/best_model.pth",
+    "train_epoch": 10000,
+    "scenario": "Performance First",
+    "llm_num": 20,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "train_mask_rate": 0.5,
+    "batch_size": 32,
+    "split_ratio": [
+      0.7,
+      0.0,
+      0.3
+    ],
+    "embedding_dim": 8,
+    "edge_dim": 3
+  },
+  "seconds": 4457.034788113,
+  "code_metrics": {
+    "verdict": {
+      "dataset_avg": 0.696813061401214,
+      "sample_avg": 0.6868833430063842,
+      "per_dataset": {
+        "aime": 0.6666666666666666,
+        "bbh": 0.8518518518518519,
+        "emorynlp": 0.3923444976076555,
+        "finqa": 0.7339181286549707,
+        "gpqa": 0.55,
+        "humaneval": 0.68,
+        "kandk": 0.8293838862559242,
+        "korbench": 0.5946666666666667,
+        "livecodebench": 0.6750788643533123,
+        "math500": 0.9,
+        "mathbench": 0.9111111111111111,
+        "mbpp": 0.7474402730375427,
+        "medqa": 0.774869109947644,
+        "meld": 0.4648648648648649,
+        "mmlupro": 0.68
+      }
+    },
+    "last": {
+      "dataset_avg": 0.6813317817379289,
+      "sample_avg": 0.6674405107370864,
+      "per_dataset": {
+        "aime": 0.6666666666666666,
+        "bbh": 0.845679012345679,
+        "emorynlp": 0.3875598086124402,
+        "finqa": 0.695906432748538,
+        "gpqa": 0.5333333333333333,
+        "humaneval": 0.68,
+        "kandk": 0.8104265402843602,
+        "korbench": 0.616,
+        "livecodebench": 0.6214511041009464,
+        "math500": 0.9066666666666666,
+        "mathbench": 0.9111111111111111,
+        "mbpp": 0.6928327645051194,
+        "medqa": 0.7277486910994765,
+        "meld": 0.4945945945945946,
+        "mmlupro": 0.63
+      }
+    },
+    "peak_epoch": 1426
+  },
+  "history_sha256": "1a834b607867c8c2798e19db4eddd3fb5dcb4f1af67fd8c79a0bb52373303f2e",
+  "trainable_parameters": 115468,
+  "queries": 11467,
+  "edges": 229340,
+  "gpu": "NVIDIA L4",
+  "costs_sha256": "ffe4882a8843a4133b6abee9d8b783e019ee37e6b1283b29986bcb0fad81720e",
+  "best_state_sha256": "e7f1a465b6d8f91d129643f796ce542e58e8b90d7e51ff7744264d56f43ed695",
+  "outputs": ".cache/runs/rep_graphrouter/42.npz",
+  "outputs_sha256": "82a0760ec4ab4ca01acd122a7b72f75b81613685932eb170efc764d0de2b5cf0",
+  "written_utc": "2026-12-04T18:08:26.264422+00:00",
+  "git_commit": "136d2d80e7c2a7b80cfe186b792b1740571568ef",
+  "git_dirty": false
+}

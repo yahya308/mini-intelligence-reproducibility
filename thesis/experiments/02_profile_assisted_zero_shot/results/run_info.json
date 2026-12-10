@@ -1,0 +1,134 @@
+{
+    "e02a": {
+        "environment": {
+            "laya_version": "0.3.20",
+            "torch": "2.14.0+cu130",
+            "cuda": "13.0",
+            "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+            "batch_size": 8,
+            "max_len": 512,
+            "head_max_len": 192,
+            "queries": 11481,
+            "git": {
+                "commit": "fd9ffdf8355943763a3dbac2a9d82239f9c214e1",
+                "dirty": true
+            },
+            "date": "2026-10-21 17:39:43"
+        },
+        "orders": [
+            {
+                "order_index": 0,
+                "order_seed": null,
+                "order": [
+                    "math",
+                    "code",
+                    "medical",
+                    "finance",
+                    "science",
+                    "logic",
+                    "emotion",
+                    "general"
+                ],
+                "head_tokens": 85,
+                "query_token_room": 423,
+                "truncated_query_share": 0.3487501088755335,
+                "seconds": 136.65762970002834,
+                "queries_per_second": 84.01287235261933,
+                "milliseconds_per_query": 11.902937871268037,
+                "peak_vram_gb": 2.501159191131592
+            },
+            {
+                "order_index": 1,
+                "order_seed": 1,
+                "order": [
+                    "finance",
+                    "emotion",
+                    "code",
+                    "logic",
+                    "general",
+                    "math",
+                    "science",
+                    "medical"
+                ],
+                "head_tokens": 85,
+                "query_token_room": 423,
+                "truncated_query_share": 0.3487501088755335,
+                "seconds": 137.47120730008464,
+                "queries_per_second": 83.51567012093106,
+                "milliseconds_per_query": 11.973800827461428,
+                "peak_vram_gb": 2.461942672729492
+            },
+            {
+                "order_index": 2,
+                "order_seed": 2,
+                "order": [
+                    "logic",
+                    "finance",
+                    "science",
+                    "code",
+                    "medical",
+                    "emotion",
+                    "general",
+                    "math"
+                ],
+                "head_tokens": 85,
+                "query_token_room": 423,
+                "truncated_query_share": 0.3487501088755335,
+                "seconds": 136.0739806999918,
+                "queries_per_second": 84.37322066231499,
+                "milliseconds_per_query": 11.852101794268078,
+                "peak_vram_gb": 2.461942672729492
+            }
+        ],
+        "warmup_states": 1000,
+        "warmup_seconds": 14.116432799957693
+    },
+    "e02b": {
+        "environment": {
+            "laya_version": "0.3.20",
+            "torch": "2.14.0+cu130",
+            "cuda": "13.0",
+            "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+            "batch_size": 8,
+            "max_len": 512,
+            "head_max_len": 192,
+            "queries": 11481,
+            "git": {
+                "commit": "fd9ffdf8355943763a3dbac2a9d82239f9c214e1",
+                "dirty": true
+            },
+            "date": "2026-10-21 17:39:43"
+        },
+        "warmup_states": 1000,
+        "warmup_seconds": 12.019451400032267,
+        "questions": 20,
+        "head_tokens": {
+            "fit_00": 90,
+            "fit_01": 102,
+            "fit_02": 95,
+            "fit_03": 74,
+            "fit_04": 74,
+            "fit_05": 80,
+            "fit_06": 76,
+            "fit_07": 76,
+            "fit_08": 97,
+            "fit_09": 81,
+            "fit_10": 77,
+            "fit_11": 91,
+            "fit_12": 77,
+            "fit_13": 90,
+            "fit_14": 84,
+            "fit_15": 88,
+            "fit_16": 67,
+            "fit_17": 82,
+            "fit_18": 76,
+            "fit_19": 74
+        },
+        "query_token_room": 406,
+        "truncated_query_share": 0.36425398484452576,
+        "seconds": 2720.0023440001532,
+        "queries_per_second": 4.220952244885034,
+        "milliseconds_per_query": 236.91336503790203,
+        "peak_vram_gb": 2.502124309539795
+    }
+}

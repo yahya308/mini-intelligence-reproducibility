@@ -1,0 +1,101 @@
+✓ Initialized. View run at 
+https://modal.com/apps/<modal-workspace>/main/ap-DqbQs73M94IHv0TLdZC6YI
+✓ Created objects.
+├── ✓ Uploaded 
+│   <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis\experi
+│   ments\08_baseline_routers\modal_runs.py
+├── ✓ Created Function run_embedllm.
+├── ✓ Created Function run_graphrouter.
+├── ✓ Created Function phase2_watch.
+├── ✓ Created Function bench_remote.
+└── ✓ Created Function tests_remote.
+Traceback (most recent call last):
+  File "/pkg/modal/_runtime/container_io_manager.py", line 987, in handle_input_exception
+    yield
+  File "/pkg/modal/_container_entrypoint.py", line 189, in run_input_sync
+    values = io_context.call_function_sync()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/pkg/modal/_runtime/container_io_manager.py", line 266, in call_function_sync
+    expected_value_or_values = self.finalized_function.callable(*args, **kwargs)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/modal_runs.py", line 237, in tests_remote
+    prepare(commit, need_embeddings=False)
+  File "/root/modal_runs.py", line 78, in prepare
+    manifest = json.loads(Path(RUNS, "src", f"{commit}.json").read_text(encoding="utf-8"))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/runs/src/eca70a7c39d1fe36445a672cebc3cba7c656fac3.json'
+Stopping app - uncaught exception raised locally: FileNotFoundError(2, 'No such file or directory').
+Runner terminated.
+┌───────────────────── Traceback (most recent call last) ─────────────────────┐
+│ <LOCAL_WORKSPACE>\adaptive-llm-routing\thesis/experi │
+│ ments/08_baseline_routers/modal_runs.py:264 in tests                        │
+│                                                                             │
+│   263 def tests(commit: str, gpu: str = DEFAULT_GPU):                       │
+│ > 264 │   result = tests_remote.with_options(gpu=gpu).remote(commit)        │
+│   265 │   print(json.dumps(dict(returncode=result["returncode"], environmen │
+│                                                                             │
+│ <LOCAL_WORKSPACE>\modal-client\.venv\Lib\site-packag │
+│ es\modal\_object.py:49 in wrapped                                           │
+│                                                                             │
+│    48 │   │   await self.hydrate()                                          │
+│ >  49 │   │   return await method(self, *args, **kwargs)                    │
+│    50                                                                       │
+│                                                                             │
+│ <LOCAL_WORKSPACE>\modal-client\.venv\Lib\site-packag │
+│ es\modal\_functions.py:2115 in remote                                       │
+│                                                                             │
+│   2114 │   │                                                                │
+│ > 2115 │   │   return await self._call_function(args, kwargs)               │
+│   2116                                                                      │
+│                                                                             │
+│ <LOCAL_WORKSPACE>\modal-client\.venv\Lib\site-packag │
+│ es\modal\_functions.py:2050 in _call_function                               │
+│                                                                             │
+│   2049 │   │                                                                │
+│ > 2050 │   │   return await invocation.run_function()                       │
+│   2051                                                                      │
+│                                                                             │
+│ <LOCAL_WORKSPACE>\modal-client\.venv\Lib\site-packag │
+│ es\modal\_functions.py:527 in run_function                                  │
+│                                                                             │
+│    526 │   │   │   # No more retries left.                                  │
+│ >  527 │   │   │   return await _process_result(                            │
+│    528 │   │   │   │   await_response.output.result, await_response.output. │
+│                                                                             │
+│ <LOCAL_WORKSPACE>\modal-client\.venv\Lib\site-packag │
+│ es\modal\_utils\function_utils.py:572 in _process_result                    │
+│                                                                             │
+│   571 │   │   │                                                             │
+│ > 572 │   │   │   raise exc_with_hints(exc)                                 │
+│   573                                                                       │
+│                                                                             │
+│     ...Remote call to Modal Function (ta-01M90FNYEGV0403WXQ8D9GZR8R)...     │
+│                                                                             │
+│ /root/modal_runs.py:237 in tests_remote                                     │
+│                                                                             │
+│ > 237 prepare(commit, need_embeddings=False)                                │
+│                                                                             │
+│                                                                             │
+│ /root/modal_runs.py:78 in prepare                                           │
+│                                                                             │
+│ > 78 manifest = json.loads(Path(RUNS, "src", f"{commit}.json").read_text(en │
+│                                                                             │
+│                                                                             │
+│ /usr/local/lib/python3.12/pathlib.py:1027 in read_text                      │
+│                                                                             │
+│ > 1027 with self.open(mode='r', encoding=encoding, errors=errors) as f:     │
+│                                                                             │
+│                                                                             │
+│ /usr/local/lib/python3.12/pathlib.py:1013 in open                           │
+│                                                                             │
+│ > 1013 return io.open(self, mode, buffering, encoding, errors, newline)     │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+FileNotFoundError: [Errno 2] No such file or directory: 
+'/runs/src/eca70a7c39d1fe36445a672cebc3cba7c656fac3.json'
