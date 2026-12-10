@@ -1,0 +1,152 @@
+diff --git a/thesis/experiments/07_deep_finetune_long_context/README.md b/thesis/experiments/07_deep_finetune_long_context/README.md
+index 518dcc3..5cdfdae 100644
+--- a/thesis/experiments/07_deep_finetune_long_context/README.md
++++ b/thesis/experiments/07_deep_finetune_long_context/README.md
+@@ -145,7 +145,8 @@ derin kolu aynı varyantı kullanır.
+   gradyan normu 1,0'da kırpılır. fp16'da `torch.amp.GradScaler` kullanılır.
+ - **Takvim:** 5 epoch için planlanan adımların %6'sı boyunca doğrusal ısınma, sonra 5. epoch'un sonunda 0'a
+   doğrusal düşüş. Adım s için çarpan: s < W ise (s+1)/W, değilse (T − s)/(T − W); T = 5 epoch'luk adım sayısı,
+-  W = ⌈0,06 T⌉. Erken durdurmada takvim değişmez.
++  W = ⌈0,06 T⌉. Erken durdurmada takvim değişmez. Çarpan iki parametre grubuna da uygulanır: başlığın lr'si de
++  ısınır ve düşer (E06'da başlık lr'si sabitti, 1e-3).
+ - **Batch'ler (`bucketing.py`):** mantıksal batch 16 sorgu. Her epoch'ta uygun sorgular bölmenin RNG'siyle
+   karıştırılır, 1.024'lük parçalara bölünür, her parça uzunluğa göre sıralanır, 16'lık batch'lere kesilir ve
+   bütün batch'lerin sırası yeniden karıştırılır. Her mantıksal batch en fazla 2.048 dolgulu tokenlık
+@@ -233,9 +234,11 @@ E06'nın değerlendirme kodu ve kuralları kullanılır (aynı bootstrap: 2.000
+ ### Donanım ve hassasiyet tutarlılığı
+ 
+ Bir 2 × 2'nin dört kolu aynı GPU türünde ve aynı hassasiyette (`--amp`) üretilir. Her çıktı GPU adını,
+-hassasiyeti ve derin varyantı kaydeder; bir aşama, aynı çıktı klasöründe farklı bir GPU, hassasiyet ya da
+-varyantla üretilmiş bitmiş çıktı bulursa çalışmayı reddeder. bf16 desteklemeyen bir GPU'da (ör. T4) `--amp bf16`
+-reddedilir; o zaman bütün aşamalar `--amp fp16` ile çalışır.
++hassasiyeti, derin varyantı ve `--gc-tokens` değerini kaydeder; bir aşama, aynı çıktı klasöründe bunlardan biri
++farklı bitmiş bir çıktı bulursa çalışmayı reddeder. GPU adı **tam olarak** aynı olmalıdır: örneğin
++"A100-SXM4-40GB" ile "A100-SXM4-80GB" karışmaz. bf16 yalnız doğal desteği olan GPU'larda (hesaplama yeteneği
++≥ 8.0) kabul edilir; T4 (sm_75) bf16'yı yalnız öykünür, orada `--amp bf16` reddedilir ve bütün aşamalar
++`--amp fp16` ile çalışır.
+ 
+ > **DONANIM VE DERİN KOL KARARI: HENÜZ VERİLMEDİ**
+ >
+@@ -245,7 +248,7 @@ reddedilir; o zaman bütün aşamalar `--amp fp16` ile çalışır.
+ > - Derin varyant (`--deep`): `lora` / `full` — **seçilmedi**
+ > - GPU türü (yerel RTX 4070 Laptop ya da bulut GPU'su): **seçilmedi**
+ > - Hassasiyet (`--amp`): `bf16` / `fp16` — **seçilmedi**
+-> - Girdi kaynağı (`--inputs`): `bench` (yerel `data/`) / `inputs/e07_inputs.json.xz` — **seçilmedi**
++> - Girdi kaynağı (`--inputs`): `bench` (yerel `data/`) / `inputs/e07_inputs.json.xz` (Git'te değil; özel aktarımla) — **seçilmedi**
+ > - Gradyan checkpoint eşiği (`--gc-tokens`, varsayılan 2.048) ve bellek sınırı (`--vram-cap`, varsayılan `auto`)
+ > - Tam fine-tuning'de checkpoint'i saklanacak çalıştırmalar (`--save-checkpoint-for`, ör. `arcc`)
+ > - Kararı veren, tarih ve commit
+@@ -261,13 +264,16 @@ reddedilir; o zaman bütün aşamalar `--amp fp16` ile çalışır.
+   Değerlendirme `artifacts/routes.csv.gz` ve `artifacts/comparison_scores.csv.gz` yazar.
+ - **Checkpoint'ler Git'e girmez** (yükleme hızı 19 KB/sn): LoRA + başlık yaklaşık 29 MB (fp32 `.pt`, her zaman
+   saklanır), dondurulmuş başlıklar yaklaşık 0,5 MB (her zaman), tam fine-tuning yalnız `--save-checkpoint-for`
+-  ile istenen çalıştırmalarda (bf16 safetensors, kodlayıcı + başlık, yaklaşık 0,8 GB). SHA-256 özetleri çalıştırma
+-  kayıtlarında ve `results/checkpoint_manifest.json`'dadır.
++  ile istenen çalıştırmalarda (fp32 safetensors, kodlayıcı + başlık, yaklaşık 1,6 GB; bulutta kalır). Her derin
++  checkpoint kaydedildikten sonra diskten yeniden yüklenir ve doğrulama logit'leri yeniden hesaplanır; fark
++  (`reload_check_max_abs_logit_diff`) 0 ya da çok küçük olmalıdır, değilse çalıştırma durur. SHA-256 özetleri
++  çalıştırma kayıtlarında ve `results/checkpoint_manifest.json`'dadır.
+ - Her aşama `results/run_info_<aşama>.json` yazar: Git commit'i ve durumu, Laya / torch / transformers
+   sürümleri, GPU, hassasiyet, seçilen lr, yüklenen tez kaynaklarının özetleri. Ana aşamalar Git ağacında
+   izlenen bir değişiklik varsa çalışmaz.
+-- Loglar çalışma sırasında repo dışına yazılır (`%TEMP%\e07_runs\*.log`), sonra `--stage logs` ile `logs/`
+-  klasörüne kopyalanır.
++- Loglar çalışma sırasında repo dışına yazılır (`%TEMP%\e07_runs\*.log`), sonra `--stage logs` ile
++  `logs/run_<GPU adı>/` klasörüne atomik olarak kopyalanır (`--log-subdir` ile değiştirilebilir). Git'in izlediği
++  bir log dosyasının üzerine asla yazılmaz.
+ 
+ ## Beklenen hesaplama süresi (RTX 4070 Laptop, LoRA, pilotun hızlarıyla)
+ 
+@@ -295,6 +301,35 @@ RAM kullanan) süreç çalıştırılır.
+ - **Tek bölme ile lr seçimi:** aşama 0 yalnız seed 42'nin iç doğrulamasını kullanır.
+ - **Aktarım kümeleri tek veri kümesidir** (E06'daki gibi); ARC yönlendiricileri ayırt etmez.
+ 
++## Denetim sonrası eklemeler (20 Kasım 2026, gerçek çalıştırmadan önce)
++
++Bağımsız bir denetim `8451555`'i inceledi; çekirdek matematikte hata bulmadı. Bulut çalıştırmasından önce şunlar
++eklendi (yöntem ve kıyaslar değişmedi):
++
++- **Girdi dosyası Git geçmişinden çıkarıldı** (yayımlanmamış dal yerelde yeniden yazıldı) ve yeniden üretilebilir
++  yapıldı; ayrıntılar "Uygulama notları"nda.
++- **Özete giren tarif:** bir modeli, seçimini, kaydını ya da tahminlerini etkileyen bütün kod `recipe.py`'ye
++  taşındı ve `pipeline.TRAIN_SOURCES`'a eklendi; `run.py` yalnız düzenleme yapar.
++- **Eski lr seçimi reddedilir:** derin aşamalar, seçilen lr için D423-42'nin eğitim özetini o anki kodla yeniden
++  hesaplar; `lr_selection.json`'daki özetle aynı değilse (kod, girdi ya da ayar değişmişse) çalışmaz.
++- **Tam fine-tuning checkpoint'i fp32** (bf16 değil) safetensors olarak yazılır; her derin checkpoint yeniden
++  yüklenip doğrulama logit'leriyle denetlenir.
++- **Sayısal korumalar:** her hassasiyette sonlu olmayan eğitim kaybı çalıştırmayı durdurur (fp16'da mikro-batch
++  başına). fp16'da GradScaler bir epoch'un adımlarının %1'inden fazlasını ya da üst üste 20'den fazlasını atlarsa
++  çalıştırma durur.
++- **Tam fine-tuning'de D423-42 ikizi:** yeniden eğitilen D423-42, aşama 0'daki aynı özetli çalıştırmayla
++  karşılaştırılır (doğrulama BCE'si, en iyi epoch, doğrulama olasılıklarının en büyük farkı) ve sonuç
++  `stage0_comparison` alanına yazılır. Fark yalnız raporlanır; A100'de flash-attention geri yayılımı
++  deterministik olmayabilir.
++- **Kayıtlar:** `run_info` dosyaları GPU'nun hesaplama yeteneğini, `torch.version.cuda`, cuDNN sürümünü ve
++  PyTorch'un E07 biçimindeki dikkat için seçtiği SDPA arka ucunu (`sdpa`) da yazar.
++- **Yorum notları:**
++  - *Yayın adayı kuralı:* derin kolların lr'si seed 42'nin iç doğrulamasında seçildiği için D423 ve Dfull'un
++    seed 42 doğrulama BCE'si biraz iyimserdir; bu küçük yanlılık beş bölme ortalamasına girer.
++  - *C4 farklı donanımlar arasındadır:* bulutta (A100, bf16) üretilecek Dfull, yerel RTX 4070'te üretilmiş
++    E06-B ile karşılaştırılır. Donanım farkının kendi küçük etkisi C4'ün içindedir.
++  - *Takvim başlığa da uygulanır* (E06'da başlık lr'si sabitti); bkz. "Takvim".
++
+ ## Uygulama notları
+ 
+ - **Modül adları.** E07 modülleri E06/E05 modül adlarıyla ve `external/LLMRouterBench` paketleriyle çakışmayacak
+@@ -311,7 +346,12 @@ RAM kullanan) süreç çalıştırılır.
+   girdileri tek bir dosyaya yazar: anahtarlar, prompt metinleri, 20 sonuç ve yedi çalıştırmanın satır indisleri
+   (`inputs/e07_inputs.json.xz`, xz ile sıkıştırılmış JSON, yaklaşık 1,9 MB). `run.py --inputs <dosya>` bu dosyayla
+   çalışır; okurken E06'nın kayıtlı özetleriyle denetler ve iç bölmeyi E06'nın koduyla yeniden hesaplayıp
+-  karşılaştırır. Dosya benchmark prompt metinlerini içerir; tez reposu gizlidir, dosya yayımlanmamalıdır.
++  karşılaştırır. Dosya benchmark prompt metinlerini içerir (GPQA sorularının düz metin olarak yayımlanmamasını
++  ister): **Git'e hiç girmez** (`inputs/` `.gitignore`'dadır), buluta yalnız özel bir aktarımla (ör. Modal
++  Volume) taşınır. Dosya yeniden üretilebilir: içinde zaman damgası ve Git durumu yoktur, JSON sıralı anahtarlarla
++  ve sabit ayırıcılarla yazılır, xz ön ayarı sabittir. `results/inputs_manifest.json` (Git'te) oluşturma zamanını,
++  Git durumunu, xz dosyasının ve sıkıştırılmamış JSON'un SHA-256'sını kaydeder; xz baytları liblzma sürümüne göre
++  değişebileceği için karşılaştırma ölçütü JSON özetidir.
+ - **Duman testi** (`--stage smoke`): seed 42'den 96 eğitim / 32 doğrulama / 32 test sorgusu (her kümede en uzun
+   sorgular dahil), dört kol, 1 epoch, küçük bir aşama 0, değerlendirme; çıktılar geçici bir klasöre yazılır.
+   Ayrıca E06'nın kendi çıkarım batch'lerinden dördünü E07'nin koduyla yeniden kodlayıp bit düzeyinde karşılaştırır.
+@@ -321,18 +361,20 @@ RAM kullanan) süreç çalıştırılır.
+ | Dosya | İçerik |
+ |---|---|
+ | `test_e07_model.py` (GPU) | B = 0 iken LoRA'lı kodlayıcı dondurulmuş kodlayıcıyla tam aynı CLS (fp32); E06 yeniden hesaplamasıyla ≤ 2e-5; checkpoint kaydet/yükle sonrası aynı tahmin; önceden eğitilmiş ağırlıkların dosyadan geri yüklenmesi bit düzeyinde aynı; dinamik GC açık/kapalı aynı kayıp ve gradyan; mikro-batch birikimi tek batch gradyanına eşit |
+-| `test_e07_training.py` | Batch'leme (her sorgu epoch'ta bir kez, ≤ 2.048 token, tohuma göre deterministik); erken durdurma (sabır 2, en iyi durumun geri yüklenmesi, eşitlikte ilk epoch); öğrenme oranı takvimi; iki varyantın optimizer grupları |
++| `test_e07_training.py` | Batch'leme (her sorgu epoch'ta bir kez, ≤ 2.048 token, tohuma göre deterministik); erken durdurma (sabır 2, en iyi durumun geri yüklenmesi, eşitlikte ilk epoch); öğrenme oranı takvimi; iki varyantın optimizer grupları; fp32 tam fine-tuning checkpoint'inin birebir yeniden yüklenmesi; sonlu olmayan kayıpta ve GradScaler atlamalarında durma |
+ | `test_e07_views.py` | 423 görünümü E06'nın token kimlikleriyle aynı (12.653 kaydın hepsi); tam görünüm kesilmemiş tokenizasyon; > 4.094 koruması |
+ | `test_e07_stage0.py` | Aşama 0 test satırlarına dokunmaz; lr seçim kuralı |
+ | `test_e07_scoring.py` | "Girdisi değişen" alt küme ölçüsü (oyuncak örnek); bootstrap E06'nınkiyle aynı; C1–C5 tanımları; karar kuralı; eşikli seçim; yayın adayı kuralı |
+-| `test_e07_inputs.py` | Girdi dosyası E06'nın kayıtlarını, sonuçlarını ve yedi çalıştırmanın satırlarını tam olarak üretir |
++| `test_e07_inputs.py` | Girdi dosyası E06'nın kayıtlarını, sonuçlarını ve yedi çalıştırmanın satırlarını tam olarak üretir; iki dışa aktarma bayt bayt aynı; verilen dosya (`E07_INPUTS` ya da yerel varsayılan) manifestteki JSON özetiyle aynı; değiştirilmiş prompt reddedilir |
++| `test_e07_orchestration.py` | `run.py`'nin yalnız düzenleme yaptığı ve `recipe.py`'nin özete girdiği; eski `lr_selection.json`'ın reddi; izlenen logların üzerine yazılmaması; bf16 kuralı; `--gc-tokens` tutarlılığı; aşama 0 yeniden kullanımının yalnız LoRA `.pt` checkpoint'iyle olması |
+ | `test_e07_eval_integration.py` | E06'nın kayıtlı olasılıkları E07 değerlendirmesinden geçirilince E06'nın yayımlanan sayıları çıkar; donanım tutarlılık koruması |
+ 
+ Test ve duman testi logları `logs/` klasöründedir; ayrıntılar [çalışma günlüğünde](CALISMA_GUNLUGU.md) (adım 13–14). Önceden kayıt commit'inden (`30aaf59`) sonra: 38 E07 testinin hepsi ve E06'nın 5 + 5 testi geçti. Duman testleri: LoRA bf16 ve fp16 uçtan uca tamamlandı (derin kollarda en yüksek ayrılan bellek 5,16 GiB); tam fine-tuning 6,76 GiB sınırıyla ilk AdamW adımında bellek hatası verdi, sınır kaldırılınca tamamlandı (6,66 GiB ayrılan bellek).
+ 
+ ## Dosyalar
+ 
+-- `run.py`: aşamaları çalıştıran tek giriş noktası.
++- `run.py`: aşamaları çalıştıran tek giriş noktası (yalnız düzenleme: aşama sırası, dosya yerleri, atlama).
++- `recipe.py`: bir modelin eğitimini, seçimini, kaydını ve tahminlerini belirleyen bütün kurallar (özete girer).
+ - `pipeline.py`: yollar, E06 modüllerine erişim, Git denetimi, özetler, atomik yazma, GPU ayarları, tutarlılık koruması.
+ - `datasource.py`: girdi bağlamı (bench ya da girdi dosyası) ve E06'nın kayıtlarıyla denetim.
+ - `export_inputs.py`: kendi kendine yeterli girdi dosyasını yazar.
+@@ -345,7 +387,8 @@ Test ve duman testi logları `logs/` klasöründedir; ayrıntılar [çalışma g
+ - `test_e07_*.py`: birim ve bütünleşme testleri.
+ - `requirements-cloud.txt`, [`CLOUD.md`](CLOUD.md): Linux GPU makinesinde kurulum ve komutlar.
+ - `pilot/`, `results/pilot/`: keşif amaçlı pilotun betikleri ve ölçümleri.
+-- `inputs/e07_inputs.json.xz`, `results/inputs_manifest.json`: girdi dosyası ve SHA-256 kaydı.
++- `results/inputs_manifest.json`: girdi dosyasının SHA-256 kaydı. Dosyanın kendisi (`inputs/e07_inputs.json.xz`)
++  Git'te değildir; `export_inputs.py` ile yeniden üretilir.
+ 
+ ## Yeniden çalıştırma (yerel, PowerShell, proje kökünden)
+ 
+@@ -356,7 +399,7 @@ cd <LOCAL_WORKSPACE>\adaptive-llm-routing
+ $e07 = "thesis\experiments\07_deep_finetune_long_context"
+ New-Item -ItemType Directory -Force $env:TEMP\e07_runs | Out-Null
+ # 0. Birim testleri (GPU testi dahil)
+-foreach ($t in "model","training","views","stage0","scoring","inputs","eval_integration") {
++foreach ($t in "model","training","views","stage0","scoring","inputs","eval_integration","orchestration") {
+   cmd /c ".venv\Scripts\python.exe -X utf8 -B $e07\test_e07_$t.py -v > %TEMP%\e07_runs\test_e07_$t.log 2>&1" }
+ # 1. Dondurulmuş kollar (GPU, ≈ 8 dk)
+ cmd /c ".venv\Scripts\python.exe -X utf8 $e07\run.py --stage frozen --amp bf16 > %TEMP%\e07_runs\frozen.log 2>&1"

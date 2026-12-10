@@ -1,0 +1,374 @@
+{
+ "source_repository": "private development repository of the authors (not public)",
+ "note": "Timestamps are Git author/committer dates recorded locally; they are not certified by a third party. This public repository was created after all experiments.",
+ "records": [
+  {
+   "id": "E03-design",
+   "experiment": "E03",
+   "kind": "exploratory-design",
+   "commit": "2de3095ca82fc3a842f7b7c3e746fa07c3306790",
+   "parent": "ba57facd0d426933e86c8f03d70b89ef228c547f",
+   "author_date": "2026-11-07T16:15:23+03:00",
+   "committer_date": "2026-11-07T16:15:23+03:00",
+   "subject": "feat(e03): add benchmark-informed routing experiment code",
+   "description": "Exploratory stage. The E03 main variant (ideas 1+2+3) and its arms were fixed in code before execution; E01-E04 were not preregistered.",
+   "first_results_commit": "c260942f136cff23ab30b4ebc19fc20678e983a0",
+   "first_results_committer_date": "2026-11-07T16:33:51+03:00",
+   "first_results_subject": "results(e03): benchmark-informed routing results and documentation",
+   "files": [
+    {
+     "source_path": "thesis/experiments/03_benchmark_informed/e03_design.py",
+     "release_file": "preregistration/protocols/E03-design/e03_design@2de3095.py",
+     "git_blob": "7cb171f2010f4fbd312e1c971f0c9ba785a1c64f",
+     "source_sha256": "58a85abbccdec26cace23b352111e242af04d4583e4940891d010c0c318bbc68",
+     "release_sha256": "58a85abbccdec26cace23b352111e242af04d4583e4940891d010c0c318bbc68",
+     "redactions": {}
+    }
+   ],
+   "patch_file": "preregistration/protocols/E03-design/E03-design.patch",
+   "patch_redactions": {}
+  },
+  {
+   "id": "E05-protocol",
+   "experiment": "E05",
+   "kind": "protocol",
+   "commit": "b64662408eedd1b05670355ddad50d10fe17a04e",
+   "parent": "5dd613b057c04e3fdba94f453736b1ed63465b36",
+   "author_date": "2026-11-18T19:50:16+03:00",
+   "committer_date": "2026-11-18T19:50:16+03:00",
+   "subject": "docs(e05): fix difficulty routing protocol before evaluation",
+   "description": "Difficulty routing protocol: arms A-D, primary contrast D-A (Sample-Avg), TF-IDF kNN baselines, LiveCodeBench hold-out.",
+   "first_results_commit": "44f3ef65eef334f47edda09e58e834b6864ceba8",
+   "first_results_committer_date": "2026-11-18T23:07:23+03:00",
+   "first_results_subject": "results(e05): evaluate difficulty routing arms, kNN hybrids and LCB transfer",
+   "files": [
+    {
+     "source_path": "thesis/experiments/05_difficulty_routing/README.md",
+     "release_file": "preregistration/protocols/E05-protocol/README@b646624.md",
+     "git_blob": "3920cfaab1f83cb233ac6aeeb03e4bddfbf9ac89",
+     "source_sha256": "017f3f5172d10bb4ad68b706cace0dd9e64277c79030cdcac3d90dbcb5350736",
+     "release_sha256": "017f3f5172d10bb4ad68b706cace0dd9e64277c79030cdcac3d90dbcb5350736",
+     "redactions": {}
+    }
+   ],
+   "patch_file": "preregistration/protocols/E05-protocol/E05-protocol.patch",
+   "patch_redactions": {}
+  },
+  {
+   "id": "E06-protocol",
+   "experiment": "E06",
+   "kind": "protocol",
+   "commit": "e93a66bf2d4e6fc6bb547ac9b99689e8313037e1",
+   "parent": "ee739fc69b193d0758d49a2eef2900ae782f2e39",
+   "author_date": "2026-11-19T09:15:46+03:00",
+   "committer_date": "2026-11-19T09:15:46+03:00",
+   "subject": "docs(e06): preregister frozen encoder, partial tuning and transfer checks",
+   "description": "Success-prediction head: E06-A frozen encoder vs E06-B rank-8 LoRA on the last MLP output projection; primary contrast B-A; fallback threshold grid; LiveCodeBench and ARC-Challenge transfer.",
+   "first_results_commit": "6418b42fbb1786f3113689425ba319e0fa1ef92f",
+   "first_results_committer_date": "2026-11-19T16:33:01+03:00",
+   "first_results_subject": "results(e06): add results, artifacts, checkpoints and logs from 921daf1",
+   "files": [
+    {
+     "source_path": "thesis/experiments/06_model_success_prediction/README.md",
+     "release_file": "preregistration/protocols/E06-protocol/README@e93a66b.md",
+     "git_blob": "d584848a1f4f67358941ce07165825e2d76b1076",
+     "source_sha256": "5ccb080c5203409516099f90f98cd4f8a26fe7f5a5ae236d829e5f507aa445c4",
+     "release_sha256": "5ccb080c5203409516099f90f98cd4f8a26fe7f5a5ae236d829e5f507aa445c4",
+     "redactions": {}
+    }
+   ],
+   "patch_file": "preregistration/protocols/E06-protocol/E06-protocol.patch",
+   "patch_redactions": {}
+  },
+  {
+   "id": "E06-amendment-1",
+   "experiment": "E06",
+   "kind": "amendment",
+   "commit": "de1d528d30f2d7304d1d780b746bfc5c15108329",
+   "parent": "e93a66bf2d4e6fc6bb547ac9b99689e8313037e1",
+   "author_date": "2026-11-19T16:21:45+03:00",
+   "committer_date": "2026-11-19T16:21:45+03:00",
+   "subject": "feat(e06): add success-prediction training, evaluation and provenance records",
+   "description": "Dated pre-training amendment: Laya package 0.4.37 / model revision e333cb7 (byte-identical model files) instead of the protocol's revision 7b928d8; implementation choices the protocol did not specify.",
+   "first_results_commit": "6418b42fbb1786f3113689425ba319e0fa1ef92f",
+   "first_results_committer_date": "2026-11-19T16:33:01+03:00",
+   "first_results_subject": "results(e06): add results, artifacts, checkpoints and logs from 921daf1",
+   "files": [
+    {
+     "source_path": "thesis/experiments/06_model_success_prediction/README.md",
+     "release_file": "preregistration/amendments/E06-amendment-1/README@de1d528.md",
+     "git_blob": "a90fc796d9054599b0d1594ad2af573b634f68ce",
+     "source_sha256": "f9a6788c80f61b3196a0d9b272156c859ea911697059b007dcdb1510a3c7e300",
+     "release_sha256": "f9a6788c80f61b3196a0d9b272156c859ea911697059b007dcdb1510a3c7e300",
+     "redactions": {}
+    }
+   ],
+   "patch_file": "preregistration/amendments/E06-amendment-1/E06-amendment-1.patch",
+   "patch_redactions": {}
+  },
+  {
+   "id": "E07-protocol",
+   "experiment": "E07",
+   "kind": "protocol",
+   "commit": "30aaf59ab31d442f3ee70b94a67555ed4ffa03cf",
+   "parent": "7da30d71909e28913a304e5e69591da69cf302d7",
+   "author_date": "2026-11-20T02:13:16+03:00",
+   "committer_date": "2026-11-20T02:13:16+03:00",
+   "subject": "docs(e07): preregister the 2x2 protocol before any real run",
+   "description": "2x2 design {frozen, deep} x {423-token, full view}: arms F423, Ffull, D423, Dfull; contrasts C1-C5; 3-of-5 robustness rule; learning-rate stage 0 on seed-42 validation only; release-candidate rule (lowest mean validation BCE).",
+   "first_results_commit": "7913c3c7e90b53e5f59af6feb53dc9ce896fad4f",
+   "first_results_committer_date": "2026-11-20T10:21:09+03:00",
+   "first_results_subject": "results(e07): add the cloud run outputs (Modal L40S, full fine-tuning, bf16)",
+   "files": [
+    {
+     "source_path": "thesis/experiments/07_deep_finetune_long_context/README.md",
+     "release_file": "preregistration/protocols/E07-protocol/README@30aaf59.md",
+     "git_blob": "f2de421e5cff6ba2cee88b1c4eac4f7afcd332c3",
+     "source_sha256": "c21b446db84b1ead314ec7043a676d95ca78a9e3c076f3686054c829973fcace",
+     "release_sha256": "fa2f6d2f7ca56d6dca5b41fc09b09cf42de68cb5b86b103cc4505a07ae18c2a7",
+     "redactions": {
+      "local-workspace": 1
+     }
+    },
+    {
+     "source_path": "thesis/experiments/07_deep_finetune_long_context/CALISMA_GUNLUGU.md",
+     "release_file": "preregistration/protocols/E07-protocol/CALISMA_GUNLUGU@30aaf59.md",
+     "git_blob": "e845209a6081f9a3434ce9a0677a428fc3d2ee89",
+     "source_sha256": "2ec742a96952172607f9bef9fd8f95a954d6df1711f77da71edde4e2771e7c8d",
+     "release_sha256": "2ec742a96952172607f9bef9fd8f95a954d6df1711f77da71edde4e2771e7c8d",
+     "redactions": {}
+    }
+   ],
+   "patch_file": "preregistration/protocols/E07-protocol/E07-protocol.patch",
+   "patch_redactions": {
+    "local-workspace": 1
+   }
+  },
+  {
+   "id": "E07-amendment-1",
+   "experiment": "E07",
+   "kind": "amendment",
+   "commit": "e88831033a2c7c84b6497173c2f005332bb3b7ee",
+   "parent": "a94d6b90dce029b5de3a3b77e0c50f1735b2fe8d",
+   "author_date": "2026-11-20T07:06:24+03:00",
+   "committer_date": "2026-11-20T07:06:24+03:00",
+   "subject": "docs(e07): document the audit fixes and the private input transfer",
+   "description": "Pre-run audit fixes (method and contrasts unchanged) and the private transfer of the input file.",
+   "first_results_commit": "7913c3c7e90b53e5f59af6feb53dc9ce896fad4f",
+   "first_results_committer_date": "2026-11-20T10:21:09+03:00",
+   "first_results_subject": "results(e07): add the cloud run outputs (Modal L40S, full fine-tuning, bf16)",
+   "files": [
+    {
+     "source_path": "thesis/experiments/07_deep_finetune_long_context/README.md",
+     "release_file": "preregistration/amendments/E07-amendment-1/README@e888310.md",
+     "git_blob": "5cdfdaef24a44779883befe34200dcf1fa265673",
+     "source_sha256": "f2dfbf66ceeefe0e1e18e824becc2eca8e27c87b2edc6d77b51ee49e236721cb",
+     "release_sha256": "7a7c2bf235db434795d9cdac813d0fd7221fe7cbefa6d7ec5d615a1de804302d",
+     "redactions": {
+      "local-workspace": 1
+     }
+    }
+   ],
+   "patch_file": "preregistration/amendments/E07-amendment-1/E07-amendment-1.patch",
+   "patch_redactions": {
+    "local-workspace": 1
+   }
+  },
+  {
+   "id": "E07-amendment-2",
+   "experiment": "E07",
+   "kind": "amendment",
+   "commit": "cef2a9485d643bcd40bef9ec82d7451f6c8d2e7f",
+   "parent": "0fe3bc67b504828b0a330bba48f3b2cce7c20d85",
+   "author_date": "2026-11-20T07:15:13+03:00",
+   "committer_date": "2026-11-20T07:15:13+03:00",
+   "subject": "docs(e07): record the audit fixes and their verification logs",
+   "description": "Pre-run record of the tests and smoke tests after the audit fixes.",
+   "first_results_commit": "7913c3c7e90b53e5f59af6feb53dc9ce896fad4f",
+   "first_results_committer_date": "2026-11-20T10:21:09+03:00",
+   "first_results_subject": "results(e07): add the cloud run outputs (Modal L40S, full fine-tuning, bf16)",
+   "files": [
+    {
+     "source_path": "thesis/experiments/07_deep_finetune_long_context/README.md",
+     "release_file": "preregistration/amendments/E07-amendment-2/README@cef2a94.md",
+     "git_blob": "e37297446bb053b64137b2ed5fc658f3c99d50b9",
+     "source_sha256": "2d50a27911967aa248b2ef8de70d24a8378fb64dc5816fa847c55016681e55c6",
+     "release_sha256": "0bd3a3978a0bfb549d8221d7b42480bf59b5c5abf2598de9c95bb112c8f66803",
+     "redactions": {
+      "local-workspace": 1
+     }
+    }
+   ],
+   "patch_file": "preregistration/amendments/E07-amendment-2/E07-amendment-2.patch",
+   "patch_redactions": {}
+  },
+  {
+   "id": "E07-amendment-3",
+   "experiment": "E07",
+   "kind": "amendment",
+   "commit": "fe76c2e218c600b895e3a518aa6b42c3762e3470",
+   "parent": "1ea1c8102b3f573af254062b1e7caf3ffa1f3a55",
+   "author_date": "2026-11-20T07:26:44+03:00",
+   "committer_date": "2026-11-20T07:26:44+03:00",
+   "subject": "docs(e07): record the hardware and deep-arm decision before any real run",
+   "description": "Hardware and deep-arm decision box filled before any real run: full fine-tuning, NVIDIA L40S on Modal, bf16 autocast with fp32 master weights, gradient-checkpoint threshold 2048, checkpoint kept for the ARC run.",
+   "first_results_commit": "7913c3c7e90b53e5f59af6feb53dc9ce896fad4f",
+   "first_results_committer_date": "2026-11-20T10:21:09+03:00",
+   "first_results_subject": "results(e07): add the cloud run outputs (Modal L40S, full fine-tuning, bf16)",
+   "files": [
+    {
+     "source_path": "thesis/experiments/07_deep_finetune_long_context/README.md",
+     "release_file": "preregistration/amendments/E07-amendment-3/README@fe76c2e.md",
+     "git_blob": "cefa765a64111168d7b77b58de1c34423cccb3a9",
+     "source_sha256": "6bdb47a6cef66fe280a37e4472c08784eb798b44b64906ed062b937ea2b4777c",
+     "release_sha256": "458e5e5f4e6495505de7499afbbc661728140db1c11eb152422dd188f945ffe2",
+     "redactions": {
+      "local-workspace": 1
+     }
+    }
+   ],
+   "patch_file": "preregistration/amendments/E07-amendment-3/E07-amendment-3.patch",
+   "patch_redactions": {}
+  },
+  {
+   "id": "E07AB-protocol",
+   "experiment": "E07-A/E07-B",
+   "kind": "protocol",
+   "commit": "27e7dd78c42306fb333999ce291b804786bb4fde",
+   "parent": "882227b3611da56580a2048500e8e910516ba841",
+   "author_date": "2026-11-20T10:50:13+03:00",
+   "committer_date": "2026-11-20T10:50:13+03:00",
+   "subject": "docs(e07): preregister E07-A and E07-B (kNN blend) before computing it",
+   "description": "Preregistered after the E07 2x2 results were known but before any blend was computed: E07-A := D423; E07-B := E07-A blended with TF-IDF kNN, weight chosen on inner validation; primary contrast B-A.",
+   "first_results_commit": "dae4bbcd671b23a01a1686cefa993fa9937a2022",
+   "first_results_committer_date": "2026-11-20T11:16:04+03:00",
+   "first_results_subject": "results(e07): evaluate E07-A and E07-B",
+   "files": [
+    {
+     "source_path": "thesis/experiments/07_deep_finetune_long_context/README.md",
+     "release_file": "preregistration/protocols/E07AB-protocol/README@27e7dd7.md",
+     "git_blob": "262914e78a7ee638dbe6e10c8f6016ac5f1b478a",
+     "source_sha256": "a760243d294d7d6be9a4b12b24fefca711c947fe498d183881e38abd11855ced",
+     "release_sha256": "fdaf8a038bb074cbd29c928ca16b7b99dd172ccde0d0bd7807ac384c78ee6cbb",
+     "redactions": {
+      "local-workspace": 1
+     }
+    }
+   ],
+   "patch_file": "preregistration/protocols/E07AB-protocol/E07AB-protocol.patch",
+   "patch_redactions": {}
+  },
+  {
+   "id": "E08-protocol",
+   "experiment": "E08",
+   "kind": "protocol",
+   "commit": "780e0e0aa5298af251ed36495360e83cd0c0a9e8",
+   "parent": "4fa3aecffde0db2dc28bbbf79b3b1003214edae6",
+   "author_date": "2026-11-25T00:20:36+03:00",
+   "committer_date": "2026-11-25T00:20:36+03:00",
+   "subject": "feat(e08): preregister the re-run of published LLMRouterBench routers",
+   "description": "Re-run of Avengers, EmbedLLM, GraphRouter: replication arm (published selection, tolerance 1.0 point Dataset-Avg) and fair arm (E07-A partitions, validation-only selection); controls gte-kNN and gte + head; primary metric Dataset-Avg; RouterDC and MODEL-SAT not re-run.",
+   "first_results_commit": "69f2feef5f02fb59e94b778d60fa7a001e7374c0",
+   "first_results_committer_date": "2026-12-04T19:53:27+03:00",
+   "first_results_subject": "results(e08): local Avengers replication (gate passed: 72.05 vs Table 11 71.94), Avengers fair arm and controls",
+   "files": [
+    {
+     "source_path": "thesis/experiments/08_baseline_routers/README.md",
+     "release_file": "preregistration/protocols/E08-protocol/README@780e0e0.md",
+     "git_blob": "65c65eda8f51e11ae6f63f98ea78fc1318d10d00",
+     "source_sha256": "1923a61dce28df2f79bca52d14805e972cfbcd8d274367efd1ff08412dab1ef8",
+     "release_sha256": "941f6f8d9f0007a70a3f9242c81c96aa359fb7b6851088c4931d1f7e0ce5e201",
+     "redactions": {
+      "local-workspace": 1
+     }
+    },
+    {
+     "source_path": "thesis/experiments/08_baseline_routers/CALISMA_GUNLUGU.md",
+     "release_file": "preregistration/protocols/E08-protocol/CALISMA_GUNLUGU@780e0e0.md",
+     "git_blob": "f8bb762aa2ec802a6e4107dfa225b1affba47a1b",
+     "source_sha256": "4b5cb30250a02464cb74f14d4324d453ed5b7c09a9a4b487444776ca492ff68b",
+     "release_sha256": "4b5cb30250a02464cb74f14d4324d453ed5b7c09a9a4b487444776ca492ff68b",
+     "redactions": {}
+    }
+   ],
+   "patch_file": "preregistration/protocols/E08-protocol/E08-protocol.patch",
+   "patch_redactions": {
+    "local-workspace": 1
+   }
+  },
+  {
+   "id": "E08-amendment-1",
+   "experiment": "E08",
+   "kind": "amendment",
+   "commit": "cabfaa4528f6500058f6e5d310a051b1a25b17f8",
+   "parent": "9051a5370936098719df40fe2329c9fac28c4311",
+   "author_date": "2026-11-28T00:20:34+03:00",
+   "committer_date": "2026-11-28T00:20:34+03:00",
+   "subject": "feat(e08): Değişiklik 1 - exact fast EmbedLLM path, Modal parallel runner, audit fixes",
+   "description": "Değişiklik 1 (27-28 Nov 2026), before any real run: exact (bit-identical) fast EmbedLLM evaluator, parallel Modal runner, four cuts (GraphRouter constant-task ablation, EmbedLLM d=3584 replication, seed-42 repeats replaced by a 300-epoch determinism check, fair-arm transfer runs of EmbedLLM/GraphRouter), budget cap 20 USD.",
+   "first_results_commit": "69f2feef5f02fb59e94b778d60fa7a001e7374c0",
+   "first_results_committer_date": "2026-12-04T19:53:27+03:00",
+   "first_results_subject": "results(e08): local Avengers replication (gate passed: 72.05 vs Table 11 71.94), Avengers fair arm and controls",
+   "files": [
+    {
+     "source_path": "thesis/experiments/08_baseline_routers/README.md",
+     "release_file": "preregistration/amendments/E08-amendment-1/README@cabfaa4.md",
+     "git_blob": "2aed891d80042d62b2ee62881578a3b0b89bc43f",
+     "source_sha256": "d5a73f2e3bb311ea1a50ad30918ec16c9b990f5d80a682b7ef3162ea38635223",
+     "release_sha256": "5f97d67ea47d71681b671377d2150ecfbc45bc552b3024c95dbf74200faeae8b",
+     "redactions": {
+      "local-workspace": 2
+     }
+    },
+    {
+     "source_path": "thesis/experiments/08_baseline_routers/CALISMA_GUNLUGU.md",
+     "release_file": "preregistration/amendments/E08-amendment-1/CALISMA_GUNLUGU@cabfaa4.md",
+     "git_blob": "22f4daf3d185d3d90f377a3a52e86bce07c16866",
+     "source_sha256": "97c61d05a469956dad253fdcd4f13152c51f9c338a05751c9db6f98dd085754a",
+     "release_sha256": "97c61d05a469956dad253fdcd4f13152c51f9c338a05751c9db6f98dd085754a",
+     "redactions": {}
+    }
+   ],
+   "patch_file": "preregistration/amendments/E08-amendment-1/E08-amendment-1.patch",
+   "patch_redactions": {
+    "local-workspace": 1
+   }
+  },
+  {
+   "id": "E08-amendment-2",
+   "experiment": "E08",
+   "kind": "amendment",
+   "commit": "eca70a7939d1fe36445a672cebc3cba7c656fac3",
+   "parent": "3955c01edfacd9f694314674cd229f7d8f072fa2",
+   "author_date": "2026-12-04T15:14:58+03:00",
+   "committer_date": "2026-12-04T15:14:58+03:00",
+   "subject": "docs(e08): Değişiklik 2 - raise the Modal budget cap to 24 USD (student approval); L4 for both routers",
+   "description": "Değişiklik 2 (4 Dec 2026), before the phase-1 runs: budget cap raised to 24 USD; NVIDIA L4 for both routers.",
+   "first_results_commit": "69f2feef5f02fb59e94b778d60fa7a001e7374c0",
+   "first_results_committer_date": "2026-12-04T19:53:27+03:00",
+   "first_results_subject": "results(e08): local Avengers replication (gate passed: 72.05 vs Table 11 71.94), Avengers fair arm and controls",
+   "files": [
+    {
+     "source_path": "thesis/experiments/08_baseline_routers/README.md",
+     "release_file": "preregistration/amendments/E08-amendment-2/README@eca70a7.md",
+     "git_blob": "dd86499810ae4bc5f20ac8bbda8f6e6ce943f115",
+     "source_sha256": "40e9dc2c1bafecf4d9085f8227b1c268c69e5d38109b23511d03fe9e48f0a570",
+     "release_sha256": "d1382b34dc104f90e6a36f651bf10ba92bd1b288746e4255ee621783efdab986",
+     "redactions": {
+      "local-workspace": 2
+     }
+    },
+    {
+     "source_path": "thesis/experiments/08_baseline_routers/CALISMA_GUNLUGU.md",
+     "release_file": "preregistration/amendments/E08-amendment-2/CALISMA_GUNLUGU@eca70a7.md",
+     "git_blob": "0c61481130b2f91f5cc7d8852d2c8fb9f0d41102",
+     "source_sha256": "4d26527b068831af0fa9e4521a1219158de711d3ce03ff468e7b57713f456b27",
+     "release_sha256": "4d26527b068831af0fa9e4521a1219158de711d3ce03ff468e7b57713f456b27",
+     "redactions": {}
+    }
+   ],
+   "patch_file": "preregistration/amendments/E08-amendment-2/E08-amendment-2.patch",
+   "patch_redactions": {}
+  }
+ ]
+}

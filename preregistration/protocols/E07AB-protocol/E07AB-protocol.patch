@@ -1,0 +1,114 @@
+diff --git a/thesis/experiments/07_deep_finetune_long_context/README.md b/thesis/experiments/07_deep_finetune_long_context/README.md
+index cefa765..262914e 100644
+--- a/thesis/experiments/07_deep_finetune_long_context/README.md
++++ b/thesis/experiments/07_deep_finetune_long_context/README.md
+@@ -479,3 +479,109 @@ Bir aşama yarıda kalırsa aynı komut yeniden çalıştırılır; bitmiş çal
+ ## Sonuçlar
+ 
+ Çalıştırılmadı.
++
++## E07-A ve E07-B (20 Kasım 2026, ön kayıt)
++
++> **Durum: önceden kayıt.** Bu bölüm, 2 × 2'nin değerlendirmesi (`results/tables.md`) bittikten sonra, ama
++> herhangi bir karışım (blend) sonucu (doğrulamada ya da testte) hesaplanmadan önce yazıldı ve tek başına
++> commit'lendi. Yukarıdaki önceden kayıtlı metin değiştirilmedi. **Sonuçlar: hesaplanmadı.**
++
++**Yazılırken bilinenler.** Önceden belirlenen yayın adayı kuralı D423'ü seçti (Sample-Avg %70,78, Dataset-Avg
++%72,40). E05 kNN · baş %69,31 / %70,57; D423 − kNN · baş +1,47 puan (Sample-Avg). Kullanıcı 20 Kasım 2026'da iki
++ad koydu: **E07-A := D423** (değişmez, yeniden eğitilmez) ve **E07-B := E07-A ile TF-IDF kNN'nin karışımı**.
++D423'ün (ve diğer üç kolun) doğrulama ve test olasılıkları buluttan indirildi (Modal Volume `e07-runs`,
++`/l40s_full_bf16_gc2048/.cache/runs/`). Bu dosyalarda yalnız iki şey yapıldı: SHA-256'ları çalıştırma kayıtlarıyla
++karşılaştırıldı (28 dosyanın hepsi aynı) ve D423 olasılıklarında en yüksek iki model arasında eşitlik sayıldı
++(yedi çalıştırmanın doğrulama ve test satırlarında hiç eşitlik yok; en küçük fark 5,7e-7). kNN tahminleri ve
++karışım hiçbir satırda hesaplanmadı.
++
++### Tanımlar
++
++1. **E07-A** = D423'ün ham yönlendirmesi (birincil). İkincil: D423 eşikli (E07 kaydındaki eşikle, `tables.md`'deki
++   gibi).
++2. **kNN bileşeni (birincil).** E05 `knn_baseline.py`'nin fonksiyonları değiştirilmeden kullanılır
++   (`prepare_texts`, `neighbor_scores`, `select_models`): "baş" metni (Laya tokenlarıyla ilk 423 token), TF-IDF
++   (1–2-gram, `min_df` 2, logaritmik tf, kosinüs), k = 32. Bir modelin kNN tahmini, komşuların benzerlik ağırlıklı
++   ortalama doğruluğudur (E05 README'deki formül); hiçbir komşuyla benzerlik yoksa havuzun ortalama doğruluğudur.
++   - **Komşu havuzu: yalnız o çalıştırmanın iç eğitim (fit) satırları** (E06 `inner_partition`; E07'nin kullandığı
++     bölme), hem doğrulama hem test sorguları için. TF-IDF sözlüğü de yalnız bu satırlarda öğrenilir. Böylece kNN,
++     D423'ün ağırlıklarını öğrendiği bilgiyle aynı bilgiyi kullanır. Kod, her sorgunun komşu indislerinin fit
++     satırlarında kaldığını ve sorgu satırlarıyla kesişmediğini assert eder.
++   - **kNN tek başına yönlendirme:** E05 `select_models` kuralı: en yüksek tahmin; farkı ≤ 1e-10 olan
++     eşitliklerde havuzdaki ortalama başarısı en yüksek model (sonra ilk indis).
++   - **İkincil (duyarlılık):** test sorgularında havuz = fit + doğrulama (dış eğitim kümesi; E05'in havuzu). Bu
++     sürümde w yeniden seçilmez; birincil kuralın (doğrulamada, fit havuzuyla) seçtiği w kullanılır.
++3. **E07-B.** Her model için p_B = w · p_A + (1 − w) · p_kNN; sorgu en yüksek p_B'li modele gider. Eşitlik kuralı
++   kNN'ninkiyle aynıdır (≤ 1e-10 → kNN havuzunun ortalaması). A'nın olasılıklarında eşitlik olmadığı için w = 1'de
++   bu, E07'nin argmax'ıyla aynıdır.
++   - w ızgarası {0,0; 0,1; …; 1,0} (i/10). Her çalıştırmada w, o çalıştırmanın **iç doğrulama satırlarında
++     yönlendirilmiş doğruluğu** (başarı sayısı) en yüksek olan değerdir; eşitlikte **büyük w** (A'ya yakın olan).
++   - **İkincil varyantlar:**
++     - (a) w, doğrulama BCE'si en düşük olan (E06 `probability_metrics` log kaybı: satır × 20 model ortalaması,
++       1e-12 kırpma); eşitlikte büyük w.
++     - (b) **Eşikli B:** E06'nın eşik kuralı p_B üzerinde (birincil w ile). Yedek model fit kümesinin Best
++       Single'ıdır; kazanç = p_B(seçilen) − p_B(Best Single); eşik E06 ızgarasından (∞; 0,20; 0,10; 0,05; 0,025;
++       0,01; 0) doğrulamada en çok başarı verendir, eşitlikte büyük eşik (E06/E07 gibi).
++     - (c) Testte w = 0..1 eğrisinin tamamı: yalnız duyarlılık olarak raporlanır; hiçbir seçimde kullanılmaz.
++     - (d) k ∈ {8, 16, 64}: kNN bu k ile aynı havuzda yeniden hesaplanır; w doğrulamada birincil kuralla yeniden
++       seçilir.
++4. **Aktarım çalıştırmaları (LCB dışarıda, ARC dışarıda):** aynı kural. kNN havuzu o çalıştırmanın fit
++   satırlarıdır (hedef veri kümesini içermez; kod denetler); w o çalıştırmanın doğrulama satırlarında seçilir.
++
++### Değerlendirme
++
++5. **Metrikler ve istatistik** E06/E07 ile aynıdır. E07 `scoring.py` (`paired_ci` = E06 bootstrap'ı: 2.000
++   örneklem, tohum 0, Dataset-Avg için veri kümesi içinde yeniden örnekleme; `summarize_pairs`) ve
++   `shared.metrics.dataset_avg` yeniden kullanılır. Beş resmî bölmede Sample-Avg ve Dataset-Avg (ortalama ± SS ve
++   bölme bazında); her bölmede eşleştirilmiş %95 bootstrap aralığı. **Sağlam:** aralık beş resmî bölmenin en az
++   3'ünde aynı yönde sıfırı dışarıda bırakıyorsa.
++6. **Birincil kıyas: B − A (ham).** Birincil metrik Sample-Avg'dir; Dataset-Avg aynı kuralla raporlanır.
++7. **İkincil kıyaslar:** B − E05 kNN · baş (E05'in kayıtlı seçimleri); B − E05 hibrit; B − Best Single (dış
++   eğitim); A − E06-B ve B − E06-B (E06-B = yayımlanan Mini-Intelligence v1; yerel RTX 4070'te üretildi, A ise
++   bulutta L40S'te: kıyas farklı donanımlar arasındadır); A − E06-A; B − Dfull. Ek olarak: B eşikli − A eşikli,
++   B eşikli − B ham, B − kNN (fit havuzu), A − kNN (fit havuzu).
++8. **Ek analizler:**
++   - A, kNN ve B'nin veri kümesi bazında doğruluğu.
++   - "Girdisi değişen" alt küme (içerik > 423 token) ve tümleyeni: A, kNN ve B'nin doğruluğu, B − A'nın iki
++     taraftaki eşleştirilmiş farkı.
++   - Olasılık kalitesi: A, kNN ve B için Brier ve log kaybı (E06 tanımı). kNN tahmini 0 ya da 1 olabilir; log
++     kaybı E06'daki gibi 1e-12 kırpmasıyla hesaplanır.
++   - Uyum analizi: A ile kNN'nin aynı modeli seçtiği sorguların oranı; uyuştuklarında doğruluk; uyuşmadıklarında
++     A'nın, kNN'nin ve B'nin seçiminin doğruluğu ve B'nin hangisini izlediği (A'nın modeli, kNN'nin modeli ya da
++     üçüncü bir model).
++   - Bağlam olarak Oracle (sorgu bazında en iyi) ve Dataset-Oracle (test kümesinde her veri kümesinin en iyi tek
++     modeli; `shared.metrics.reference_scores`); A ve B'nin bunlara uzaklığı.
++   - LCB ve ARC aktarımı: A, kNN, B ve eşikli sürümleri; Best Single'a karşı eşleştirilmiş farklar.
++   - Her çalıştırmada seçilen w (birincil, BCE varyantı, k varyantları) ve doğrulama eğrileri.
++   - LLMRouterBench Table 13 Dataset-Avg değerleri yalnız bağlam olarak (RouterDC %61,33, GraphRouter %70,29,
++     EmbedLLM %71,24, MODEL-SAT %71,88, Avengers %71,94; anlamlılık iddiası yok).
++9. **Sağlık denetimleri** (sonuçlara güvenmeden önce geçmeli; geçmezse nedeni araştırılır ve yazılır):
++   - w = 1, E07-A'nın test doğruluklarını tam üretir: Sample-Avg %70,78, Dataset-Avg %72,40, bölme bazında
++     `tables.md`'deki gibi (satır bazında E07 `comparison_scores.csv.gz`'deki D423 ile aynı).
++   - w = 0, kNN tek başına yönlendirmeyle (aynı havuz, E05 `select_models`) aynıdır.
++   - Fit + doğrulama havuzlu kNN tek başına, E05'in kayıtlı kNN · baş sayılarını üretir (Sample-Avg %69,31 /
++     Dataset-Avg %70,57; satır bazında `knn_scores.csv`) ya da fark açıklanır.
++   - Ek denetimler (raporlanır): doğrulamada w = 1, D423'ün kayıtlı eşiğini ve `val_successes_by_threshold`
++     değerlerini üretir; aktarımda fit + doğrulama havuzlu kNN, E06'nın yeniden hesapladığı kNN · baş ile aynıdır.
++
++### Girdiler ve uygulama
++
++10. **Girdiler.** İndirilen 28 dosya (dört kol × yedi çalıştırma) Git'te olmayan `.cache/runs/<kol>/<bölme>.npz`'ye
++    kopyalanır. SHA-256'ları çalıştırma kayıtlarındaki `outputs.sha256` ile denetlenir ve
++    `results/e07b_inputs_manifest.json`'a yazılır. D423'ün test kısmı `artifacts/probs_D423.npz` ile bit düzeyinde
++    aynı olmalıdır; doğrulama ve test satırları E06/E07 kodunun yeniden kurduğu bölmeyle (`inner_partition`;
++    kayıtlardaki indeks özetleri ve sayılar) aynı olmalıdır. Girdi kaynağı E07 değerlendirmesininkidir (`bench`,
++    E06 `load_data`).
++11. **Kod.** `e07b_blend.py` (saf fonksiyonlar), `run_e07b.py` (düzenleyici; Git ağacında izlenen bir değişiklik
++    varsa çalışmaz), `test_e07b.py` (birim testleri: seçim ve eşitlik kuralı, komşu sızıntısı, w = 1 ve w = 0
++    özdeşlikleri, satır hizalama, uyum analizinin hesabı). Kod ve testler gerçek değerlendirmeden önce
++    commit'lenir. Çıktılar: `results/e07b_tables.md`, `results/e07b_summary.json`, `results/run_info_e07b.json`,
++    `artifacts/probs_E07B.npz`, `artifacts/e07b_routes.csv.gz`; log `logs/e07b/`.
++12. **Yorum notları.**
++    - w, D423'ün epoch'unu ve eşiğini seçmek için kullanılan aynı iç doğrulama kümesinde seçilir. D423'ün
++      doğrulama olasılıkları en iyi epoch'ta alındığı için hafif iyimserdir; bu, w'yi A'ya doğru (büyük w)
++      itebilir. kNN'nin doğrulama tahminlerinde böyle bir seçim yoktur.
++    - Birincil kNN, E05'inkinden yaklaşık %15 küçük bir havuz kullanır (doğrulama satırları hariç); tek başına
++      doğruluğu E05'in %69,31'inden biraz düşük olabilir. E05 ile doğrudan karşılaştırma ikincil havuzla yapılır.
++    - E07-B yeni bir model eğitmez; GPU kullanılmaz. B'nin A bileşeni L40S'te (bf16), E06-B ise yerel RTX 4070'te
++      üretildi.

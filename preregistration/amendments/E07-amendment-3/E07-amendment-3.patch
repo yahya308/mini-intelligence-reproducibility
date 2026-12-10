@@ -1,0 +1,56 @@
+diff --git a/thesis/experiments/07_deep_finetune_long_context/README.md b/thesis/experiments/07_deep_finetune_long_context/README.md
+index 191a12b..cefa765 100644
+--- a/thesis/experiments/07_deep_finetune_long_context/README.md
++++ b/thesis/experiments/07_deep_finetune_long_context/README.md
+@@ -1,8 +1,9 @@
+ # E07 — Laya'nın derin fine-tuning'i ve uzun girdi
+ 
+ > **Durum: önceden kayıt (preregistration).** Bu belge, kod ve testlerle birlikte, hiçbir gerçek çalıştırmadan
+-> (aşama 0, kollar, değerlendirme) önce commit'lendi. Yalnız birim testleri ve küçük bir duman testi (smoke test)
+-> çalıştırıldı. Donanım ve derin kol kararı henüz verilmedi (aşağıdaki kutu). **Sonuçlar: çalıştırılmadı.**
++> (aşama 0, kollar, değerlendirme) önce commit'lendi. Yalnız birim testleri, duman testleri (smoke test) ve bir
++> bulut hız ölçümü çalıştırıldı. Donanım ve derin kol kararı 20 Kasım 2026'da, gerçek çalıştırmadan önce verildi
++> (aşağıdaki kutu). **Sonuçlar: çalıştırılmadı.**
+ 
+ ## Amaç
+ 
+@@ -245,18 +246,30 @@ farklı bitmiş bir çıktı bulursa çalışmayı reddeder. GPU adı **tam olar
+ ≥ 8.0) kabul edilir; T4 (sm_75) bf16'yı yalnız öykünür, orada `--amp bf16` reddedilir ve bütün aşamalar
+ `--amp fp16` ile çalışır.
+ 
+-> **DONANIM VE DERİN KOL KARARI: HENÜZ VERİLMEDİ**
++> **DONANIM VE DERİN KOL KARARI (20 Kasım 2026)**
+ >
+-> Bu kutu, herhangi bir gerçek çalıştırmadan (aşama 0 dahil) önce doldurulup ayrı bir commit'le kaydedilecek.
++> Bu kutu, herhangi bir gerçek çalıştırmadan (aşama 0 dahil) önce doldurulup ayrı bir commit'le kaydedildi.
+ > Kutunun dışındaki protokol değişmez.
+ >
+-> - Derin varyant (`--deep`): `lora` / `full` — **seçilmedi**
+-> - GPU türü (yerel RTX 4070 Laptop ya da bulut GPU'su): **seçilmedi**
+-> - Hassasiyet (`--amp`): `bf16` / `fp16` — **seçilmedi**
+-> - Girdi kaynağı (`--inputs`): `bench` (yerel `data/`) / `inputs/e07_inputs.json.xz` (Git'te değil; özel aktarımla) — **seçilmedi**
+-> - Gradyan checkpoint eşiği (`--gc-tokens`, varsayılan 2.048) ve bellek sınırı (`--vram-cap`, varsayılan `auto`)
+-> - Tam fine-tuning'de checkpoint'i saklanacak çalıştırmalar (`--save-checkpoint-for`, ör. `arcc`)
+-> - Kararı veren, tarih ve commit
++> - Derin varyant (`--deep`): **`full`**, yani kodlayıcının bütün ~395 milyon parametresi eğitilir. Kullanıcının
++>   isteği: "Fine tuning istedim öyle hafif bir fine tune istememiştim"; buluttaki tam eğitim 20 Kasım 2026'da
++>   onaylandı. LoRA yerel yedek plan olarak kodda kalır; bu deneyde çalıştırılmaz.
++> - GPU türü: **Modal bulutunda NVIDIA L40S (48 GB)**; dört kolun hepsi aynı GPU türünde. Gerekçe: ölçülen hız
++>   ölçümünde bütün plan için en ucuz seçenek (yaklaşık 5–8 $; "Bulut ölçümü" tablosu). Modal'da L40S'in tek bir
++>   varyantı vardır; aygıt adı uyuşmazlığı riski yoktur. Kodun gördüğü aygıt adı (hız ölçümünde):
++>   `NVIDIA L40S`.
++> - Hassasiyet (`--amp`): **`bf16`** (fp32 ana ağırlıklar + bf16 autocast), E06 ile aynı.
++> - Girdi kaynağı (`--inputs`): **`inputs/e07_inputs.json.xz`**. Git'te değildir; özel bir Modal Volume'u ile
++>   taşınır ve manifestteki SHA-256 ile (sıkıştırılmamış JSON; xz de) denetlenir.
++> - Gradyan checkpoint eşiği: **`--gc-tokens 2048`** (önceden kayıtlı varsayılan), bütün aşamalarda. Bellek sınırı:
++>   **`--vram-cap auto`**.
++> - Tam fine-tuning'de checkpoint'i saklanacak çalıştırmalar: **`--save-checkpoint-for arcc`** (iki derin kolun
++>   ARC-dışarıda çalıştırması; fp32 safetensors, bulutta kalır, Git'e girmez).
++> - Aşama düzeni: `frozen` ‖ `lr` paralel, sonra `deep423` ‖ `deepfull` paralel; her aşama ayrı bir L40S'te.
++>   Sonuçlar indirilir ve yerelde değerlendirilir (`--stage eval`).
++> - Bütçe: tahmini 5–8 $, Modal aylık ücretsiz kredisinden; harcama sınırı 0 $.
++> - Kararı veren: tam fine-tuning'i ve bulutu kullanıcı seçti; GPU türünü koordinatör ölçüme göre seçti. Tarih:
++>   20 Kasım 2026. Commit: bu kutuyu dolduran commit (karar commit'i); özeti çalışma günlüğüne yazılır.
+ 
+ ### Çıktılar ve saklama
+ 

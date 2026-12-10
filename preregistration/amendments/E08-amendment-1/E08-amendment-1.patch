@@ -1,0 +1,271 @@
+diff --git a/thesis/experiments/08_baseline_routers/CALISMA_GUNLUGU.md b/thesis/experiments/08_baseline_routers/CALISMA_GUNLUGU.md
+index 054e8f7..22f4daf 100644
+--- a/thesis/experiments/08_baseline_routers/CALISMA_GUNLUGU.md
++++ b/thesis/experiments/08_baseline_routers/CALISMA_GUNLUGU.md
+@@ -113,3 +113,47 @@ Zamanlar UTC+3'tür.
+     - Harcama: `modal billing report --for today --show-resources` (Modal'ın günü UTC'dir): imaj kurma, indirme ve iki
+       GPU denemesi toplam ≈ 0,05 $ (`logs/phase0/modal_billing_today.log`; rapor birkaç dakika geriden gelebilir).
+     - Model Volume'u (`e08-hf`, 30,46 GB) gerçek gömme işi için tutuldu; ayda ≈ 2,6 $ tutar, iş bitince silinmeli.
++
++## 25–28 Kasım 2026 · Bağımsız denetim ve Değişiklik 1 (gerçek çalıştırmadan önce)
++
++15. Bağımsız bir denetçi `9051a53`'ü inceledi (notları ve prototipleri repo dışında, `%TEMP%\e08_audit\`).
++    Engelleyici bulgu yok. Denetçi 59 testi yeniden çalıştırdı; hepsi geçti ve alt modül temiz kaldı.
++    Bulgular ve yapılanlar:
++    - **S1-emb (dış boşluk):** sentence-transformers 2.7.0 her metnin dış boşluklarını siler
++      (`Transformer.tokenize`, `str(s).strip()`). Modal duman testindeki 0,9974 kosinüs bu yüzdendi; adım 14'teki
++      "bf16 batch etkisi" yorumu yanlıştır (eski metin bırakıldı, README'ye düzeltme notu eklendi). 12.676 metnin
++      3.194'ünde dış boşluk var; silindikten sonra çakışan metin yok. Gömme işi token sayılarını ve batch'leri
++      silinmiş metinlerde hesaplar; duyarlılık işine "ham metin, elle yol" ayarı eklendi.
++    - **S2 (dolgusuz batch'te dikkat kipi):** denetçinin vekil tokenizer'la yaptığı benzetime göre 367 batch'in
++      yalnız biri dolgusuz (5 metin). Önceden indirilmiş `modeling_qwen.py`'ye göre SDPA forward argümanını kullanır,
++      yani birincil ayar çift yönlü kalır. Yine de gömme işine bir ön denetim eklendi: dosyadaki satırları kaydeder;
++      bir metni tek başına, dolgulu batch'te ve nedensel olarak gömer. Geçmezse dikkat açık kipe alınır, yine
++      geçmezse iş durur.
++    - **S1 (EmbedLLM hızı):** denetçinin kesin eşdeğer değerlendiricisi ve eğitim yükleyicisi (`embedllm_fast.py`)
++      `run_mf`'e alındı. Değerlendirici fonksiyonel forward kullanır ve seçimleri kendisi döndürür (forward hook
++      gerekmez). Tek GEMM'e toplanmış sürüm bit düzeyinde aynı olmadığı için alınmadı.
++    - **S3:** pid'i çalışmayan bayat kilit artık silinir; pid'siz kilit elle silinir.
++    - **S4:** `run_e08.py`, `embedllm_fast.py`, `bench_costs.py` yapılandırma özetine girdi.
++    - **S5:** yönlendiriciler için de X − Best Single.
++    - **S6:** `mf.py`'nin betik olarak çalıştırılması = `run_mf`, test edildi.
++    - **Küçük bulgular:** `fair`/`controls` birincil olmayan gömmeyi reddeder; `meta.json` SHA-256 denetimi;
++      tiktoken dosyası çevrimdışı önbellekte.
++    - **Süre dağılımı düzeltmesi:** adım 13'te süre "resmî değerlendiricinin sorgu başına döngüsünden" diye
++      açıklanmıştı. Denetçinin profiline göre ≈ %18–20'si eğitim DataLoader'ının örnek başına toplama işidir.
++16. Öğrenci seçenek A'yı onayladı: EmbedLLM ve GraphRouter Modal'da paralel; Avengers ve kontroller yerelde;
++    bütün Modal işleri için 20 $ sınırı; dört kesinti. README'ye ön kayıt metni değiştirilmeden "Değişiklik 1"
++    eklendi.
++    - Yeni kod: `modal_runs.py` (Modal uygulaması), `modal_launch.py` (yerel başlatıcı: push, plan, bütçe korumalı
++      launch, status, fetch), `e08_cloud.py` (kaynak arşivi, doğrulama, plan, maliyet), `e08_remote.py` (kapta bir
++      çalıştırma), `e08_bench.py` (GPU ölçümü).
++    - `run_e08.py` değişiklikleri: EmbedLLM ızgarası noktalara bölündü; belirlenimcilik denetimi aşaması eklendi;
++      kesintiler ayarlarda.
++    - Modal'a bu aşamada hiç çağrı yapılmadı ve hiç paket indirilmedi (kullanıcı mobil internette).
++17. **Testler (geliştirme sırasında, kilitle):**
++    - `test_e08_embedllm_fast.py` gerçek seed-42 satırlarında 3 testin hepsini geçti (212 sn): hızlı yol, resmî yolla
++      her değerlendirici çağrısında (metrikler, doğruluk sözlüğü, CPU ve CUDA RNG) ve sonda (izleyici, en iyi ve son
++      durumlar) bit düzeyinde aynı.
++    - `mf.py`'nin `runpy` ile ayrı süreçte çalıştırılması, CPU'da resmî ve hızlı `run_mf` ile bit düzeyinde aynı.
++    - **Tam boyutlu ölçüm (hızlı yol, rastgele gömmeler):** EmbedLLM d1024 3,15 sn/epoch (önce 11,1), d3584
++      4,97 sn/epoch (önce 13,4), GraphRouter 0,34 sn/epoch.
++    - Resmî test çalıştırması ve ölçüm, commit'ten sonra temiz ağaçtan yinelendi (adım 18).
+diff --git a/thesis/experiments/08_baseline_routers/README.md b/thesis/experiments/08_baseline_routers/README.md
+index e857d5b..2aed891 100644
+--- a/thesis/experiments/08_baseline_routers/README.md
++++ b/thesis/experiments/08_baseline_routers/README.md
+@@ -2,6 +2,11 @@
+ 
+ > **Güncelleme (25 Kasım 2026, gerçek çalıştırmadan önce eklendi):** testler, girdiler, yerel ve Modal duman testleri ve
+ > tam boyutlu zaman ölçümü yapıldı; bkz. "Duman testleri ve ölçümler". Gerçek çalıştırmalar henüz yapılmadı.
++>
++> **Güncelleme (27–28 Kasım 2026, gerçek çalıştırmadan önce):** bağımsız denetim (engelleyici bulgu yok) ve öğrencinin
++> onayıyla **Değişiklik 1**: EmbedLLM'in tam aynı sonucu veren hızlı yolu, EmbedLLM ve GraphRouter'ın Modal'da
++> paralel çalıştırılması, 20 $ bütçe sınırı, dört kesinti. Bkz. "Ön kayıt" altındaki "Değişiklik 1" ile "Süre ve
++> maliyet (Değişiklik 1)".
+ 
+ > **Durum: önceden kayıt (preregistration).** Bu belge, kod ve testlerle birlikte, hiçbir gerçek çalıştırmadan
+ > (gömme işi, yönlendirici çalıştırmaları, değerlendirme) önce commit'lendi. Yalnız birim testleri, yerel duman
+@@ -197,6 +202,83 @@ ya da "fark gösterilemedi" denir. (`summary.json` `primary_wording`.)
+    kırmaları, benchmark yükleyicisinin yazarların Linux makinesinde vereceği sırayla (veri kümesi, bölme, model;
+    dosyada artan kayıt indisi) üretilir.
+ 
++### Değişiklik 1 (27 Kasım 2026, gerçek çalıştırmadan önce)
++
++Bağımsız denetimden (engelleyici bulgu yok) ve tam boyutlu zaman ölçümünden (yerel GPU'da ≈ 50–53 saat) sonra,
++öğrencinin onayıyla (seçenek A) ön kayda eklenen değişiklik. Yukarıdaki metin değiştirilmedi; bu bölüm, herhangi bir
++gerçek gömme ya da yönlendirici çalıştırmasından önce commit'lendi.
++
++1. **S1 — EmbedLLM'in tam aynı sonucu veren hızlı yolu.** `mf.py`'nin değerlendiricisi (`evaluator_router`) ve
++   karıştırılmayan eğitim DataLoader'ı, aynı sayıları üreten iki eşdeğerle değiştirilir (`embedllm_fast.py`;
++   prototip denetçinin):
++   - Değerlendirici her sorgu için `TextMF.forward`'un yaptığı işlemleri aynı fonksiyonel çağrılarla ve aynı
++     [20] satırlık şekillerle yapar. Böylece çekirdekler, logit'ler ve CUDA RNG çekişleri aynıdır. Sorgu başına GPU'ya
++     dört kopya ve üç–dört eşitleme yerine bir kopya yapılır; seçimler fonksiyonun kendisinden alınır (forward hook
++     gerekmez).
++   - Eğitim yükleyicisi aynı ardışık dilimleri verir. Değerlendirici ve yükleyici ayrıca DataLoader'ın her
++     iterasyonda çektiği CPU RNG değerini de aynen çeker.
++   - Tek bir GEMM'e toplanmış sürüm bit düzeyinde aynı değildir; **kullanılmaz.**
++   - `test_e08_embedllm_fast.py`, gerçek seed-42 satırlarında (rastgele gömmelerle) CUDA'da, deterministik kipte
++     resmî yolla karşılaştırır: d1024 4 epoch, d3584 2 epoch; her değerlendirici çağrısından sonra metrikler,
++     doğruluk sözlüğü, CPU ve CUDA RNG durumu; sonda izleyici ve en iyi/son durum sözlükleri bit düzeyinde. Test
++     gerçek çalıştırmalardan önce Modal'ın GPU türünde bir kez daha çalıştırılır.
++   - Ayrıca `mf.py`'nin betik olarak (`runpy`) çalıştırılmasının `run_mf` ile aynı olduğunu bir test gösterir
++     (denetim S6).
++2. **Donanım: Modal.**
++   - EmbedLLM ve GraphRouter Modal'da paralel kaplarda çalışır: deploy + spawn, bilgisayardan bağımsız.
++   - Her yönlendirici için tek bir GPU türü, kısa bir ölçümle (L4 ya da L40S; ≤ 0,5 $) ve çalıştırma başına
++     maliyete göre seçilir.
++   - Kaplar: EmbedLLM'de bir kapta iki çalıştırma (4 CPU, 16 GiB), GraphRouter'da bir çalıştırma.
++   - Avengers ve kontroller yerelde kalır.
++   - Kaynak, temiz bir commit'in Git nesnelerinden kurulan bir arşivle gider; kapta her dosyanın git blob kimliği
++     yeniden hesaplanır, özel girdiler (E07 girdi dosyası, maliyet matrisi, tiktoken dosyası) commit'in
++     manifestleriyle denetlenir.
++   - Yerelde (Windows) ve Modal'da (Linux) üretilen çalıştırmalar aynı tarifi kullanır; GPU adı her kayıtta yazılıdır.
++3. **Bütçe üst sınırı: E08'in bütün Modal işleri için 20 $** (gömme + ölçüm + çalıştırmalar). Başlatıcı tahmini
++   gösterir; tahmin (× 1,10), sınırdan o ana kadar harcananı (`modal billing report`) düştükten sonra kalan tutarı
++   aşıyorsa başlatmayı reddeder.
++4. **Kesintiler** (her biri sonuçlarda maliyet gerekçesiyle "çalıştırılmadı" olarak yazılır):
++   - (1) EmbedLLM d1024 ve GraphRouter'ın seed 42 tekrarları; yerlerine 300 epoch'luk bit düzeyinde belirlenimcilik
++     denetimi gelir (aynı replikasyon çalıştırması iki kez; seçimler, epoch geçmişi ve durumlar aynı olmalı). Avengers
++     tekrarı kalır.
++   - (2) GraphRouter'ın sabit görev vektörü ablasyonu.
++   - (3) EmbedLLM d3584 replikasyonu. Seed 42 adil ızgarası d3584'ü yine eğitir.
++   - (4) EmbedLLM ve GraphRouter'ın adil kol aktarım çalıştırmaları (LiveCodeBench ve ARC dışarıda). Avengers ve
++     kontroller yerel ve ucuz oldukları için aktarım çalıştırmalarını korur.
++5. **Asla kesilmeyecekler:**
++   - Avengers, EmbedLLM d1024 ve GraphRouter'ın 5 seed'lik replikasyonu;
++   - üç yönlendiricinin 5 resmî bölmede adil kolu ve EmbedLLM'in seed 42 ızgarası;
++   - kontroller.
++6. **Avengers kapısı** artık yalnız nedensel dikkat varyantının gömülüp gömülmeyeceğine karar verir. Birincil
++   çalıştırmalar kapıyı beklemeden paralel başlayabilir.
++7. **Boşluk (denetim S1-emb).** sentence-transformers 2.7.0 her metnin baştaki ve sondaki boşluklarını siler
++   (`Transformer.tokenize`: `str(s).strip()`); birincil gömmeler `text.strip()` metinlerinindir, ham metnin değil.
++   - 12.676 metnin 3.194'ünde dış boşluk var; silindikten sonra iki metin çakışmıyor.
++   - Modal duman testindeki 0,9974 kosinüs bf16'dan değil, bu silmeden geliyordu: elle yol ham metni, ST yolu
++     silinmiş metni gömdü; o üç metinden yalnız en uzunu "\n" ile bitiyordu.
++   - Gömme işi token sayılarını ve batch'leri artık silinmiş metinler üzerinde hesaplar.
++   - Duyarlılık işine beşinci ayar eklendi: "ham metin, elle yol" (model kartının yolu, silme yok).
++8. **Dikkat kipi ön denetimi (denetim S2).** transformers 4.41, dolgusuz bir batch'te SDPA'ya maske vermez; SDPA o
++   zaman yalnız kendi `is_causal` argümanı doğruysa nedensel çalışır.
++   - Gömme ve duyarlılık işleri önce, Modal'daki `modeling_qwen.py`'de `is_causal` satırlarını kaydeder.
++   - Sonra bir metni tek başına (dolgusuz), dolgulu bir batch içinde ve `is_causal=True` ile gömer. Birincil ayar,
++     tek başına ile dolgulu aynıysa ve nedenselden açıkça farklıysa çift yönlü sayılır. Değilse dikkat açık (eager)
++     kipe alınıp yeniden denenir; yine geçmezse iş durur.
++   - Önceden indirilmiş kopyaya göre uzak kod SDPA'ya forward argümanını geçiriyor
++     (`is_causal=is_causal and attention_mask is None and q_len > 1`; `Qwen2Model.forward` varsayılanı `False`),
++     yani sorun beklenmiyor.
++   - Ön denetim, gerçek gömme işinin kendisinde çalışır.
++9. **Diğer denetim düzeltmeleri:**
++   - S3: süreci (pid) artık çalışmayan kilit dosyası bayat sayılıp silinir; pid'i okunamayan kilit asla otomatik
++     silinmez (elle: `Remove-Item $env:TEMP/gpu_heavy.lock`).
++   - S4: `run_e08.py` (maskeleme, seçim kuralları, prompt → kayıt eşlemesi), `embedllm_fast.py` ve `bench_costs.py`
++     yapılandırma özetine girer.
++   - S5: aktarım dahil her çalıştırmada yönlendiriciler için de "X − Best Single" hesaplanır (ön kayıt 6).
++   - Küçük düzeltmeler: `fair` ve `controls` birincil olmayan gömmeyi reddeder; `load_table` `meta.json`'ın SHA-256'sını
++     da denetler; tiktoken'ın cl100k_base dosyası yerel önbellekten `.cache/tiktoken`'a kopyalanır ve Modal'a
++     özel girdi olarak gider (hiçbir aşama indirmez).
++   - EmbedLLM'in seed 42 adil ızgarası dört bağımsız işe bölündü; seçim, dört nokta bitince yapılır.
++
+ ## Uygulama
+ 
+ - **Benchmark'a dokunulmaz.** `bench_bridge.py`: alt modüle hiç `__pycache__` yazılmaz; `wandb` bellekte bir taslaktır;
+@@ -247,6 +329,10 @@ ya da "fark gösterilemedi" denir. (`summary.json` `primary_wording`.)
+ | `test_e08_embedllm.py` | Adaptör dosyaları (son kayıt kazanır, soru tensörü), izleyici = `mf.py`'nin kendi tepesi, prompt düzeyi yeniden hesap, taze süreç tohumlaması (iki çalıştırma aynı), gürültüsüz çıkarım |
+ | `test_e08_scoring.py` | E07-A `routes.csv.gz`'den 70,78 / 72,40; Best Single 66,72 / 68,01 ve E07'nin kayıtlı sütunu; bootstrap E07'ninki; tolerans ve tez ifadesi kuralları; Table 11 sabitleri |
+ | `test_e08_orchestration.py` | `run_e08.py`'de model kodu yok; kaynak özetleri; `embed_modal.py` yalnız stdlib + modal; önceden kayıtlı açıklamalar (4 görev birebir); kilit (bekleme, yabancı kilide dokunmama); kirli ağaç ve alt modül korumaları; özetle atlama; taslaklar ve alt modülün temiz kalması |
++| `test_e08_embedllm_fast.py` (Değişiklik 1; CUDA, yavaş) | Hızlı yol = resmî yol, gerçek seed-42 satırlarında (8.031 + 3.450 prompt), d1024 4 epoch ve d3584 2 epoch: her değerlendirici çağrısından sonra metrikler, doğruluk sözlüğü, CPU/CUDA RNG; sonda izleyici, `mf.py`'nin kendi tepesi, en iyi ve son durum sözlükleri bit düzeyinde |
++| `test_e08_cloud.py` (Değişiklik 1) | Kaynak arşivi (yalnız commit'in blob'ları, < 2 MB, dosya dosya doğrulama, kurcalamanın yakalanması); özel girdi denetimleri; iş planı ve kesintiler; maliyet tahmini, bütçe koruması, GPU seçimi; Modal dosyalarının içe aktarmaları ve imaj sürümlerinin yerel sürümler olması; uzaktaki işçinin küçük alt kümede uçtan uca çalışması ve özetle atlama; ızgara eksikse adil EmbedLLM'in reddi; 5 epoch'luk belirlenimcilik denetimi; ölçüm betiği |
++
++Değişiklik 1 ile eklenenler: `test_e08_embedllm.py`'de `mf.py`'nin betik olarak (`runpy`, ayrı süreç) çalıştırılması = `run_mf` (resmî ve hızlı yol; bit düzeyinde); `test_e08_orchestration.py`'de bayat kilit (ölü pid) silinir, canlı ya da pid'siz kilit beklenir; kesintiler; `fair`/`controls` birincil olmayan gömmeyi reddeder.
+ 
+ Test ve duman testi sonuçları çalışma günlüğünde ve `logs/` klasöründedir.
+ 
+@@ -255,6 +341,10 @@ Test ve duman testi sonuçları çalışma günlüğünde ve `logs/` klasöründ
+ - `run_e08.py`, `e08_common.py`, `bench_bridge.py`, `embeddings.py`, `bench_costs.py`, `avengers_wrap.py`,
+   `embedllm_wrap.py`, `graphrouter_wrap.py`, `controls.py`, `scoring_e08.py`: yukarıda.
+ - `embed_modal.py`, `embed_spawn.py`: Modal uygulaması ve deploy edilmiş uygulamada başlatıcı.
++- Değişiklik 1: `embedllm_fast.py` (S1), `e08_cloud.py` (kaynak arşivi, doğrulama, plan, maliyet, bütçe koruması;
++  yalnız standart kütüphane), `modal_runs.py` (Modal uygulaması: paralel çalıştırma kapları, faz 2 izleyicisi, ölçüm,
++  uzak test), `modal_launch.py` (yerel başlatıcı: push, plan, launch, status, fetch), `e08_remote.py` (kapta bir
++  çalıştırma), `e08_bench.py` (GPU seçimi için ölçüm).
+ - `graphrouter_descriptions.yaml`: önceden kayıtlı model ve görev açıklamaları.
+ - `test_e08_*.py`, `e08_testkit.py`: testler.
+ - `FIZIBILITE.md`: fizibilite çalışması (24 Kasım 2026, değiştirilmeden kopyalandı).
+@@ -306,6 +396,55 @@ Bir aşama yarıda kalırsa aynı komut yeniden çalıştırılır; bitmiş çal
+ `embed_spawn.py embed --name causal --causal`, `fetch`, `embed-import --embeddings causal`, sonra üç
+ `replicate` komutu `--embeddings causal` ile (çıktılar `variants/causal/` altında).
+ 
++## Yeniden çalıştırma (Değişiklik 1: Modal + yerel, PowerShell, proje kökünden)
++
++Yukarıdaki yerel komutlar geçerlidir; EmbedLLM ve GraphRouter artık Modal'da çalışır. Kod donduruldu: aşağıdaki
++adımların hepsi aynı temiz commit'ten yapılır (`<sha>`). Bütün Modal adımları wifi ister; telefon internetinde
++yerelden yalnız küçük dosyalar gider (kaynak arşivi ≈ 0,3 MB, özel girdiler ≈ 4,6 MB, metin dosyası 2,3 MB).
++
++```powershell
++cd <LOCAL_WORKSPACE>\adaptive-llm-routing
++$e08 = "thesis\experiments\08_baseline_routers"; $py = ".venv-e08\Scripts\python.exe"
++$env:PYTHONIOENCODING = "utf-8"; $m = "..\modal-client\.venv\Scripts"
++# 1. Kaynak + özel girdiler -> e08-runs; GPU ölçümü (<= 0,5 $) ve S1 testi Modal GPU'sunda
++& $m\modal.exe deploy $e08\modal_runs.py
++& $m\python.exe -I $e08\modal_launch.py push
++& $m\modal.exe run $e08\modal_runs.py::bench --commit <sha> --gpus L4,L40S
++& $m\python.exe -I $e08\modal_launch.py bench-summary
++& $m\modal.exe run $e08\modal_runs.py::tests --commit <sha> --gpu <EmbedLLM için seçilen GPU>
++# 2. Gömmeler (dikkat ön denetimi işin içinde)
++& $m\modal.exe run $e08\embed_modal.py::upload --which full
++& $m\modal.exe deploy $e08\embed_modal.py
++& $m\python.exe -I $e08\embed_spawn.py embed --name primary
++& $m\python.exe -I $e08\embed_spawn.py sensitivity --name sens500
++#    (işler bitince)
++& $m\modal.exe run $e08\embed_modal.py::fetch --name primary
++& $m\modal.exe run $e08\embed_modal.py::fetch --name sens500
++& $m\modal.exe app stop e08-gte
++cmd /c "$py -X utf8 $e08\run_e08.py --stage embed-import --embeddings primary --source $e08\.cache\embeddings\primary > %TEMP%\e08_runs\import_primary.log 2>&1"
++cmd /c "$py -X utf8 $e08\run_e08.py --stage embed-import --embeddings sens500 --source $e08\.cache\embeddings\sens500 > %TEMP%\e08_runs\import_sens500.log 2>&1"
++#    (results/embedding_manifest_primary.json commit'lenir; push bu commit'le yinelenir: <sha2>)
++& $m\python.exe -I $e08\modal_launch.py push --commit <sha2>
++# 3. Modal: EmbedLLM + GraphRouter, faz 1 (faz 2'yi izleyici kendisi başlatır); bütçe koruması
++& $m\python.exe -I $e08\modal_launch.py plan --phase 0
++& $m\python.exe -I $e08\modal_launch.py launch --phase 1 --commit <sha2> --yes
++# 4. Yerel (Modal beklerken): Avengers (kapı) ve kontroller
++cmd /c "$py -X utf8 $e08\run_e08.py --stage replicate --router avengers > %TEMP%\e08_runs\replicate_avengers.log 2>&1"
++cmd /c "$py -X utf8 $e08\run_e08.py --stage fair --router avengers > %TEMP%\e08_runs\fair_avengers.log 2>&1"
++cmd /c "$py -X utf8 $e08\run_e08.py --stage controls > %TEMP%\e08_runs\controls.log 2>&1"
++# 5. Sonuçları indir (yalnız küçük JSON/npz/log; .pth asla), değerlendir, uygulamayı durdur, birimleri sil
++& $m\python.exe -I $e08\modal_launch.py status --tag real_<sha2 ilk 7>
++& $m\python.exe -I $e08\modal_launch.py fetch --tag real_<sha2 ilk 7>
++cmd /c "$py -X utf8 $e08\run_e08.py --stage eval > %TEMP%\e08_runs\eval.log 2>&1"
++& $m\modal.exe app stop e08-runs
++```
++
++Avengers kapısı (Değişiklik 1, madde 6): kodun ölçüsüyle 5 seed ortalaması Table 11'den 1,0 puandan fazla uzaksa
++nedensel varyant gömülür (`embed_spawn.py embed --name causal --causal`) ve üç replikasyon bu varyantla yinelenir:
++Avengers yerelde (`--embeddings causal`), EmbedLLM ve GraphRouter replikasyonu Modal'da (ayrı bir `--tag`). Adil kol
++ve kontroller birincil varyantla kalır.
++
++
+ ## Tahmini süre ve maliyet (fizibiliteden; ölçümler günlükte)
+ 
+ | İş | Yer | Tahmin |
+@@ -339,6 +478,40 @@ değiştirilmedi.
+   uzak kod ön denetiminden yalnız `flash_attn` çıkarıldı, dikkat SDPA; `bac8fdb`: dönüş değeri düz JSON). Harcama
+   ≈ 0,05 $. Tam liste için tahmin ≈ 12–24 dk GPU, ≈ 0,5–0,8 $.
+ 
++## Süre ve maliyet (Değişiklik 1, 27–28 Kasım 2026, gerçek çalıştırmadan önce)
++
++Yerel ölçüm (`--stage probe`, RTX 4070 Laptop, deterministik kip, rastgele gömmeler, tam boyutlu seed 42; hızlı
++EmbedLLM yolu): EmbedLLM d1024 **3,15 sn/epoch** (resmî yol 11,1), d3584 **4,97 sn/epoch** (13,4), GraphRouter
++**0,34 sn/epoch**, Avengers replikasyonu 24 sn. Denetçinin profil ölçümü: resmî yolda sürenin ≈ %18–20'si
++eğitim DataLoader'ının örnek başına toplama işidir, kalanı değerlendiricinin sorgu başına döngüsü (≈ 0,8–0,97
++ms/sorgu). Aynı GPU'da iki EmbedLLM süreci toplam iş hacmini ≈ 1,5 kat artırır; GraphRouter GPU'yu tek başına
++doldurur (ikisi birlikte ya da EmbedLLM ile yan yana daha yavaş).
++
++Modal tahmini (kesin GPU seçimi ve sayılar ölçümden sonra `modal_launch.py plan`; tablo yerel hızları L4 benzeri
++sayar):
++
++| Adım | Ne | Tahmini $ |
++|---|---|---:|
++| Şimdiye kadar | 50 metinlik gömme duman testi | 0,05 |
++| Ölçüm | L4 ve L40S, tek süreç ve iki süreç, GraphRouter 300 epoch, EmbedLLM 6 epoch | ≤ 0,5 (≈ 0,3) |
++| Uzak S1 testi | `test_e08_embedllm_fast.py` EmbedLLM'in GPU türünde | ≈ 0,1 |
++| Gömmeler | birincil (12.676 metin) + 500 metinlik duyarlılık (5 ayar) + ön denetim, L40S | ≈ 1 |
++| EmbedLLM faz 1 | 5 replikasyon (d1024) + 4 ızgara noktası, 5 kap (ikişer) | ≈ 3,5–4 |
++| EmbedLLM faz 2 | 5 adil çalıştırma (seed 42 ızgaradan), 3 kap | ≈ 1,3 |
++| Belirlenimcilik | EmbedLLM ve GraphRouter, 300 epoch × 2 | ≈ 0,7 |
++| GraphRouter | 5 replikasyon + 5 adil, 10 kap, 10.000 epoch | ≈ 9–12 |
++| **Toplam** | | **≈ 16–19 (üst sınır 20)** |
++
++GraphRouter maliyeti en büyük kalemdir; ölçüm L40S'te çalıştırma başına ≈ 1 $'ın üstünü gösterirse toplam sınıra
++yaklaşır ve başlatıcı reddeder. O durumda kesilmeyecek işler kesilmez; sınır yalnız öğrencinin onayıyla değişir.
++Yerelde kalan işler (Avengers: replikasyon + tekrar + ızgara + 7 adil; kontroller: 7 + 7) birkaç dakikadır.
++
++**Düzeltme (27 Kasım 2026, denetim S1-emb):** "Duman testleri ve ölçümler" bölümündeki "kosinüs ... en uzun metinde
++0,9974: bf16 batch etkisi" yorumu yanlıştır. Fark, sentence-transformers'ın metnin dış boşluklarını silmesinden
++gelir: elle yol ham metni, sentence-transformers silinmiş metni gömdü ve üç metinden yalnız en uzunu "\n" ile
++bitiyordu (Değişiklik 1, madde 7). Eski metin olduğu gibi bırakıldı.
++
++
+ ## Bilinen riskler
+ 
+ - **Gömme sayıları yazarlarınkinden farklı olabilir** (API'nin motoru, dikkat kipi, hassasiyeti bilinmiyor). En büyük

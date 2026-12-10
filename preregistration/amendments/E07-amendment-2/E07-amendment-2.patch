@@ -1,0 +1,13 @@
+diff --git a/thesis/experiments/07_deep_finetune_long_context/README.md b/thesis/experiments/07_deep_finetune_long_context/README.md
+index 5cdfdae..e372974 100644
+--- a/thesis/experiments/07_deep_finetune_long_context/README.md
++++ b/thesis/experiments/07_deep_finetune_long_context/README.md
+@@ -369,7 +369,7 @@ eklendi (yöntem ve kıyaslar değişmedi):
+ | `test_e07_orchestration.py` | `run.py`'nin yalnız düzenleme yaptığı ve `recipe.py`'nin özete girdiği; eski `lr_selection.json`'ın reddi; izlenen logların üzerine yazılmaması; bf16 kuralı; `--gc-tokens` tutarlılığı; aşama 0 yeniden kullanımının yalnız LoRA `.pt` checkpoint'iyle olması |
+ | `test_e07_eval_integration.py` | E06'nın kayıtlı olasılıkları E07 değerlendirmesinden geçirilince E06'nın yayımlanan sayıları çıkar; donanım tutarlılık koruması |
+ 
+-Test ve duman testi logları `logs/` klasöründedir; ayrıntılar [çalışma günlüğünde](CALISMA_GUNLUGU.md) (adım 13–14). Önceden kayıt commit'inden (`30aaf59`) sonra: 38 E07 testinin hepsi ve E06'nın 5 + 5 testi geçti. Duman testleri: LoRA bf16 ve fp16 uçtan uca tamamlandı (derin kollarda en yüksek ayrılan bellek 5,16 GiB); tam fine-tuning 6,76 GiB sınırıyla ilk AdamW adımında bellek hatası verdi, sınır kaldırılınca tamamlandı (6,66 GiB ayrılan bellek).
++Test ve duman testi logları `logs/` klasöründedir; ayrıntılar [çalışma günlüğünde](CALISMA_GUNLUGU.md) (adım 13–14). Önceden kayıt commit'inden (`30aaf59`) sonra: 38 E07 testinin hepsi ve E06'nın 5 + 5 testi geçti. Duman testleri: LoRA bf16 ve fp16 uçtan uca tamamlandı (derin kollarda en yüksek ayrılan bellek 5,16 GiB); tam fine-tuning 6,76 GiB sınırıyla ilk AdamW adımında bellek hatası verdi, sınır kaldırılınca tamamlandı (6,66 GiB ayrılan bellek). Denetim düzeltmelerinden sonra (`0fe3bc6`): 8 test dosyasında 48 testin hepsi ve E06'nın 5 + 5 testi geçti; duman testleri yeniden tamamlandı (günlük adım 19, `logs/verify_0fe3bc6/`).
+ 
+ ## Dosyalar
+ 

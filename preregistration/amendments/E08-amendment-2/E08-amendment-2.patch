@@ -1,0 +1,57 @@
+diff --git a/thesis/experiments/08_baseline_routers/CALISMA_GUNLUGU.md b/thesis/experiments/08_baseline_routers/CALISMA_GUNLUGU.md
+index b565d90..0c61481 100644
+--- a/thesis/experiments/08_baseline_routers/CALISMA_GUNLUGU.md
++++ b/thesis/experiments/08_baseline_routers/CALISMA_GUNLUGU.md
+@@ -176,3 +176,27 @@ Zamanlar UTC+3'tür.
+     - `modal_launch.py push --dry-run`: 136 dosya, arşiv 333.088 bayt; ilk push'ta özel girdilerle birlikte en çok
+       4,96 MB.
+     - Modal'a çağrı yapılmadı.
++
++## 4 Aralık 2026 · Modal ölçümü ve Değişiklik 2 (gerçek çalıştırmadan önce)
++
++19. Wifi geri geldi. `modal_runs.py` deploy edildi (`e08-runs`, `ap-LAg60NGLSBSdHJmJlxUpuJ`; imajda `pip check`
++    temiz, torch 2.14.0+cu130, CUDA 13.0). `modal_launch.py push` `ec961ac`'i gönderdi: 138 dosya, 333.644 baytlık arşiv
++    ve özel girdiler (toplam 4,96 MB).
++20. **Ölçüm** (`ap-EUgSyG6Th9dvQlvAyh4kgC`, rastgele gömmeler, seed 42 tam boyut, deterministik kip; bütün süreçler 0
++    ile bitti; cu130 sürümü Modal'ın sürücüsüyle (620.70) çalıştı). Saniye/epoch:
++
++    | GPU | GraphRouter | EmbedLLM, tek süreç | EmbedLLM, kapta iki süreç |
++    |---|---:|---:|---:|
++    | L4 | 0,41 | 4,22 | 4,16 |
++    | L40S | 0,23 | 1,86 | 2,27 |
++
++    - Çalıştırma başına maliyete göre iki yönlendirici için de L4 seçildi: GraphRouter ≈ 1,08 $ (L40S ≈ 1,32 $),
++      EmbedLLM ≈ 0,33 $ (L40S ≈ 0,37 $).
++    - Ölçümün maliyeti 0,40 $ (`modal billing report`); E08'in toplam Modal harcaması 0,45 $.
++    - Sonuçlar `results/modal_benchmark.json`'da (commit `3955c01`).
++21. `plan --phase 0` iki fazın çalıştırmalarını 19,84 $ tahmin etti (çalıştırma başına %15 pay dahil; L40S'le
++    24,12 $). Harcanan, uzak S1 testi ve gömmelerle öngörülen toplam ≈ 21,4 $ ve 20 $'lık sınırı aşıyordu. Kurala göre
++    başlatılmadan durdu ve koordinatöre seçenekler bildirildi: (A) GraphRouter yerelde, (B) GraphRouter yarı yerelde,
++    (C) kısaltma, (D) sınırı yükseltmek.
++22. **Öğrenci D'yi onayladı (4 Aralık 2026):** sınır 24 $; aylık ücretsiz kredi kullanılabilir; donanım L4. README'ye
++    "Değişiklik 2" eklendi; başlatıcının sınır sabiti 24 $ oldu. Başka hiçbir şey değişmedi.
+diff --git a/thesis/experiments/08_baseline_routers/README.md b/thesis/experiments/08_baseline_routers/README.md
+index 0e7d378..dd86499 100644
+--- a/thesis/experiments/08_baseline_routers/README.md
++++ b/thesis/experiments/08_baseline_routers/README.md
+@@ -279,6 +279,20 @@ gerçek gömme ya da yönlendirici çalıştırmasından önce commit'lendi.
+      özel girdi olarak gider (hiçbir aşama indirmez).
+    - EmbedLLM'in seed 42 adil ızgarası dört bağımsız işe bölündü; seçim, dört nokta bitince yapılır.
+ 
++### Değişiklik 2 (4 Aralık 2026, gerçek çalıştırmadan önce)
++
++- **Bütçe üst sınırı 20 $'dan 24 $'a çıkar** (E08'in bütün Modal işleri: gömme + ölçüm + çalıştırmalar). Gerekçe:
++  Modal ölçümünden (`results/modal_benchmark.json`) sonra `modal_launch.py plan` iki fazın çalıştırmalarını 19,84 $
++  (çalıştırma başına %15 pay dahil) tahmin etti; harcanan 0,45 $, uzak S1 testi ≈ 0,10 $ ve gömmeler ≈ 1,0 $ ile
++  öngörülen toplam ≈ 21,4 $ oldu ve 20 $'lık sınırı aştı (başlatıcının koruması reddederdi).
++- **Öğrenci bunu 4 Aralık 2026'da onayladı** (seçenek D); aylık ücretsiz Modal kredisinin kullanılmasına da izin
++  verdi.
++- **Donanım değişmez:** ölçümün çalıştırma başına maliyete göre seçtiği gibi iki yönlendirici de NVIDIA L4'te çalışır.
++  Ölçüm (saniye/epoch): GraphRouter L4 0,41, L40S 0,23; EmbedLLM tek süreç L4 4,22, L40S 1,86; kap başına iki süreç
++  L4 4,16, L40S 2,27. Tahmini maliyet: GraphRouter çalıştırma başına L4'te ≈ 1,08 $, L40S'te ≈ 1,32 $; EmbedLLM
++  çalıştırma başına L4'te ≈ 0,33 $, L40S'te ≈ 0,37 $.
++- **Başka hiçbir şey değişmez** (protokol, kesintiler, kod; yalnız başlatıcının sınır sabiti 24 $ olur).
++
+ ## Uygulama
+ 
+ - **Benchmark'a dokunulmaz.** `bench_bridge.py`: alt modüle hiç `__pycache__` yazılmaz; `wandb` bellekte bir taslaktır;
