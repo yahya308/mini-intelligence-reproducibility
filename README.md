@@ -1,7 +1,7 @@
 # Compact Query Routing for Language Model Selection — Reproducibility Package
 
 Official reproducibility package for **"Compact Query Routing for Language Model Selection: Controlled Evaluation
-and Transfer on LLMRouterBench"** by Yahya Baltacı, Emirhan Akgüneş and Berat Demirbaş.
+and Transfer on LLMRouterBench"** by Yahya Baltacı, Emirhan Akgüneş, Berat Demirbaş and Hikmet Canlı.
 
 This repository lets a reviewer or an independent researcher trace every number reported in the manuscript to the
 recorded experiment outputs, re-compute those numbers on a CPU, re-run the released router, and re-run the
@@ -77,11 +77,14 @@ is checked by [`scripts/analysis/compare_online_resource_2.py`](scripts/analysis
 
 ## 3. Authors and affiliation
 
-- **Yahya Baltacı** (corresponding author)
-- Emirhan Akgüneş
-- Berat Demirbaş
+- **Yahya Baltacı**<sup>1</sup> (corresponding author)
+- Emirhan Akgüneş<sup>1</sup>
+- Berat Demirbaş<sup>1</sup>
+- Hikmet Canlı<sup>2</sup>
 
-Department of Computer Engineering, İstanbul Gedik University, İstanbul, Türkiye.
+<sup>1</sup> Department of Computer Engineering, İstanbul Gedik University, İstanbul, Türkiye.
+
+<sup>2</sup> Department of Software Engineering, Faculty of Engineering, İstanbul Gedik University, İstanbul, Türkiye.
 
 ## 4. Scientific contributions
 
@@ -349,7 +352,7 @@ The paper is unpublished. Until a DOI exists, please cite the manuscript and thi
 ```bibtex
 @unpublished{baltaci2026compactrouting,
   title  = {Compact Query Routing for Language Model Selection: Controlled Evaluation and Transfer on LLMRouterBench},
-  author = {Baltac{\i}, Yahya and Akg{\"u}ne{\c{s}}, Emirhan and Demirba{\c{s}}, Berat},
+  author = {Baltac{\i}, Yahya and Akg{\"u}ne{\c{s}}, Emirhan and Demirba{\c{s}}, Berat and Canl{\i}, Hikmet},
   note   = {Manuscript prepared for Applied Intelligence; not yet published},
   year   = {2026}
 }

@@ -42,6 +42,9 @@ preferred-citation:
       given-names: "Emirhan"
     - family-names: "Demirbaş"
       given-names: "Berat"
+    - family-names: "Canlı"
+      given-names: "Hikmet"
+      affiliation: "Department of Software Engineering, Faculty of Engineering, İstanbul Gedik University, İstanbul, Türkiye"
   notes: "Manuscript prepared for submission to Applied Intelligence (Springer); not yet accepted or published."
   year: 2026
 references:
