@@ -7,6 +7,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 TICK = chr(96)  # backtick
 TOP = "thesis|scripts|src|configs|results|tables|figures|preregistration|provenance|data|docs|tests"
+# Paths created by the documented set-up steps (benchmark download, Level 2 outputs); absent in a fresh clone.
+CREATED_BY_SETUP = ("data/llmrouterbench", "data/downloads", "outputs")
 PATH_RE = re.compile(TICK + r"((?:" + TOP + r")/[^" + TICK + r"*<>{} ]+)" + TICK)
 
 
@@ -31,6 +33,8 @@ def test_paths_in_docs_exist():
             continue
         for path in PATH_RE.findall(doc.read_text(encoding="utf-8")):
             p = path.rstrip("/.,:;)")
+            if p.startswith(CREATED_BY_SETUP):
+                continue
             candidates = [ROOT / p, ROOT / (p + ".gz")]
             # short paths in per-experiment tables are relative to an experiment folder
             candidates += [d / q for d in (ROOT / "thesis/experiments").iterdir() for q in (p, p + ".gz")]
