@@ -206,7 +206,13 @@ def run(write: bool = True) -> dict:
             w = csv.DictWriter(fh, fieldnames=cols, lineterminator="\n", extrasaction="ignore")
             w.writeheader()
             for r in rows:
-                w.writerow({k: (f"{v:.12g}" if isinstance(v, float) else v) for k, v in r.items()})
+                out = {k: (f"{v:.12g}" if isinstance(v, float) else v) for k, v in r.items()}
+                if "max_abs_diff_vs_stored" in r:
+                    # residuals below 1e-15 depend on the numpy build (summation order); write them as "<1e-15"
+                    # so that the committed file is identical on every platform
+                    resid = r["max_abs_diff_vs_stored"]
+                    out["max_abs_diff_vs_stored"] = "<1e-15" if resid < 1e-15 else f"{resid:.2g}"
+                w.writerow(out)
         with open(d / "preregistered_contrasts.csv", "w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, fieldnames=list(pre[0]), lineterminator="\n")
             w.writeheader()
