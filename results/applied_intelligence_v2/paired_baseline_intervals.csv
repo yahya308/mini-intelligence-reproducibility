@@ -1,0 +1,51 @@
+split_id,contrast,metric,difference_pp,lower_95_pp,upper_95_pp
+42,TF-IDF classifier + lookup - Best Single,dataset,4.397171554,2.466996647,6.287557004
+42,TF-IDF classifier + lookup - Best Single,sample,4.260869565,2.927536232,5.623188406
+42,TF-IDF classifier + lookup - True label (outer training),dataset,-0.3492063492,-1.375925926,0.5291005291
+42,TF-IDF classifier + lookup - True label (outer training),sample,-0.115942029,-0.5224637681,0.3188405797
+42,TF-IDF classifier + lookup - True label (fitting),dataset,-0.3703703704,-1.111111111,0
+42,TF-IDF classifier + lookup - True label (fitting),sample,-0.02898550725,-0.08695652174,0
+42,TF-IDF classifier + lookup - E05 TF-IDF kNN,dataset,1.857566717,-0.07484288384,3.86945578
+42,TF-IDF classifier + lookup - E05 TF-IDF kNN,sample,1.826086957,0.6079710145,3.102173913
+42,TF-IDF classifier + lookup - E07-A,dataset,0.6280546615,-1.207942239,2.510154884
+42,TF-IDF classifier + lookup - E07-A,sample,0.4057971014,-0.6673913043,1.507246377
+999,TF-IDF classifier + lookup - Best Single,dataset,3.804649301,1.609203715,6.014837511
+999,TF-IDF classifier + lookup - Best Single,sample,4.347826087,2.984782609,5.710144928
+999,TF-IDF classifier + lookup - True label (outer training),dataset,0.2444444444,-1.155925926,1.718703704
+999,TF-IDF classifier + lookup - True label (outer training),sample,0.3188405797,-0.1166666667,0.7536231884
+999,TF-IDF classifier + lookup - True label (fitting),dataset,0,-1.111111111,1.111111111
+999,TF-IDF classifier + lookup - True label (fitting),sample,0,-0.08695652174,0.08695652174
+999,TF-IDF classifier + lookup - E05 TF-IDF kNN,dataset,1.37378324,-0.6930763027,3.263228637
+999,TF-IDF classifier + lookup - E05 TF-IDF kNN,sample,0.9565217391,-0.1739130435,2.086956522
+999,TF-IDF classifier + lookup - E07-A,dataset,-1.36856396,-3.135813723,0.2585895187
+999,TF-IDF classifier + lookup - E07-A,sample,-0.2898550725,-1.188405797,0.6376811594
+2024,TF-IDF classifier + lookup - Best Single,dataset,4.013720305,2.352067092,5.638988897
+2024,TF-IDF classifier + lookup - Best Single,sample,3.826086957,2.463768116,5.15942029
+2024,TF-IDF classifier + lookup - True label (outer training),dataset,-0.1110450163,-0.7432778712,0.5297906519
+2024,TF-IDF classifier + lookup - True label (outer training),sample,-0.115942029,-0.8115942029,0.6086956522
+2024,TF-IDF classifier + lookup - True label (fitting),dataset,0,0,0
+2024,TF-IDF classifier + lookup - True label (fitting),sample,0,0,0
+2024,TF-IDF classifier + lookup - E05 TF-IDF kNN,dataset,0.7421744345,-1.026548172,2.232173226
+2024,TF-IDF classifier + lookup - E05 TF-IDF kNN,sample,0.8695652174,-0.347826087,2.086956522
+2024,TF-IDF classifier + lookup - E07-A,dataset,-0.2381027921,-1.645479895,1.197793424
+2024,TF-IDF classifier + lookup - E07-A,sample,0.3188405797,-0.6666666667,1.362318841
+2025,TF-IDF classifier + lookup - Best Single,dataset,3.515939372,2.036201216,4.930719628
+2025,TF-IDF classifier + lookup - Best Single,sample,3.277262181,2.000435035,4.467082367
+2025,TF-IDF classifier + lookup - True label (outer training),dataset,-0.4329647183,-2.203554502,1.26772073
+2025,TF-IDF classifier + lookup - True label (outer training),sample,-0.1160092807,-0.8120649652,0.5510440835
+2025,TF-IDF classifier + lookup - True label (fitting),dataset,0,0,0
+2025,TF-IDF classifier + lookup - True label (fitting),sample,0,0,0
+2025,TF-IDF classifier + lookup - E05 TF-IDF kNN,dataset,-0.2265180218,-2.216415615,1.722559703
+2025,TF-IDF classifier + lookup - E05 TF-IDF kNN,sample,0.02900232019,-1.189095128,1.218822506
+2025,TF-IDF classifier + lookup - E07-A,dataset,-2.202734149,-3.997291226,-0.4590681606
+2025,TF-IDF classifier + lookup - E07-A,sample,-1.421113689,-2.523201856,-0.3480278422
+3407,TF-IDF classifier + lookup - Best Single,dataset,2.165957076,0.03741321026,4.258309603
+3407,TF-IDF classifier + lookup - Best Single,sample,2.406494636,1.246738185,3.595969846
+3407,TF-IDF classifier + lookup - True label (outer training),dataset,-0.3343343343,-1.67967968,0.9211711712
+3407,TF-IDF classifier + lookup - True label (outer training),sample,0.02899391128,-0.4928964917,0.5508843143
+3407,TF-IDF classifier + lookup - True label (fitting),dataset,-0.3703703704,-1.481481481,0.7407407407
+3407,TF-IDF classifier + lookup - True label (fitting),sample,-0.02899391128,-0.1159756451,0.05798782256
+3407,TF-IDF classifier + lookup - E05 TF-IDF kNN,dataset,1.360735471,-0.9117512567,3.592384464
+3407,TF-IDF classifier + lookup - E05 TF-IDF kNN,sample,1.478689475,0.4059147579,2.609452015
+3407,TF-IDF classifier + lookup - E07-A,dataset,-0.8741228416,-2.494865785,0.7813972855
+3407,TF-IDF classifier + lookup - E07-A,sample,-1.188750362,-2.000579878,-0.3769208466

@@ -11,7 +11,9 @@ This repository does not vendor third-party code or data except as listed in sec
 `baselines/EmbedLLM/algorithm/mf.py` of LLMRouterBench (commit `c77cb0506949d8f959e97967d2fefca0e8ff1b05`) verbatim
 inside an exact, faster re-implementation of the evaluator loop. Derived records:
 `thesis/experiments/01_strict_zero_shot/artifacts/per_query.csv.gz` and the per-query correctness values in the
-`artifacts/` folders are derived from the cached outcomes of the LLMRouterBench data release. Both are covered by:
+`artifacts/` folders are derived from the cached outcomes of the LLMRouterBench data release. The V2
+`data/applied_intelligence_v2/verification_inputs.json.xz` cache likewise includes binary candidate
+correctness derived from that release. These benchmark-derived outcomes are covered by:
 
 ```text
 MIT License

@@ -3,7 +3,15 @@
 All notable changes to this repository. Versions follow semantic versioning; the experiment records under `thesis/`
 never change after release (a correction would be published as a new, documented file).
 
-## [Unreleased]
+## [1.1.0] — 2026-12-11
+
+- Add CPU verification for the revised manuscript's post-hoc dataset classifier and lookup, specialisation,
+  conditional paired intervals, reliability, fallback and LiveCodeBench protocol comparison.
+- Include recorded classifier labels, combined verification inputs, validation probabilities, derived outcomes,
+  numerical tables, vector figures and reproduction commands.
+- Retain the four-author manuscript citation and the original software authors.
+
+## Changes after 1.0.0
 
 - Record of the v1.0.0 publication (`docs/REPRODUCIBILITY_AUDIT.md`, §8) and of its commit in the proposed
   availability statement.

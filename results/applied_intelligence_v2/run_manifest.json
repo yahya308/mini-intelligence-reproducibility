@@ -1,0 +1,94 @@
+{
+  "file_sha256": {
+    "inputs_manifest.json": "80e33e82edd82c105c76b17e879f0f59fe9931655253acbfd47fc67adbdb79e7",
+    "probs_D423.json": "5e718ef49b664c9cf1841196939904d442135dc54453fd405a5e9e800cc68fac",
+    "routes.csv.gz": "d755b9194b4935b96bd0a81c327eed18e7b583d559537ed3efc17e997ca973fb",
+    "comparison_scores.csv.gz": "9befb04cf035f6fc049efe7fe940a1844bac7921e3265f18da0f36eac885e5d7",
+    "routes_e08.csv.gz": "2960d809045724f2cc2f6d88e6d99fdc79caa4a5cef5cadad74326ac81ffe73f",
+    "summary.json": "edafa97bcf9b8d12f97dc0c0e20e171768c13f5661516e6842d6968987578236",
+    "e07_inputs.json.xz": "b10639fae6c7cb0ff30ead3f03323a67dfccd5d87de8d350ac5073983e3d4ce5",
+    "probs_D423.npz": "93110bfbca9c735ccf371a02b5038f9874d5bb2c743f83e0e3bc883f0c01e4e8",
+    "D423/42.json": "f591905ffc5a9f1db93d6dd7b1feb54a375a61a96b7e5894d93926f3f0e7b7c2",
+    "42.npz": "b2ec3e6ecd3bf2cbc27a5078685b5b9f4f9da92a031f3c7c03870f8ae43bfd29",
+    "D423/999.json": "9c2864c285c9d667d94cfd9b3ad821b881aa88e494576ab1bc1cb046bf6563cb",
+    "999.npz": "0dc0f709a961ebe264e37d96fd6961198b956fb1ae24633b7860657e3eba3d32",
+    "D423/2024.json": "9587d3aec00d46174326770fe2bd287d530dcfcf123fff7af2ee2273c602be25",
+    "2024.npz": "c1ab94b00489c5ff7dc0d755968219c19845cac0de092abdf0197966c8c815b5",
+    "D423/2025.json": "c2b12f811faa794e33690fb57cc83174bc1784c40bdc192dc7312c5fd2e3cdaa",
+    "2025.npz": "9b846bc4756823817d808f1080c697b9a2763016dd9eff4616559785b004fde6",
+    "D423/3407.json": "4410f214da751eb2fd6616db9e8df59e4afc8809d7e8b99cc26e90408e9bf86a",
+    "3407.npz": "072a99aa8059130d2b8c3bee10381e2dcba92a5d4ab19c331875353b39bf8f55",
+    "D423/livecodebench.json": "4cf41e2dfd70ab84d287e8d74a478a56c8f923cfcef2e59e347cfdca5ba11eaa",
+    "livecodebench.npz": "3d97690d7ca542103e39064ae4329a6bb7f5a060e5ae5ce9e6e9fdb46647f38b",
+    "D423/arcc.json": "e08c559fbe3e30605b2fe7bfc4a7bb965520e4523cafe46a5bca0f4beed45b5e",
+    "arcc.npz": "729f5639d7ff20cb079906d2529cef20d9da1101e9510ba4a894efff71e6a4ee"
+  },
+  "input_json_sha256": "724f578edb64b3b9d61447b287595ba7584b4b916ea8dd624b867c6c1e7f34e0",
+  "config": {
+    "official_splits": [
+      "42",
+      "999",
+      "2024",
+      "2025",
+      "3407"
+    ],
+    "transfer_splits": [
+      "livecodebench",
+      "arcc"
+    ],
+    "classifier": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "dual": true,
+      "random_state": 0,
+      "max_iter": 5000
+    },
+    "tfidf": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_features": 100000,
+      "sublinear_tf": true,
+      "token_pattern": "(?u)\\b\\w+\\b"
+    },
+    "calibration_bins": 10,
+    "conditional_draws": 20000,
+    "conditional_seed": 0,
+    "conditional_family_alpha": 0.05,
+    "illustrative_margin_pp": 1.0,
+    "absolute_thresholds": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.01
+    ],
+    "recorded_margin_thresholds": [
+      "always_fallback",
+      "0.2",
+      "0.1",
+      "0.05",
+      "0.025",
+      "0.01",
+      "0.0"
+    ]
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "stage_wall_seconds": {
+    "input_verification": 0.4990018000000873,
+    "42": 6.721027699999922,
+    "999": 6.893206999999961,
+    "2024": 6.273881200000005,
+    "2025": 5.8384516999999505,
+    "3407": 6.020002800000043,
+    "livecodebench": 0.03308049999998275,
+    "arcc": 0.04015419999996084,
+    "conditional_bootstrap": 7.7403955999999425
+  },
+  "total_wall_seconds": 40.448857299999986,
+  "official_test_records": 9512,
+  "official_test_distinct_within_dataset_prompts": 9501,
+  "validation_cache_used": true
+}

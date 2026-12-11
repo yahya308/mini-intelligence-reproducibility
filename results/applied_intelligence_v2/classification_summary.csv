@@ -1,0 +1,3 @@
+metric,mean_pct,population_sd_pp
+classification_accuracy_pct,99.59413229,0.05500151587
+macro_f1_pct,96.89369303,0.3834728697

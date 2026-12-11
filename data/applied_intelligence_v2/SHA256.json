@@ -1,0 +1,15 @@
+{
+  "original_input_json_sha256": "724f578edb64b3b9d61447b287595ba7584b4b916ea8dd624b867c6c1e7f34e0",
+  "sha256": {
+    "classifier_fit_diagnostics.csv": "30913820626014de3f65aabb6dda3a46dc468aa7ff21c486a24aa297bf6a7a9d",
+    "classifier_labels.csv.gz": "2a53320fadfbaec9607867b10c4deb997acabd90a48bf2ef6550d38f77045206",
+    "validation/2024.npz": "c1ab94b00489c5ff7dc0d755968219c19845cac0de092abdf0197966c8c815b5",
+    "validation/2025.npz": "9b846bc4756823817d808f1080c697b9a2763016dd9eff4616559785b004fde6",
+    "validation/3407.npz": "072a99aa8059130d2b8c3bee10381e2dcba92a5d4ab19c331875353b39bf8f55",
+    "validation/42.npz": "b2ec3e6ecd3bf2cbc27a5078685b5b9f4f9da92a031f3c7c03870f8ae43bfd29",
+    "validation/999.npz": "0dc0f709a961ebe264e37d96fd6961198b956fb1ae24633b7860657e3eba3d32",
+    "validation/arcc.npz": "729f5639d7ff20cb079906d2529cef20d9da1101e9510ba4a894efff71e6a4ee",
+    "validation/livecodebench.npz": "3d97690d7ca542103e39064ae4329a6bb7f5a060e5ae5ce9e6e9fdb46647f38b",
+    "verification_inputs.json.xz": "78df6bad8a793f10d38d8c14f75e64693a96944fefce45c42439fdcebb2eef5e"
+  }
+}

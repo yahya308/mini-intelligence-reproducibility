@@ -1,0 +1,6 @@
+contrast,dataset_avg_difference_pp,simultaneous_lower_pp,simultaneous_upper_pp,illustrative_margin_pp,interval_inside_margin,lower_bound_above_negative_margin
+E07-A - Avengers,0.6626303339,-0.4027948628,1.715956375,1,False,True
+E07-A - EmbedLLM,0.5524811623,-0.3324302447,1.468184662,1,False,True
+E07-A - gte-kNN,0.587122953,-0.4573496276,1.651507932,1,False,True
+E07-A - gte + success head,1.570931481,0.3667157512,2.778360178,1,False,True
+E07-A - GraphRouter,2.700011292,1.546365066,3.832206668,1,False,True

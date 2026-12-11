@@ -1,0 +1,2 @@
+TF-IDF classifier + lookup,Best Single,True label (outer training),True label (fitting),E05 TF-IDF kNN,E07-A,Dataset Oracle,Per-query Oracle,lookup_share_of_e07_net_gain_pct,classifier_share_of_e07_net_gain_pct,mbpp_humaneval_share_of_e07_net_gain_pct
+71.59197804,68.01249052,71.78859924,71.74012619,70.57042967,72.40307186,73.10417677,91.63693931,86.00475485,81.52650517,61.38696424

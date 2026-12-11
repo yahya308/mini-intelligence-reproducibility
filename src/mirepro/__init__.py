@@ -8,4 +8,4 @@ The package never trains a model and never contacts the network. It reads the re
 the reported quantities from them.
 """
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"

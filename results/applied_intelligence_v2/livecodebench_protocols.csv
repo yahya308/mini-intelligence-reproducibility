@@ -1,0 +1,9 @@
+protocol,method,accuracy_pct
+Held-out transfer,E07-A,27.86729858
+Held-out transfer,Best Single,67.67772512
+Held-out transfer,Dfull + fallback,60.56872038
+Held-out transfer,Avengers,22.46445498
+Held-out transfer,gte-kNN,25.02369668
+Held-out transfer,gte + success head,41.8957346
+Official test splits,E07-A,66.94006309
+Official test splits,Best Single,67.57097792

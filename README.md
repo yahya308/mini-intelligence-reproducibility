@@ -16,6 +16,8 @@ embellishment, what cannot be reproduced from public material and why.
 
 ## Contents
 
+- [V2 exploratory analyses and CPU verification](docs/APPLIED_INTELLIGENCE_V2.md)
+
 1. [Project overview](#1-project-overview)
 2. [Associated research paper](#2-associated-research-paper)
 3. [Authors and affiliation](#3-authors-and-affiliation)
@@ -85,6 +87,19 @@ is checked by [`scripts/analysis/compare_online_resource_2.py`](scripts/analysis
 <sup>1</sup> Department of Computer Engineering, İstanbul Gedik University, İstanbul, Türkiye.
 
 <sup>2</sup> Department of Software Engineering, Faculty of Engineering, İstanbul Gedik University, İstanbul, Türkiye.
+
+## Exploratory CPU analyses for the revised manuscript
+
+The V2 companion package verifies the text-only TF-IDF and linear SVM classifier with dataset lookup,
+dataset-level specialisation, paired equivalence and non-inferiority sensitivity intervals, probability calibration,
+both fallback rules and the LiveCodeBench protocol comparison. The new checks use stored predictions, outcomes
+and probability arrays, including the validation probabilities. On the five official test splits, the CPU lookup
+reaches 71.59% Dataset-Avg and 70.34% Sample-Avg.
+
+Run `python scripts/analysis/applied_intelligence_v2/verify_cached.py` with the pinned CPU dependencies.
+The original experiments below describe v1.0.0. The V2 additions are post-hoc and exploratory.
+See [instructions](docs/APPLIED_INTELLIGENCE_V2.md), [recorded outputs](results/applied_intelligence_v2/)
+and [prompt-free input provenance](data/applied_intelligence_v2/README.md).
 
 ## 4. Scientific contributions
 
